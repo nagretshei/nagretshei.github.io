@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2459,6 +2459,39 @@ Cello Suites (Bach)（維基百科，巴哈無伴奏大提琴組曲）：https:/
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:32</itunes:duration>
       <itunes:episode>86</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>耳朵也會被騙！消失的基音、永遠往上爬的音｜空間聲音系列⑬</title>
+      <description><![CDATA[空間聲音系列第十三集，也是最後一集：聽覺錯覺。大腦一直在猜，猜錯的時候就是錯覺。① 消失的基音：一百赫茲的聲音含有一百、兩百、三百…的整數倍頻率，拿掉最低的一百，音高還是一百，因為大腦找出共同的間隔；傳統電話線傳不了約 300 赫茲以下，男聲仍聽得出低沉，手機小喇叭用泛音讓大腦補出低音，管風琴兩根相差五度的管子合出更低的音。② 謝帕德音（Roger Shepard 1964）：好幾層相差八度、中間大聲兩邊小聲，一起往上走，永遠爬不到頂；Jean-Claude Risset 做出連續滑音版，諾蘭電影《敦克爾克大行動》用這個想法推高緊張感。③ 八度錯覺（Diana Deutsch 1973）：耳機左右輪流送高低音，多數人只聽到右邊高、左邊低，耳機反過來戴高音仍在右邊。④ 說話變唱歌（Deutsch）：一句話播很多遍會聽成旋律。⑤ 麥格克效應（McGurk & MacDonald 1976）：聽到「ba」看到「ga」聽成「da」；腹語效果讓聲音被拉到演員嘴巴。錯覺不是耳朵壞掉，而是大腦這位偵探偶爾被抓到破綻；聲音設計正是利用這些猜測。空間聲音系列 13 集完結，下一集回到音樂 AI。
+
+參考資料：
+Missing fundamental（維基百科，消失的基音）：https://en.wikipedia.org/wiki/Missing_fundamental
+Shepard tone（維基百科，謝帕德音）：https://en.wikipedia.org/wiki/Shepard_tone
+Shepard (1964) Circularity in judgments of relative pitch, JASA 36：https://doi.org/10.1121/1.1919362
+Deutsch (1974) An auditory illusion, Nature 251：https://doi.org/10.1038/251307a0
+Diana Deutsch：Octave illusion／Speech-to-song illusion 示範：https://deutsch.ucsd.edu/psychology/pages.php?i=201
+Deutsch, Henthorn & Lapidis (2011) Illusory transformation from speech to song, JASA 129：https://doi.org/10.1121/1.3562174
+McGurk & MacDonald (1976) Hearing lips and seeing voices, Nature 264：https://doi.org/10.1038/264746a0]]></description>
+      <itunes:summary><![CDATA[空間聲音系列第十三集，也是最後一集：聽覺錯覺。大腦一直在猜，猜錯的時候就是錯覺。① 消失的基音：一百赫茲的聲音含有一百、兩百、三百…的整數倍頻率，拿掉最低的一百，音高還是一百，因為大腦找出共同的間隔；傳統電話線傳不了約 300 赫茲以下，男聲仍聽得出低沉，手機小喇叭用泛音讓大腦補出低音，管風琴兩根相差五度的管子合出更低的音。② 謝帕德音（Roger Shepard 1964）：好幾層相差八度、中間大聲兩邊小聲，一起往上走，永遠爬不到頂；Jean-Claude Risset 做出連續滑音版，諾蘭電影《敦克爾克大行動》用這個想法推高緊張感。③ 八度錯覺（Diana Deutsch 1973）：耳機左右輪流送高低音，多數人只聽到右邊高、左邊低，耳機反過來戴高音仍在右邊。④ 說話變唱歌（Deutsch）：一句話播很多遍會聽成旋律。⑤ 麥格克效應（McGurk & MacDonald 1976）：聽到「ba」看到「ga」聽成「da」；腹語效果讓聲音被拉到演員嘴巴。錯覺不是耳朵壞掉，而是大腦這位偵探偶爾被抓到破綻；聲音設計正是利用這些猜測。空間聲音系列 13 集完結，下一集回到音樂 AI。
+
+參考資料：
+Missing fundamental（維基百科，消失的基音）：https://en.wikipedia.org/wiki/Missing_fundamental
+Shepard tone（維基百科，謝帕德音）：https://en.wikipedia.org/wiki/Shepard_tone
+Shepard (1964) Circularity in judgments of relative pitch, JASA 36：https://doi.org/10.1121/1.1919362
+Deutsch (1974) An auditory illusion, Nature 251：https://doi.org/10.1038/251307a0
+Diana Deutsch：Octave illusion／Speech-to-song illusion 示範：https://deutsch.ucsd.edu/psychology/pages.php?i=201
+Deutsch, Henthorn & Lapidis (2011) Illusory transformation from speech to song, JASA 129：https://doi.org/10.1121/1.3562174
+McGurk & MacDonald (1976) Hearing lips and seeing voices, Nature 264：https://doi.org/10.1038/264746a0]]></itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep87.mp3" length="4366983" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep87.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:33</itunes:duration>
+      <itunes:episode>87</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
