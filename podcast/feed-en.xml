@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -2492,6 +2492,39 @@ McGurk & MacDonald (1976) Hearing lips and seeing voices, Nature 264: https://do
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:22</itunes:duration>
       <itunes:episode>87</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>How Does AI Nod Along and Catch the Chords? Beat Tracking and Chord Recognition</title>
+      <description><![CDATA[Back to music AI after the spatial sound series: how do apps bounce along with the beat and show chords automatically? Two questions: where are the beats, and what are the chords. Beats: first find onsets, the moments sound suddenly gets louder, and draw an onset curve; then line up evenly spaced points that hit the peaks best. Dan Ellis (2007) used dynamic programming to find the smoothest arrangement, and the spacing gives the tempo in BPM. Neural networks took over: in 2016 the JKU team in Austria used recurrent networks to find beats and downbeats together (the madmom toolkit), and in 2024 Beat This! (Foscarin, Schlüter, Widmer) used a Transformer with no postprocessing rules. Chords: Takuya Fujishima (1999) folded all notes into twelve pitch-class bins (the chromagram) and compared them with chord templates; overtones, passing notes, sevenths and suspended chords cause errors, so neural networks now learn from spectrograms, with Harte et al.'s Beatles chord annotations as an early benchmark. Beats help chords: chords usually change on strong beats, so guessing beat by beat with context gives cleaner results. Uses: Chordify, DJ beat sync, AI transcription, and Meta's JASCO, which conditions music generation on chords and drum rhythms.
+
+References:
+Beat detection（維基百科，節拍偵測）: https://en.wikipedia.org/wiki/Beat_detection
+Ellis (2007) Beat Tracking by Dynamic Programming, Journal of New Music Research 36: https://doi.org/10.1080/09298210701653344
+madmom（Böck 等人的節拍／強拍追蹤工具）: https://github.com/CPJKU/madmom
+Foscarin, Schlüter & Widmer (2024) Beat This! Accurate Beat Tracking Without DBN Postprocessing, ISMIR: https://github.com/CPJKU/beat_this
+Chroma feature（維基百科，色度圖）: https://en.wikipedia.org/wiki/Chroma_feature
+Isophonics 披頭四和弦標註: http://isophonics.net/content/reference-annotations-beatles
+Meta JASCO: https://github.com/facebookresearch/audiocraft/blob/main/docs/JASCO.md]]></description>
+      <itunes:summary><![CDATA[Back to music AI after the spatial sound series: how do apps bounce along with the beat and show chords automatically? Two questions: where are the beats, and what are the chords. Beats: first find onsets, the moments sound suddenly gets louder, and draw an onset curve; then line up evenly spaced points that hit the peaks best. Dan Ellis (2007) used dynamic programming to find the smoothest arrangement, and the spacing gives the tempo in BPM. Neural networks took over: in 2016 the JKU team in Austria used recurrent networks to find beats and downbeats together (the madmom toolkit), and in 2024 Beat This! (Foscarin, Schlüter, Widmer) used a Transformer with no postprocessing rules. Chords: Takuya Fujishima (1999) folded all notes into twelve pitch-class bins (the chromagram) and compared them with chord templates; overtones, passing notes, sevenths and suspended chords cause errors, so neural networks now learn from spectrograms, with Harte et al.'s Beatles chord annotations as an early benchmark. Beats help chords: chords usually change on strong beats, so guessing beat by beat with context gives cleaner results. Uses: Chordify, DJ beat sync, AI transcription, and Meta's JASCO, which conditions music generation on chords and drum rhythms.
+
+References:
+Beat detection（維基百科，節拍偵測）: https://en.wikipedia.org/wiki/Beat_detection
+Ellis (2007) Beat Tracking by Dynamic Programming, Journal of New Music Research 36: https://doi.org/10.1080/09298210701653344
+madmom（Böck 等人的節拍／強拍追蹤工具）: https://github.com/CPJKU/madmom
+Foscarin, Schlüter & Widmer (2024) Beat This! Accurate Beat Tracking Without DBN Postprocessing, ISMIR: https://github.com/CPJKU/beat_this
+Chroma feature（維基百科，色度圖）: https://en.wikipedia.org/wiki/Chroma_feature
+Isophonics 披頭四和弦標註: http://isophonics.net/content/reference-annotations-beatles
+Meta JASCO: https://github.com/facebookresearch/audiocraft/blob/main/docs/JASCO.md]]></itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep88.mp3" length="1646640" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep88.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:34</itunes:duration>
+      <itunes:episode>88</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2492,6 +2492,39 @@ McGurk & MacDonald (1976) Hearing lips and seeing voices, Nature 264：https://d
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:33</itunes:duration>
       <itunes:episode>87</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>AI 怎麼一邊點頭一邊抓和弦？節拍追蹤與和弦辨識</title>
+      <description><![CDATA[空間聲音系列結束，回到音樂 AI：App 怎麼跟著拍子跳、自動跑出和弦？兩個問題：拍子在哪、和弦是什麼。找拍子：先找起音（聲音突然變大的瞬間）畫成起音曲線，再排出一排間隔整齊、最貼近尖峰的點；Dan Ellis 2007 用動態規劃一次找出最順的排法，間隔算出每分鐘幾拍。神經網路接手：奧地利 JKU 團隊 2016 年用循環神經網路同時找拍子和每小節第一拍（工具 madmom），2024 年 Beat This!（Foscarin、Schlüter、Widmer）用 Transformer，不再需要後處理規則。找和弦：藤島琢哉 1999 年把所有音不分八度收進十二格（色度圖），再跟和弦模板比相似度；泛音、經過音、七和弦與掛留和弦會搗亂，現在多交給神經網路從頻譜圖學，早期常用 Harte 等人標註的披頭四和弦資料。拍子幫和弦：和弦多在強拍換，照拍子切段、前後一起考慮，結果更乾淨。應用：Chordify 自動出和弦、DJ 軟體自動對拍、AI 自動採譜，以及 Meta JASCO 用和弦和鼓的節奏控制音樂生成。
+
+參考資料：
+Beat detection（維基百科，節拍偵測）：https://en.wikipedia.org/wiki/Beat_detection
+Ellis (2007) Beat Tracking by Dynamic Programming, Journal of New Music Research 36：https://doi.org/10.1080/09298210701653344
+madmom（Böck 等人的節拍／強拍追蹤工具）：https://github.com/CPJKU/madmom
+Foscarin, Schlüter & Widmer (2024) Beat This! Accurate Beat Tracking Without DBN Postprocessing, ISMIR：https://github.com/CPJKU/beat_this
+Chroma feature（維基百科，色度圖）：https://en.wikipedia.org/wiki/Chroma_feature
+Isophonics 披頭四和弦標註：http://isophonics.net/content/reference-annotations-beatles
+Meta JASCO：https://github.com/facebookresearch/audiocraft/blob/main/docs/JASCO.md]]></description>
+      <itunes:summary><![CDATA[空間聲音系列結束，回到音樂 AI：App 怎麼跟著拍子跳、自動跑出和弦？兩個問題：拍子在哪、和弦是什麼。找拍子：先找起音（聲音突然變大的瞬間）畫成起音曲線，再排出一排間隔整齊、最貼近尖峰的點；Dan Ellis 2007 用動態規劃一次找出最順的排法，間隔算出每分鐘幾拍。神經網路接手：奧地利 JKU 團隊 2016 年用循環神經網路同時找拍子和每小節第一拍（工具 madmom），2024 年 Beat This!（Foscarin、Schlüter、Widmer）用 Transformer，不再需要後處理規則。找和弦：藤島琢哉 1999 年把所有音不分八度收進十二格（色度圖），再跟和弦模板比相似度；泛音、經過音、七和弦與掛留和弦會搗亂，現在多交給神經網路從頻譜圖學，早期常用 Harte 等人標註的披頭四和弦資料。拍子幫和弦：和弦多在強拍換，照拍子切段、前後一起考慮，結果更乾淨。應用：Chordify 自動出和弦、DJ 軟體自動對拍、AI 自動採譜，以及 Meta JASCO 用和弦和鼓的節奏控制音樂生成。
+
+參考資料：
+Beat detection（維基百科，節拍偵測）：https://en.wikipedia.org/wiki/Beat_detection
+Ellis (2007) Beat Tracking by Dynamic Programming, Journal of New Music Research 36：https://doi.org/10.1080/09298210701653344
+madmom（Böck 等人的節拍／強拍追蹤工具）：https://github.com/CPJKU/madmom
+Foscarin, Schlüter & Widmer (2024) Beat This! Accurate Beat Tracking Without DBN Postprocessing, ISMIR：https://github.com/CPJKU/beat_this
+Chroma feature（維基百科，色度圖）：https://en.wikipedia.org/wiki/Chroma_feature
+Isophonics 披頭四和弦標註：http://isophonics.net/content/reference-annotations-beatles
+Meta JASCO：https://github.com/facebookresearch/audiocraft/blob/main/docs/JASCO.md]]></itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep88.mp3" length="4659137" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep88.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:51</itunes:duration>
+      <itunes:episode>88</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

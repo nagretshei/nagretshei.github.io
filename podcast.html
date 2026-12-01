@@ -95,6 +95,20 @@
       <h2><span class="lang-en">Episodes</span><span class="lang-zh">全部集數</span></h2>
 
       <div class="card">
+        <span class="meta">Ep88 · 2026/12/2</span>
+        <div class="lang-zh">
+          <h3>AI 怎麼一邊點頭一邊抓和弦？節拍追蹤與和弦辨識</h3>
+          <p>空間聲音系列結束，回到音樂 AI：App 怎麼跟著拍子跳、自動跑出和弦？兩個問題：拍子在哪、和弦是什麼。找拍子：先找起音（聲音突然變大的瞬間）畫成起音曲線，再排出一排間隔整齊、最貼近尖峰的點；Dan Ellis 2007 用動態規劃一次找出最順的排法，間隔算出每分鐘幾拍。神經網路接手：奧地利 JKU 團隊 2016 年用循環神經網路同時找拍子和每小節第一拍（工具 madmom），2024 年 Beat This!（Foscarin、Schlüter、Widmer）用 Transformer，不再需要後處理規則。找和弦：藤島琢哉 1999 年把所有音不分八度收進十二格（色度圖），再跟和弦模板比相似度；泛音、經過音、七和弦與掛留和弦會搗亂，現在多交給神經網路從頻譜圖學，早期常用 Harte 等人標註的披頭四和弦資料。拍子幫和弦：和弦多在強拍換，照拍子切段、前後一起考慮，結果更乾淨。應用：Chordify 自動出和弦、DJ 軟體自動對拍、AI 自動採譜，以及 Meta JASCO 用和弦和鼓的節奏控制音樂生成。</p>
+          <audio controls preload="none" src="podcast/audio/ep88.mp3"></audio>
+        </div>
+        <div class="lang-en">
+          <h3>How Does AI Nod Along and Catch the Chords? Beat Tracking and Chord Recognition</h3>
+          <p>Back to music AI after the spatial sound series: how do apps bounce along with the beat and show chords automatically? Two questions: where are the beats, and what are the chords. Beats: first find onsets, the moments sound suddenly gets louder, and draw an onset curve; then line up evenly spaced points that hit the peaks best. Dan Ellis (2007) used dynamic programming to find the smoothest arrangement, and the spacing gives the tempo in BPM. Neural networks took over: in 2016 the JKU team in Austria used recurrent networks to find beats and downbeats together (the madmom toolkit), and in 2024 Beat This! (Foscarin, Schlüter, Widmer) used a Transformer with no postprocessing rules. Chords: Takuya Fujishima (1999) folded all notes into twelve pitch-class bins (the chromagram) and compared them with chord templates; overtones, passing notes, sevenths and suspended chords cause errors, so neural networks now learn from spectrograms, with Harte et al.&#x27;s Beatles chord annotations as an early benchmark. Beats help chords: chords usually change on strong beats, so guessing beat by beat with context gives cleaner results. Uses: Chordify, DJ beat sync, AI transcription, and Meta&#x27;s JASCO, which conditions music generation on chords and drum rhythms.</p>
+          <audio controls preload="none" src="podcast/audio/en/ep88.mp3"></audio>
+        </div>
+      </div>
+
+      <div class="card">
         <span class="meta">Ep87 · 2026/12/1</span>
         <div class="lang-zh">
           <h3>耳朵也會被騙！消失的基音、永遠往上爬的音｜空間聲音系列⑬</h3>
