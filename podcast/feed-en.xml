@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -2525,6 +2525,43 @@ Meta JASCO: https://github.com/facebookresearch/audiocraft/blob/main/docs/JASCO.
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:34</itunes:duration>
       <itunes:episode>88</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Does AI Have to Pay Tuition to Learn Songs? The Suno and Udio Copyright Fight Explained</title>
+      <description><![CDATA[The last of our weekday music AI topics: whose songs did AI learn from? Music AI must be trained on huge amounts of music; MusicGen used about 20,000 hours of licensed music. In June 2024, Universal, Sony and Warner, through the RIAA, sued Suno and Udio for training on protected recordings without permission, seeking up to $150,000 per work for willful infringement. In August 2024, Suno admitted in its answer that its training data included essentially all music files of reasonable quality accessible on the open internet, and argued fair use. The four fair use factors: purpose and transformation, nature of the work, amount used, and effect on the market; the US Copyright Office's 2025 report says it depends on the case and is harder to justify when outputs compete with the originals. In September 2025 the labels added a claim that Suno circumvented YouTube's protection to rip audio; Suno admitted obtaining YouTube audio but challenged the labels' standing. Universal settled with Udio in October 2025, and Warner with Udio and Suno in November, turning the suits into licensing deals (licensed models, opt-in for artists, stricter downloads). As of December 2026, Sony is still suing Suno and Udio, Universal is still suing Suno, and key US proceedings are expected in 2027. In Germany, GEMA beat OpenAI in Munich in November 2025 over memorized lyrics, and beat Suno in July 2026 (the court rejected the text and data mining defense; appeal possible). Who owns AI songs: the US Copyright Office (2025) says copyright protects only human creativity; prompts alone usually aren't enough, but your own lyrics or substantial edits and arrangements can be protected, and a US appeals court confirmed no human author means no copyright. Fairer paths: Stable Audio Open's Creative Commons data, Fairly Trained certification, watermarking; and the American Federation of Musicians sued the labels in June 2026 to get session musicians a share.
+
+References:
+UMG Recordings v. Suno（2024/6，美國麻州聯邦法院）起訴新聞：RIAA: https://www.riaa.com/record-companies-bring-landmark-cases-for-responsible-ai-againstsuno-and-udio-in-boston-and-new-york-federal-courts-respectively/
+Suno 2024/8 答辯：訓練資料含開放網路上「幾乎所有品質還可以的音樂檔」（TechCrunch）: https://techcrunch.com/2024/08/01/ai-music-startup-suno-response-riaa-lawsuit/
+Suno 承認取得 YouTube 音訊、質疑串流擷取指控（Music Business Worldwide）: https://www.musicbusinessworldwide.com/suno-admits-it-obtained-youtube-audio-to-train-its-ai-but-challenges-umg-and-sonys-standing-to-bring-stream-ripping-claim/
+美國版權局 Copyright and AI Part 3：Generative AI Training（2025/5 預發布版）: https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf
+美國版權局 Copyright and AI Part 2：Copyrightability（2025/1）: https://www.copyright.gov/ai/
+環球、索尼反對 Suno 暫停第二起訴訟（Music Business Worldwide，2026/11）: https://www.musicbusinessworldwide.com/universal-and-sony-fight-sunos-bid-to-freeze-second-lawsuit-warning-its-latest-ai-models-could-escape-scrutiny-until-at-least-2028/
+GEMA v Suno：慕尼黑地方法院 2026/7 判決分析（Simmons & Simmons）: https://www.simmons-simmons.com/en/publications/cmszvaaz6003oug849s2sqawl/gema-v-suno-ai-key-eu-decision-on-ai-training-outputs-and-copyright
+美國音樂家工會 AFM 控告唱片公司的 Suno／Udio 和解（The Hollywood Reporter）: https://www.hollywoodreporter.com/music/music-industry-news/musicians-union-lawsuit-ai-song-generator-settlement-1236614835/
+Fairly Trained：取得授權才訓練的 AI 認證: https://www.fairlytrained.org/]]></description>
+      <itunes:summary><![CDATA[The last of our weekday music AI topics: whose songs did AI learn from? Music AI must be trained on huge amounts of music; MusicGen used about 20,000 hours of licensed music. In June 2024, Universal, Sony and Warner, through the RIAA, sued Suno and Udio for training on protected recordings without permission, seeking up to $150,000 per work for willful infringement. In August 2024, Suno admitted in its answer that its training data included essentially all music files of reasonable quality accessible on the open internet, and argued fair use. The four fair use factors: purpose and transformation, nature of the work, amount used, and effect on the market; the US Copyright Office's 2025 report says it depends on the case and is harder to justify when outputs compete with the originals. In September 2025 the labels added a claim that Suno circumvented YouTube's protection to rip audio; Suno admitted obtaining YouTube audio but challenged the labels' standing. Universal settled with Udio in October 2025, and Warner with Udio and Suno in November, turning the suits into licensing deals (licensed models, opt-in for artists, stricter downloads). As of December 2026, Sony is still suing Suno and Udio, Universal is still suing Suno, and key US proceedings are expected in 2027. In Germany, GEMA beat OpenAI in Munich in November 2025 over memorized lyrics, and beat Suno in July 2026 (the court rejected the text and data mining defense; appeal possible). Who owns AI songs: the US Copyright Office (2025) says copyright protects only human creativity; prompts alone usually aren't enough, but your own lyrics or substantial edits and arrangements can be protected, and a US appeals court confirmed no human author means no copyright. Fairer paths: Stable Audio Open's Creative Commons data, Fairly Trained certification, watermarking; and the American Federation of Musicians sued the labels in June 2026 to get session musicians a share.
+
+References:
+UMG Recordings v. Suno（2024/6，美國麻州聯邦法院）起訴新聞：RIAA: https://www.riaa.com/record-companies-bring-landmark-cases-for-responsible-ai-againstsuno-and-udio-in-boston-and-new-york-federal-courts-respectively/
+Suno 2024/8 答辯：訓練資料含開放網路上「幾乎所有品質還可以的音樂檔」（TechCrunch）: https://techcrunch.com/2024/08/01/ai-music-startup-suno-response-riaa-lawsuit/
+Suno 承認取得 YouTube 音訊、質疑串流擷取指控（Music Business Worldwide）: https://www.musicbusinessworldwide.com/suno-admits-it-obtained-youtube-audio-to-train-its-ai-but-challenges-umg-and-sonys-standing-to-bring-stream-ripping-claim/
+美國版權局 Copyright and AI Part 3：Generative AI Training（2025/5 預發布版）: https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf
+美國版權局 Copyright and AI Part 2：Copyrightability（2025/1）: https://www.copyright.gov/ai/
+環球、索尼反對 Suno 暫停第二起訴訟（Music Business Worldwide，2026/11）: https://www.musicbusinessworldwide.com/universal-and-sony-fight-sunos-bid-to-freeze-second-lawsuit-warning-its-latest-ai-models-could-escape-scrutiny-until-at-least-2028/
+GEMA v Suno：慕尼黑地方法院 2026/7 判決分析（Simmons & Simmons）: https://www.simmons-simmons.com/en/publications/cmszvaaz6003oug849s2sqawl/gema-v-suno-ai-key-eu-decision-on-ai-training-outputs-and-copyright
+美國音樂家工會 AFM 控告唱片公司的 Suno／Udio 和解（The Hollywood Reporter）: https://www.hollywoodreporter.com/music/music-industry-news/musicians-union-lawsuit-ai-song-generator-settlement-1236614835/
+Fairly Trained：取得授權才訓練的 AI 認證: https://www.fairlytrained.org/]]></itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep89.mp3" length="1944720" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep89.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:24</itunes:duration>
+      <itunes:episode>89</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

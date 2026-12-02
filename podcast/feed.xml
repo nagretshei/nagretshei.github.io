@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2525,6 +2525,43 @@ Meta JASCO：https://github.com/facebookresearch/audiocraft/blob/main/docs/JASCO
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:51</itunes:duration>
       <itunes:episode>88</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>AI 學唱歌要付學費嗎？Suno、Udio 版權官司懶人包</title>
+      <description><![CDATA[平日音樂 AI 題最後一集：AI 是聽誰的歌學會唱歌的？訓練：音樂 AI 要先聽非常多的音樂，MusicGen 用約兩萬小時授權音樂。2024 年 6 月，環球、索尼、華納透過美國唱片業協會控告 Suno 與 Udio，主張未經授權拿受保護的錄音訓練，故意侵權每首最高求償 15 萬美元。2024 年 8 月 Suno 在答辯中承認訓練資料包含開放網路上「幾乎所有品質還可以的音樂檔」，主張合理使用。合理使用四要素：用途是否轉化、原作性質、使用多少、對原作市場的影響；美國版權局 2025 年報告認為須個案判斷，與原作同市場競爭時較難成立。2025 年 9 月唱片公司加告繞過 YouTube 保護擷取音樂，Suno 承認取得 YouTube 音訊但質疑原告資格。2025 年 10 月環球與 Udio、11 月華納與 Udio、Suno 和解，改成授權合作（新模型用授權音樂、創作者可選擇加入，下載限制變嚴）。截至 2026 年 12 月，索尼仍在告 Suno 與 Udio，環球仍在告 Suno，美國案關鍵攻防預計 2027 年；德國 GEMA 2025 年 11 月在慕尼黑勝訴 OpenAI（歌詞被記住），2026 年 7 月勝訴 Suno（法院不接受文字與資料探勘例外，可上訴）。AI 做的歌誰擁有：美國版權局 2025 年指出版權只保護人的創作，只下提示通常不受保護，自己寫詞或大幅修改安排的部分可受保護；美國上訴法院同年確認無人類作者即無版權。較公平的做法：Stable Audio Open 用創用 CC 素材、Fairly Trained 認證、浮水印；美國音樂家工會 AFM 2026 年 6 月控告唱片公司，爭取錄音演奏者分潤。
+
+參考資料：
+UMG Recordings v. Suno（2024/6，美國麻州聯邦法院）起訴新聞：RIAA：https://www.riaa.com/record-companies-bring-landmark-cases-for-responsible-ai-againstsuno-and-udio-in-boston-and-new-york-federal-courts-respectively/
+Suno 2024/8 答辯：訓練資料含開放網路上「幾乎所有品質還可以的音樂檔」（TechCrunch）：https://techcrunch.com/2024/08/01/ai-music-startup-suno-response-riaa-lawsuit/
+Suno 承認取得 YouTube 音訊、質疑串流擷取指控（Music Business Worldwide）：https://www.musicbusinessworldwide.com/suno-admits-it-obtained-youtube-audio-to-train-its-ai-but-challenges-umg-and-sonys-standing-to-bring-stream-ripping-claim/
+美國版權局 Copyright and AI Part 3：Generative AI Training（2025/5 預發布版）：https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf
+美國版權局 Copyright and AI Part 2：Copyrightability（2025/1）：https://www.copyright.gov/ai/
+環球、索尼反對 Suno 暫停第二起訴訟（Music Business Worldwide，2026/11）：https://www.musicbusinessworldwide.com/universal-and-sony-fight-sunos-bid-to-freeze-second-lawsuit-warning-its-latest-ai-models-could-escape-scrutiny-until-at-least-2028/
+GEMA v Suno：慕尼黑地方法院 2026/7 判決分析（Simmons & Simmons）：https://www.simmons-simmons.com/en/publications/cmszvaaz6003oug849s2sqawl/gema-v-suno-ai-key-eu-decision-on-ai-training-outputs-and-copyright
+美國音樂家工會 AFM 控告唱片公司的 Suno／Udio 和解（The Hollywood Reporter）：https://www.hollywoodreporter.com/music/music-industry-news/musicians-union-lawsuit-ai-song-generator-settlement-1236614835/
+Fairly Trained：取得授權才訓練的 AI 認證：https://www.fairlytrained.org/]]></description>
+      <itunes:summary><![CDATA[平日音樂 AI 題最後一集：AI 是聽誰的歌學會唱歌的？訓練：音樂 AI 要先聽非常多的音樂，MusicGen 用約兩萬小時授權音樂。2024 年 6 月，環球、索尼、華納透過美國唱片業協會控告 Suno 與 Udio，主張未經授權拿受保護的錄音訓練，故意侵權每首最高求償 15 萬美元。2024 年 8 月 Suno 在答辯中承認訓練資料包含開放網路上「幾乎所有品質還可以的音樂檔」，主張合理使用。合理使用四要素：用途是否轉化、原作性質、使用多少、對原作市場的影響；美國版權局 2025 年報告認為須個案判斷，與原作同市場競爭時較難成立。2025 年 9 月唱片公司加告繞過 YouTube 保護擷取音樂，Suno 承認取得 YouTube 音訊但質疑原告資格。2025 年 10 月環球與 Udio、11 月華納與 Udio、Suno 和解，改成授權合作（新模型用授權音樂、創作者可選擇加入，下載限制變嚴）。截至 2026 年 12 月，索尼仍在告 Suno 與 Udio，環球仍在告 Suno，美國案關鍵攻防預計 2027 年；德國 GEMA 2025 年 11 月在慕尼黑勝訴 OpenAI（歌詞被記住），2026 年 7 月勝訴 Suno（法院不接受文字與資料探勘例外，可上訴）。AI 做的歌誰擁有：美國版權局 2025 年指出版權只保護人的創作，只下提示通常不受保護，自己寫詞或大幅修改安排的部分可受保護；美國上訴法院同年確認無人類作者即無版權。較公平的做法：Stable Audio Open 用創用 CC 素材、Fairly Trained 認證、浮水印；美國音樂家工會 AFM 2026 年 6 月控告唱片公司，爭取錄音演奏者分潤。
+
+參考資料：
+UMG Recordings v. Suno（2024/6，美國麻州聯邦法院）起訴新聞：RIAA：https://www.riaa.com/record-companies-bring-landmark-cases-for-responsible-ai-againstsuno-and-udio-in-boston-and-new-york-federal-courts-respectively/
+Suno 2024/8 答辯：訓練資料含開放網路上「幾乎所有品質還可以的音樂檔」（TechCrunch）：https://techcrunch.com/2024/08/01/ai-music-startup-suno-response-riaa-lawsuit/
+Suno 承認取得 YouTube 音訊、質疑串流擷取指控（Music Business Worldwide）：https://www.musicbusinessworldwide.com/suno-admits-it-obtained-youtube-audio-to-train-its-ai-but-challenges-umg-and-sonys-standing-to-bring-stream-ripping-claim/
+美國版權局 Copyright and AI Part 3：Generative AI Training（2025/5 預發布版）：https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-3-Generative-AI-Training-Report-Pre-Publication-Version.pdf
+美國版權局 Copyright and AI Part 2：Copyrightability（2025/1）：https://www.copyright.gov/ai/
+環球、索尼反對 Suno 暫停第二起訴訟（Music Business Worldwide，2026/11）：https://www.musicbusinessworldwide.com/universal-and-sony-fight-sunos-bid-to-freeze-second-lawsuit-warning-its-latest-ai-models-could-escape-scrutiny-until-at-least-2028/
+GEMA v Suno：慕尼黑地方法院 2026/7 判決分析（Simmons & Simmons）：https://www.simmons-simmons.com/en/publications/cmszvaaz6003oug849s2sqawl/gema-v-suno-ai-key-eu-decision-on-ai-training-outputs-and-copyright
+美國音樂家工會 AFM 控告唱片公司的 Suno／Udio 和解（The Hollywood Reporter）：https://www.hollywoodreporter.com/music/music-industry-news/musicians-union-lawsuit-ai-song-generator-settlement-1236614835/
+Fairly Trained：取得授權才訓練的 AI 認證：https://www.fairlytrained.org/]]></itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep89.mp3" length="5431943" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep89.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:39</itunes:duration>
+      <itunes:episode>89</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
