@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2562,6 +2562,39 @@ Fairly Trained：取得授權才訓練的 AI 認證：https://www.fairlytrained.
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:39</itunes:duration>
       <itunes:episode>89</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>兩個高音，耳朵卻多聽到一個低音？差音與塔替尼的第三個音</title>
+      <description><![CDATA[檔案裡只有兩個高音，耳朵卻多聽到第三個音，而且是耳朵自己做出來的！本集有示範聲音（建議戴耳機、中等音量）：一個音停在 1000 赫茲、另一個從 1000 滑到 1300，可以聽到低音從底下往上爬，還有一個較弱的音往下滑；固定的 1000＋1150 赫茲再對照真正的 150 赫茲（這個音量很多人聽不到，因為要夠大聲耳朵才會做出來）。歷史：義大利小提琴家塔替尼說 1714 年拉雙音時聽到「第三個聲音」，1754 年寫進音樂理論書，德國管風琴家索爾格同時期也描述過；據說塔替尼用它檢查學生雙音的音準。原理：亥姆霍茲 1863 年稱為差音（頻率＝兩音相減）；耳蝸裡主動放大聲音的細胞不完全照原樣放大，兩音夠大聲就產生新的振動，所以小聲時差音變弱。和拍頻（很近時一大一小）、粗糙感、消失的基音（需要一整排泛音）不同；合成器的環形調變是把相加、相減的音真的做進訊號裡。1978 年坎普發現耳聲傳射：耳朵會發出微弱聲音，送進兩個音、聽傳回來的新音，用在新生兒聽力篩檢。美國聲音藝術家 Maryanne Amacher 稱之為 ear tones，1999 年專輯《Sound Characters (Making the Third Ear)》。聽這類作品記得保護耳朵。
+
+參考資料：
+Combination tone（維基百科，組合音／差音）：https://en.wikipedia.org/wiki/Combination_tone
+Discover Tartini：塔替尼書信與文獻：https://www.discovertartini.eu/
+Helmholtz (1863) On the Sensations of Tone：https://archive.org/details/onsensationsofto00helmrich
+Kemp (1978) Stimulated acoustic emissions from within the human auditory system, JASA 64：https://doi.org/10.1121/1.382104
+Longitudinal development of DPOAEs in infants（PubMed）：https://pubmed.ncbi.nlm.nih.gov/29369290/
+Maryanne Amacher（維基百科）：https://en.wikipedia.org/wiki/Maryanne_Amacher
+Kahrs, Review of Wild Sound: Maryanne Amacher（Music Theory Online 28.4）：https://mtosmt.org/issues/mto.22.28.4/mto.22.28.4.kahrs.html]]></description>
+      <itunes:summary><![CDATA[檔案裡只有兩個高音，耳朵卻多聽到第三個音，而且是耳朵自己做出來的！本集有示範聲音（建議戴耳機、中等音量）：一個音停在 1000 赫茲、另一個從 1000 滑到 1300，可以聽到低音從底下往上爬，還有一個較弱的音往下滑；固定的 1000＋1150 赫茲再對照真正的 150 赫茲（這個音量很多人聽不到，因為要夠大聲耳朵才會做出來）。歷史：義大利小提琴家塔替尼說 1714 年拉雙音時聽到「第三個聲音」，1754 年寫進音樂理論書，德國管風琴家索爾格同時期也描述過；據說塔替尼用它檢查學生雙音的音準。原理：亥姆霍茲 1863 年稱為差音（頻率＝兩音相減）；耳蝸裡主動放大聲音的細胞不完全照原樣放大，兩音夠大聲就產生新的振動，所以小聲時差音變弱。和拍頻（很近時一大一小）、粗糙感、消失的基音（需要一整排泛音）不同；合成器的環形調變是把相加、相減的音真的做進訊號裡。1978 年坎普發現耳聲傳射：耳朵會發出微弱聲音，送進兩個音、聽傳回來的新音，用在新生兒聽力篩檢。美國聲音藝術家 Maryanne Amacher 稱之為 ear tones，1999 年專輯《Sound Characters (Making the Third Ear)》。聽這類作品記得保護耳朵。
+
+參考資料：
+Combination tone（維基百科，組合音／差音）：https://en.wikipedia.org/wiki/Combination_tone
+Discover Tartini：塔替尼書信與文獻：https://www.discovertartini.eu/
+Helmholtz (1863) On the Sensations of Tone：https://archive.org/details/onsensationsofto00helmrich
+Kemp (1978) Stimulated acoustic emissions from within the human auditory system, JASA 64：https://doi.org/10.1121/1.382104
+Longitudinal development of DPOAEs in infants（PubMed）：https://pubmed.ncbi.nlm.nih.gov/29369290/
+Maryanne Amacher（維基百科）：https://en.wikipedia.org/wiki/Maryanne_Amacher
+Kahrs, Review of Wild Sound: Maryanne Amacher（Music Theory Online 28.4）：https://mtosmt.org/issues/mto.22.28.4/mto.22.28.4.kahrs.html]]></itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep90.mp3" length="4679617" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep90.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:52</itunes:duration>
+      <itunes:episode>90</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

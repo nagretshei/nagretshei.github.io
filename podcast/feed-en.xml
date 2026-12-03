@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -2562,6 +2562,39 @@ Fairly Trained：取得授權才訓練的 AI 認證: https://www.fairlytrained.o
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:24</itunes:duration>
       <itunes:episode>89</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Two High Tones, One Extra Low Note? Difference Tones and Tartini's Third Sound</title>
+      <description><![CDATA[A sound file has only two high tones, yet your ear hears a third one, made by the ear itself! With listening examples (headphones, medium volume): one tone stays at 1000 Hz while the other glides from 1000 to 1300 Hz, so a low note climbs up from the bottom and a softer one slides down; then 1000 + 1150 Hz with a real 150 Hz for comparison (many people can't hear it at this volume, because the ear only makes it when the tones are loud enough). History: the Italian violinist Giuseppe Tartini said he heard a 'third sound' while playing double stops in 1714 and published it in 1754; the German organist Georg Andreas Sorge described it around the same time; Tartini reportedly used it to check his students' intonation. How it works: Helmholtz (1863) named it the difference tone (its frequency is the difference of the two tones); the cochlea's amplifying cells don't amplify perfectly, so loud tone pairs create a new vibration, which fades at low volume. Not the same as beats, roughness, or the missing fundamental (which needs a row of overtones); a synth's ring modulator puts the sum and difference into the signal itself. In 1978 David Kemp discovered otoacoustic emissions: the ear gives off faint sounds; sending in two tones and listening for the new one coming back is used in newborn hearing screening. Sound artist Maryanne Amacher called them ear tones, on her 1999 album Sound Characters (Making the Third Ear). Protect your ears when listening!
+
+References:
+Combination tone（維基百科，組合音／差音）: https://en.wikipedia.org/wiki/Combination_tone
+Discover Tartini：塔替尼書信與文獻: https://www.discovertartini.eu/
+Helmholtz (1863) On the Sensations of Tone: https://archive.org/details/onsensationsofto00helmrich
+Kemp (1978) Stimulated acoustic emissions from within the human auditory system, JASA 64: https://doi.org/10.1121/1.382104
+Longitudinal development of DPOAEs in infants（PubMed）: https://pubmed.ncbi.nlm.nih.gov/29369290/
+Maryanne Amacher（維基百科）: https://en.wikipedia.org/wiki/Maryanne_Amacher
+Kahrs, Review of Wild Sound: Maryanne Amacher（Music Theory Online 28.4）: https://mtosmt.org/issues/mto.22.28.4/mto.22.28.4.kahrs.html]]></description>
+      <itunes:summary><![CDATA[A sound file has only two high tones, yet your ear hears a third one, made by the ear itself! With listening examples (headphones, medium volume): one tone stays at 1000 Hz while the other glides from 1000 to 1300 Hz, so a low note climbs up from the bottom and a softer one slides down; then 1000 + 1150 Hz with a real 150 Hz for comparison (many people can't hear it at this volume, because the ear only makes it when the tones are loud enough). History: the Italian violinist Giuseppe Tartini said he heard a 'third sound' while playing double stops in 1714 and published it in 1754; the German organist Georg Andreas Sorge described it around the same time; Tartini reportedly used it to check his students' intonation. How it works: Helmholtz (1863) named it the difference tone (its frequency is the difference of the two tones); the cochlea's amplifying cells don't amplify perfectly, so loud tone pairs create a new vibration, which fades at low volume. Not the same as beats, roughness, or the missing fundamental (which needs a row of overtones); a synth's ring modulator puts the sum and difference into the signal itself. In 1978 David Kemp discovered otoacoustic emissions: the ear gives off faint sounds; sending in two tones and listening for the new one coming back is used in newborn hearing screening. Sound artist Maryanne Amacher called them ear tones, on her 1999 album Sound Characters (Making the Third Ear). Protect your ears when listening!
+
+References:
+Combination tone（維基百科，組合音／差音）: https://en.wikipedia.org/wiki/Combination_tone
+Discover Tartini：塔替尼書信與文獻: https://www.discovertartini.eu/
+Helmholtz (1863) On the Sensations of Tone: https://archive.org/details/onsensationsofto00helmrich
+Kemp (1978) Stimulated acoustic emissions from within the human auditory system, JASA 64: https://doi.org/10.1121/1.382104
+Longitudinal development of DPOAEs in infants（PubMed）: https://pubmed.ncbi.nlm.nih.gov/29369290/
+Maryanne Amacher（維基百科）: https://en.wikipedia.org/wiki/Maryanne_Amacher
+Kahrs, Review of Wild Sound: Maryanne Amacher（Music Theory Online 28.4）: https://mtosmt.org/issues/mto.22.28.4/mto.22.28.4.kahrs.html]]></itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep90.mp3" length="1652636" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep90.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:35</itunes:duration>
+      <itunes:episode>90</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
