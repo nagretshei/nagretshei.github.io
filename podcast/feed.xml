@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2595,6 +2595,99 @@ Kahrs, Review of Wild Sound: Maryanne Amacher（Music Theory Online 28.4）：ht
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:52</itunes:duration>
       <itunes:episode>90</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>遊戲裡的腳步聲為什麼聽不膩？隨機變化、材質判斷與會變的配樂</title>
+      <description><![CDATA[遊戲角色走了一千步，腳步聲為什麼聽不膩？本集有示範聲音：先聽八步一模一樣的腳步聲（機關槍效應），再聽四個版本輪流＋隨機微調音高與音量的版本。遊戲會先查地板材質（草地、木板、金屬、水）再挑對應的腳步聲，走、跑、角色重量也不同；被牆擋住的聲音會變小聲、高音被削掉，山洞與小房間有不同殘響，戴耳機還能聽出方向。1980 年代紅白機的音效晶片只有五個聲道（兩個方波、三角波、雜訊、短取樣），音效常會暫時借走音樂的聲道。1991 年盧卡斯藝術公司的 Michael Land 與 Peter McConnell 做出互動音樂系統 iMUSE，首次用在《猴島小英雄2》，換場景時音樂在適合的拍子接上過門。現代互動配樂兩招：換段落（在小節線接到下一段）與疊樂器層（越危險疊越多層），常用 Wwise、FMOD 等音訊中介軟體。
+
+參考資料：
+iMUSE（維基百科）：https://en.wikipedia.org/wiki/IMUSE
+Michael Land（維基百科）：https://en.wikipedia.org/wiki/Michael_Land
+Peter McConnell（維基百科）：https://en.wikipedia.org/wiki/Peter_McConnell
+Audiokinetic Wwise 官網：https://www.audiokinetic.com/
+FMOD 官網：https://www.fmod.com/
+Nintendo Entertainment System 音效晶片 2A03（NESdev Wiki APU）：https://www.nesdev.org/wiki/APU]]></description>
+      <itunes:summary><![CDATA[遊戲角色走了一千步，腳步聲為什麼聽不膩？本集有示範聲音：先聽八步一模一樣的腳步聲（機關槍效應），再聽四個版本輪流＋隨機微調音高與音量的版本。遊戲會先查地板材質（草地、木板、金屬、水）再挑對應的腳步聲，走、跑、角色重量也不同；被牆擋住的聲音會變小聲、高音被削掉，山洞與小房間有不同殘響，戴耳機還能聽出方向。1980 年代紅白機的音效晶片只有五個聲道（兩個方波、三角波、雜訊、短取樣），音效常會暫時借走音樂的聲道。1991 年盧卡斯藝術公司的 Michael Land 與 Peter McConnell 做出互動音樂系統 iMUSE，首次用在《猴島小英雄2》，換場景時音樂在適合的拍子接上過門。現代互動配樂兩招：換段落（在小節線接到下一段）與疊樂器層（越危險疊越多層），常用 Wwise、FMOD 等音訊中介軟體。
+
+參考資料：
+iMUSE（維基百科）：https://en.wikipedia.org/wiki/IMUSE
+Michael Land（維基百科）：https://en.wikipedia.org/wiki/Michael_Land
+Peter McConnell（維基百科）：https://en.wikipedia.org/wiki/Peter_McConnell
+Audiokinetic Wwise 官網：https://www.audiokinetic.com/
+FMOD 官網：https://www.fmod.com/
+Nintendo Entertainment System 音效晶片 2A03（NESdev Wiki APU）：https://www.nesdev.org/wiki/APU]]></itunes:summary>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep91.mp3" length="4114954" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep91.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:17</itunes:duration>
+      <itunes:episode>91</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>為什麼悄悄話會讓頭皮發麻？ASMR的聲音祕密</title>
+      <description><![CDATA[為什麼悄悄話、輕敲、翻書聲會讓人頭皮發麻？ASMR（自發性知覺經絡反應）這個名字是 2010 年網友在網路社團取的，不是醫學名詞；很多人形容從頭頂、後腦勺往脖子和背傳下去的酥麻感，但不是每個人都有。2015 年 Barratt 與 Davis 問卷 475 人：最常見的觸發是悄悄話 75%、專心照顧你 69%、清脆的聲音 64%、慢慢的動作 53%，多數人看影片是為了放鬆或助眠。2018 年雪菲爾大學實驗：有 ASMR 感覺的人看影片時心跳每分鐘平均少 3 下多，皮膚導電度同時上升。錄音祕密：做成兩隻假耳朵的雙耳麥克風（跟假人頭錄音同原理，要戴耳機聽），以及貼得很近錄音，細小聲音變清楚、近接效應讓低音變飽滿。同樣的聲音有人受不了，叫做恨音症。聽 ASMR 助眠記得音量開小聲。
+
+參考資料：
+Barratt & Davis (2015) ASMR: a flow-like mental state, PeerJ：https://peerj.com/articles/851
+Poerio et al. (2018) More than a feeling: ASMR ... changes in affect and physiology, PLOS ONE：https://doi.org/10.1371/journal.pone.0196645
+University of Sheffield 新聞稿：ASMR 與心跳：https://www.sheffield.ac.uk/news/nr/asmr-health-psychological-benefits-1.787541
+Autonomous sensory meridian response（維基百科）：https://en.wikipedia.org/wiki/Autonomous_sensory_meridian_response
+Proximity effect（維基百科，近接效應）：https://en.wikipedia.org/wiki/Proximity_effect_(audio)
+Misophonia（維基百科，恨音症）：https://en.wikipedia.org/wiki/Misophonia]]></description>
+      <itunes:summary><![CDATA[為什麼悄悄話、輕敲、翻書聲會讓人頭皮發麻？ASMR（自發性知覺經絡反應）這個名字是 2010 年網友在網路社團取的，不是醫學名詞；很多人形容從頭頂、後腦勺往脖子和背傳下去的酥麻感，但不是每個人都有。2015 年 Barratt 與 Davis 問卷 475 人：最常見的觸發是悄悄話 75%、專心照顧你 69%、清脆的聲音 64%、慢慢的動作 53%，多數人看影片是為了放鬆或助眠。2018 年雪菲爾大學實驗：有 ASMR 感覺的人看影片時心跳每分鐘平均少 3 下多，皮膚導電度同時上升。錄音祕密：做成兩隻假耳朵的雙耳麥克風（跟假人頭錄音同原理，要戴耳機聽），以及貼得很近錄音，細小聲音變清楚、近接效應讓低音變飽滿。同樣的聲音有人受不了，叫做恨音症。聽 ASMR 助眠記得音量開小聲。
+
+參考資料：
+Barratt & Davis (2015) ASMR: a flow-like mental state, PeerJ：https://peerj.com/articles/851
+Poerio et al. (2018) More than a feeling: ASMR ... changes in affect and physiology, PLOS ONE：https://doi.org/10.1371/journal.pone.0196645
+University of Sheffield 新聞稿：ASMR 與心跳：https://www.sheffield.ac.uk/news/nr/asmr-health-psychological-benefits-1.787541
+Autonomous sensory meridian response（維基百科）：https://en.wikipedia.org/wiki/Autonomous_sensory_meridian_response
+Proximity effect（維基百科，近接效應）：https://en.wikipedia.org/wiki/Proximity_effect_(audio)
+Misophonia（維基百科，恨音症）：https://en.wikipedia.org/wiki/Misophonia]]></itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep92.mp3" length="3760106" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep92.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:03:55</itunes:duration>
+      <itunes:episode>92</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>FM合成：一個旋鈕從單簧管變鐘聲？邊頻、頻率比與調變量</title>
+      <description><![CDATA[只用兩個正弦波，轉一個旋鈕從溫柔變刺亮、改一個比例從單簧管變鐘聲！本集有五段示範聲音（建議戴耳機、中等音量）：①440 赫茲的顫音越轉越快，快到耳朵跟不上就變成新音色（喬寧聽到的那一刻）；②220 赫茲、調變量從 0 慢慢轉大，越來越亮；③頻率比 1:1（所有泛音，亮）與 1:2（只有奇數泛音，空心像單簧管）輪流；④1:1 對照 1:1.4 的鐘聲（非整數比邊頻不再排成泛音列，聽起來像鐘、像和弦；調變量從大變小做出鐘聲的尾巴）；⑤調變量跟著音量走的銅管音（喬寧 1973 年論文）。原理：載波旁邊長出等距的邊頻（載波 ± 1、2、3 倍調變頻率），調變量越大邊頻越多。回扣差音那集：環形調變相乘只有和、差兩個音，FM 是一整排邊頻，耳蝸組合音也是一排等距的音。自己玩：Yamaha DX7 六個運算子、免費開源 Dexed、ChucK 兩個正弦波就能做 FM。
+
+參考資料：
+Chowning (1973) The Synthesis of Complex Audio Spectra by Means of Frequency Modulation, JAES：https://www.aes.org/e-lib/browse.cfm?elib=1954
+Frequency modulation synthesis（維基百科）：https://en.wikipedia.org/wiki/Frequency_modulation_synthesis
+Yamaha DX7（維基百科）：https://en.wikipedia.org/wiki/Yamaha_DX7
+Dexed：免費開源的 DX7 模擬外掛：https://asb2m10.github.io/dexed/
+ChucK 官網：https://chuck.stanford.edu/
+Ring modulation（維基百科，環形調變）：https://en.wikipedia.org/wiki/Ring_modulation]]></description>
+      <itunes:summary><![CDATA[只用兩個正弦波，轉一個旋鈕從溫柔變刺亮、改一個比例從單簧管變鐘聲！本集有五段示範聲音（建議戴耳機、中等音量）：①440 赫茲的顫音越轉越快，快到耳朵跟不上就變成新音色（喬寧聽到的那一刻）；②220 赫茲、調變量從 0 慢慢轉大，越來越亮；③頻率比 1:1（所有泛音，亮）與 1:2（只有奇數泛音，空心像單簧管）輪流；④1:1 對照 1:1.4 的鐘聲（非整數比邊頻不再排成泛音列，聽起來像鐘、像和弦；調變量從大變小做出鐘聲的尾巴）；⑤調變量跟著音量走的銅管音（喬寧 1973 年論文）。原理：載波旁邊長出等距的邊頻（載波 ± 1、2、3 倍調變頻率），調變量越大邊頻越多。回扣差音那集：環形調變相乘只有和、差兩個音，FM 是一整排邊頻，耳蝸組合音也是一排等距的音。自己玩：Yamaha DX7 六個運算子、免費開源 Dexed、ChucK 兩個正弦波就能做 FM。
+
+參考資料：
+Chowning (1973) The Synthesis of Complex Audio Spectra by Means of Frequency Modulation, JAES：https://www.aes.org/e-lib/browse.cfm?elib=1954
+Frequency modulation synthesis（維基百科）：https://en.wikipedia.org/wiki/Frequency_modulation_synthesis
+Yamaha DX7（維基百科）：https://en.wikipedia.org/wiki/Yamaha_DX7
+Dexed：免費開源的 DX7 模擬外掛：https://asb2m10.github.io/dexed/
+ChucK 官網：https://chuck.stanford.edu/
+Ring modulation（維基百科，環形調變）：https://en.wikipedia.org/wiki/Ring_modulation]]></itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep93.mp3" length="5187437" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep93.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:24</itunes:duration>
+      <itunes:episode>93</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

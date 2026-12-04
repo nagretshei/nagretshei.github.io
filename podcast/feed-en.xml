@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -2595,6 +2595,99 @@ Kahrs, Review of Wild Sound: Maryanne Amacher（Music Theory Online 28.4）: htt
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:35</itunes:duration>
       <itunes:episode>90</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Why Don't Game Footsteps Get Old? Random Variation, Surfaces, and Music That Changes</title>
+      <description><![CDATA[Your character takes a thousand steps, so why don't the footsteps get annoying? With a listening example: eight identical steps (the machine gun effect), then several versions in rotation with random pitch and volume changes. Games check the surface underfoot (grass, wood, metal, water) and pick a matching sound set, also varying for walking, running, and character weight; sounds blocked by walls get quieter and lose their highs, caves and small rooms get different reverb, and headphones reveal direction. The 1980s NES sound chip had only five channels (two square waves, triangle, noise, short samples), so sound effects often borrowed a music channel. In 1991, LucasArts composers Michael Land and Peter McConnell created the iMUSE interactive music system, first used in Monkey Island 2, which waits for a good beat and plays a transition when you change scenes. Two modern tricks: switching sections at bar lines and stacking layers as danger rises, often built with audio middleware like Wwise and FMOD.
+
+References:
+iMUSE（維基百科）: https://en.wikipedia.org/wiki/IMUSE
+Michael Land（維基百科）: https://en.wikipedia.org/wiki/Michael_Land
+Peter McConnell（維基百科）: https://en.wikipedia.org/wiki/Peter_McConnell
+Audiokinetic Wwise 官網: https://www.audiokinetic.com/
+FMOD 官網: https://www.fmod.com/
+Nintendo Entertainment System 音效晶片 2A03（NESdev Wiki APU）: https://www.nesdev.org/wiki/APU]]></description>
+      <itunes:summary><![CDATA[Your character takes a thousand steps, so why don't the footsteps get annoying? With a listening example: eight identical steps (the machine gun effect), then several versions in rotation with random pitch and volume changes. Games check the surface underfoot (grass, wood, metal, water) and pick a matching sound set, also varying for walking, running, and character weight; sounds blocked by walls get quieter and lose their highs, caves and small rooms get different reverb, and headphones reveal direction. The 1980s NES sound chip had only five channels (two square waves, triangle, noise, short samples), so sound effects often borrowed a music channel. In 1991, LucasArts composers Michael Land and Peter McConnell created the iMUSE interactive music system, first used in Monkey Island 2, which waits for a good beat and plays a transition when you change scenes. Two modern tricks: switching sections at bar lines and stacking layers as danger rises, often built with audio middleware like Wwise and FMOD.
+
+References:
+iMUSE（維基百科）: https://en.wikipedia.org/wiki/IMUSE
+Michael Land（維基百科）: https://en.wikipedia.org/wiki/Michael_Land
+Peter McConnell（維基百科）: https://en.wikipedia.org/wiki/Peter_McConnell
+Audiokinetic Wwise 官網: https://www.audiokinetic.com/
+FMOD 官網: https://www.fmod.com/
+Nintendo Entertainment System 音效晶片 2A03（NESdev Wiki APU）: https://www.nesdev.org/wiki/APU]]></itunes:summary>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep91.mp3" length="3934710" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep91.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:06</itunes:duration>
+      <itunes:episode>91</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Why Do Whispers Give You Tingles? The Sound Secrets of ASMR</title>
+      <description><![CDATA[Why do whispers, gentle tapping, and page turning make some people's scalps tingle? The name ASMR (Autonomous Sensory Meridian Response) was coined in 2010 in an online group; it isn't a medical term. Many people describe tingles moving from the top or back of the head down the neck and back, but not everyone feels them. A 2015 survey of 475 people by Barratt and Davis found the top triggers were whispering (75%), personal attention (69%), crisp sounds (64%), and slow movements (53%), and most people watch to relax or sleep. A 2018 University of Sheffield study found that people who experience ASMR had their heart rate drop by a little over three beats per minute while watching, while skin conductance rose. Recording secrets: binaural microphones shaped like two ears (the same idea as dummy head recording, so use headphones) and very close miking, which brings out tiny sounds and, through the proximity effect, fuller bass. Some people can't stand these sounds, which is called misophonia. Keep the volume low if you use ASMR to fall asleep.
+
+References:
+Barratt & Davis (2015) ASMR: a flow-like mental state, PeerJ: https://peerj.com/articles/851
+Poerio et al. (2018) More than a feeling: ASMR ... changes in affect and physiology, PLOS ONE: https://doi.org/10.1371/journal.pone.0196645
+University of Sheffield 新聞稿：ASMR 與心跳: https://www.sheffield.ac.uk/news/nr/asmr-health-psychological-benefits-1.787541
+Autonomous sensory meridian response（維基百科）: https://en.wikipedia.org/wiki/Autonomous_sensory_meridian_response
+Proximity effect（維基百科，近接效應）: https://en.wikipedia.org/wiki/Proximity_effect_(audio)
+Misophonia（維基百科，恨音症）: https://en.wikipedia.org/wiki/Misophonia]]></description>
+      <itunes:summary><![CDATA[Why do whispers, gentle tapping, and page turning make some people's scalps tingle? The name ASMR (Autonomous Sensory Meridian Response) was coined in 2010 in an online group; it isn't a medical term. Many people describe tingles moving from the top or back of the head down the neck and back, but not everyone feels them. A 2015 survey of 475 people by Barratt and Davis found the top triggers were whispering (75%), personal attention (69%), crisp sounds (64%), and slow movements (53%), and most people watch to relax or sleep. A 2018 University of Sheffield study found that people who experience ASMR had their heart rate drop by a little over three beats per minute while watching, while skin conductance rose. Recording secrets: binaural microphones shaped like two ears (the same idea as dummy head recording, so use headphones) and very close miking, which brings out tiny sounds and, through the proximity effect, fuller bass. Some people can't stand these sounds, which is called misophonia. Keep the volume low if you use ASMR to fall asleep.
+
+References:
+Barratt & Davis (2015) ASMR: a flow-like mental state, PeerJ: https://peerj.com/articles/851
+Poerio et al. (2018) More than a feeling: ASMR ... changes in affect and physiology, PLOS ONE: https://doi.org/10.1371/journal.pone.0196645
+University of Sheffield 新聞稿：ASMR 與心跳: https://www.sheffield.ac.uk/news/nr/asmr-health-psychological-benefits-1.787541
+Autonomous sensory meridian response（維基百科）: https://en.wikipedia.org/wiki/Autonomous_sensory_meridian_response
+Proximity effect（維基百科，近接效應）: https://en.wikipedia.org/wiki/Proximity_effect_(audio)
+Misophonia（維基百科，恨音症）: https://en.wikipedia.org/wiki/Misophonia]]></itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep92.mp3" length="3572758" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep92.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:03:43</itunes:duration>
+      <itunes:episode>92</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>FM Synthesis: One Knob from Clarinet to Bell? Sidebands, Ratios, and Modulation Index</title>
+      <description><![CDATA[With just two sine waves, one knob takes the sound from soft to bright, and one ratio turns a clarinet into a bell! Five listening examples (headphones, medium volume): (1) a 440 Hz vibrato that speeds up until it becomes a new tone, the moment John Chowning heard; (2) a 220 Hz tone with the modulation index slowly rising, getting brighter; (3) ratios of 1:1 (all harmonics, bright) and 1:2 (odd harmonics only, hollow like a clarinet); (4) 1:1 versus bells at 1:1.4 (non-integer ratios break the harmonic series, sounding like bells or chords, with a shrinking index giving the bell its tail); (5) brass tones whose index follows the volume, from Chowning's 1973 paper. How it works: evenly spaced sidebands appear around the carrier at plus and minus one, two, three times the modulator frequency, and a bigger index means more sidebands. Back to difference tones: ring modulation adds only the sum and difference, FM adds a whole row, and the cochlea's combination tones form an evenly spaced row too. Try it: the Yamaha DX7's six operators, the free open-source Dexed, or two sine waves in ChucK.
+
+References:
+Chowning (1973) The Synthesis of Complex Audio Spectra by Means of Frequency Modulation, JAES: https://www.aes.org/e-lib/browse.cfm?elib=1954
+Frequency modulation synthesis（維基百科）: https://en.wikipedia.org/wiki/Frequency_modulation_synthesis
+Yamaha DX7（維基百科）: https://en.wikipedia.org/wiki/Yamaha_DX7
+Dexed：免費開源的 DX7 模擬外掛: https://asb2m10.github.io/dexed/
+ChucK 官網: https://chuck.stanford.edu/
+Ring modulation（維基百科，環形調變）: https://en.wikipedia.org/wiki/Ring_modulation]]></description>
+      <itunes:summary><![CDATA[With just two sine waves, one knob takes the sound from soft to bright, and one ratio turns a clarinet into a bell! Five listening examples (headphones, medium volume): (1) a 440 Hz vibrato that speeds up until it becomes a new tone, the moment John Chowning heard; (2) a 220 Hz tone with the modulation index slowly rising, getting brighter; (3) ratios of 1:1 (all harmonics, bright) and 1:2 (odd harmonics only, hollow like a clarinet); (4) 1:1 versus bells at 1:1.4 (non-integer ratios break the harmonic series, sounding like bells or chords, with a shrinking index giving the bell its tail); (5) brass tones whose index follows the volume, from Chowning's 1973 paper. How it works: evenly spaced sidebands appear around the carrier at plus and minus one, two, three times the modulator frequency, and a bigger index means more sidebands. Back to difference tones: ring modulation adds only the sum and difference, FM adds a whole row, and the cochlea's combination tones form an evenly spaced row too. Try it: the Yamaha DX7's six operators, the free open-source Dexed, or two sine waves in ChucK.
+
+References:
+Chowning (1973) The Synthesis of Complex Audio Spectra by Means of Frequency Modulation, JAES: https://www.aes.org/e-lib/browse.cfm?elib=1954
+Frequency modulation synthesis（維基百科）: https://en.wikipedia.org/wiki/Frequency_modulation_synthesis
+Yamaha DX7（維基百科）: https://en.wikipedia.org/wiki/Yamaha_DX7
+Dexed：免費開源的 DX7 模擬外掛: https://asb2m10.github.io/dexed/
+ChucK 官網: https://chuck.stanford.edu/
+Ring modulation（維基百科，環形調變）: https://en.wikipedia.org/wiki/Ring_modulation]]></itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep93.mp3" length="5190678" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep93.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:24</itunes:duration>
+      <itunes:episode>93</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
