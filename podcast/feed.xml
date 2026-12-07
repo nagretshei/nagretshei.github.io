@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2688,6 +2688,35 @@ Ring modulation（維基百科，環形調變）：https://en.wikipedia.org/wiki
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:24</itunes:duration>
       <itunes:episode>93</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>Shazam怎麼十秒認出一首歌？音訊指紋：星星地圖、配對與時間投票</title>
+      <description><![CDATA[在吵雜的咖啡廳錄十秒，Shazam 就能從上千萬首歌裡找到答案，祕密是「音訊指紋」。為什麼不能直接比對波形？同一首歌經過喇叭、房間和手機麥克風，波形早就變了樣。第一步：把歌畫成頻譜圖，只留下最亮的點，變成一張星星地圖；本集示範音（建議戴耳機）先播乾淨的小旋律，再播加了咖啡廳吵雜聲的版本，我們用小程式實測，吵雜版還找得到約七成的星星。第二步：兩顆星星配成一組指紋（兩個頻率加上時間差），比單顆星星獨特得多。第三步：排成一直線才算數，從吵雜版中間錄 2.5 秒去查，撞到的 37 組指紋裡有 24 組指向同一個時間差，答案就出來了。現場版、哼歌為什麼不行？因為星星位置跟錄音版不一樣；Google 的哼歌搜尋改用神經網路比旋律。生活裡的音訊指紋：YouTube Content ID、統計電視廣告到底播了幾次等。
+
+參考資料：
+Wang (2003) An Industrial-Strength Audio Search Algorithm, ISMIR：https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf
+Shazam（維基百科）：https://en.wikipedia.org/wiki/Shazam_(application)
+Acoustic fingerprint（維基百科）：https://en.wikipedia.org/wiki/Acoustic_fingerprint
+Google (2020) The machine learning behind hum to search：https://blog.research.google/2020/11/the-machine-learning-behind-hum-to.html
+YouTube Content ID 運作方式：https://support.google.com/youtube/answer/2797370]]></description>
+      <itunes:summary><![CDATA[在吵雜的咖啡廳錄十秒，Shazam 就能從上千萬首歌裡找到答案，祕密是「音訊指紋」。為什麼不能直接比對波形？同一首歌經過喇叭、房間和手機麥克風，波形早就變了樣。第一步：把歌畫成頻譜圖，只留下最亮的點，變成一張星星地圖；本集示範音（建議戴耳機）先播乾淨的小旋律，再播加了咖啡廳吵雜聲的版本，我們用小程式實測，吵雜版還找得到約七成的星星。第二步：兩顆星星配成一組指紋（兩個頻率加上時間差），比單顆星星獨特得多。第三步：排成一直線才算數，從吵雜版中間錄 2.5 秒去查，撞到的 37 組指紋裡有 24 組指向同一個時間差，答案就出來了。現場版、哼歌為什麼不行？因為星星位置跟錄音版不一樣；Google 的哼歌搜尋改用神經網路比旋律。生活裡的音訊指紋：YouTube Content ID、統計電視廣告到底播了幾次等。
+
+參考資料：
+Wang (2003) An Industrial-Strength Audio Search Algorithm, ISMIR：https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf
+Shazam（維基百科）：https://en.wikipedia.org/wiki/Shazam_(application)
+Acoustic fingerprint（維基百科）：https://en.wikipedia.org/wiki/Acoustic_fingerprint
+Google (2020) The machine learning behind hum to search：https://blog.research.google/2020/11/the-machine-learning-behind-hum-to.html
+YouTube Content ID 運作方式：https://support.google.com/youtube/answer/2797370]]></itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep94.mp3" length="4185171" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep94.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:22</itunes:duration>
+      <itunes:episode>94</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -2688,6 +2688,35 @@ Ring modulation（維基百科，環形調變）: https://en.wikipedia.org/wiki/
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:24</itunes:duration>
       <itunes:episode>93</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>How Does Shazam Recognize a Song in Ten Seconds? Audio Fingerprinting: Star Maps, Pairs, and Time Voting</title>
+      <description><![CDATA[Record ten seconds in a noisy café and Shazam finds the song among tens of millions, thanks to audio fingerprinting. Why not compare waveforms directly? After speakers, a room, and a phone mic, the waveform has changed completely. Step one: turn the song into a spectrogram and keep only the brightest points, a star map. In the listening example (headphones recommended) you hear a short clean melody and then the same melody with café noise; our small test program still found about 70% of the stars in the noisy version. Step two: pair two stars into one fingerprint (two frequencies plus a time gap), far more unique than a single star. Step three: matches only count when they line up. Querying 2.5 seconds from the middle of the noisy version, 24 of the 37 matching fingerprints pointed to the same time offset, and that is the answer. Why don't live versions or humming work? The stars sit in different places; Google's hum to search uses neural networks to compare melodies instead. Audio fingerprints in daily life: YouTube Content ID, counting how many times a TV ad aired, and more.
+
+References:
+Wang (2003) An Industrial-Strength Audio Search Algorithm, ISMIR: https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf
+Shazam（維基百科）: https://en.wikipedia.org/wiki/Shazam_(application)
+Acoustic fingerprint（維基百科）: https://en.wikipedia.org/wiki/Acoustic_fingerprint
+Google (2020) The machine learning behind hum to search: https://blog.research.google/2020/11/the-machine-learning-behind-hum-to.html
+YouTube Content ID 運作方式: https://support.google.com/youtube/answer/2797370]]></description>
+      <itunes:summary><![CDATA[Record ten seconds in a noisy café and Shazam finds the song among tens of millions, thanks to audio fingerprinting. Why not compare waveforms directly? After speakers, a room, and a phone mic, the waveform has changed completely. Step one: turn the song into a spectrogram and keep only the brightest points, a star map. In the listening example (headphones recommended) you hear a short clean melody and then the same melody with café noise; our small test program still found about 70% of the stars in the noisy version. Step two: pair two stars into one fingerprint (two frequencies plus a time gap), far more unique than a single star. Step three: matches only count when they line up. Querying 2.5 seconds from the middle of the noisy version, 24 of the 37 matching fingerprints pointed to the same time offset, and that is the answer. Why don't live versions or humming work? The stars sit in different places; Google's hum to search uses neural networks to compare melodies instead. Audio fingerprints in daily life: YouTube Content ID, counting how many times a TV ad aired, and more.
+
+References:
+Wang (2003) An Industrial-Strength Audio Search Algorithm, ISMIR: https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf
+Shazam（維基百科）: https://en.wikipedia.org/wiki/Shazam_(application)
+Acoustic fingerprint（維基百科）: https://en.wikipedia.org/wiki/Acoustic_fingerprint
+Google (2020) The machine learning behind hum to search: https://blog.research.google/2020/11/the-machine-learning-behind-hum-to.html
+YouTube Content ID 運作方式: https://support.google.com/youtube/answer/2797370]]></itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep94.mp3" length="4097714" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep94.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:16</itunes:duration>
+      <itunes:episode>94</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
