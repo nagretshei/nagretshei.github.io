@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -2717,6 +2717,39 @@ YouTube Content ID 運作方式: https://support.google.com/youtube/answer/27973
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:16</itunes:duration>
       <itunes:episode>94</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>A Burst of Random Numbers Becomes a Guitar? The Karplus-Strong Plucked-String Algorithm: A Row of Boxes and an Average | Physical Modeling Synthesis</title>
+      <description><![CDATA[A burst of noise plus a simple average makes a sound a lot like a plucked guitar! When a real string is plucked, the wave runs back and forth between the two ends; one round trip sets the pitch, and high overtones lose energy faster. Karplus-Strong (1983) turns this into a row of boxes: read the front box and send it to the speaker, average it with the next box, and put the result at the back. Four listening examples (headphones, medium volume): (1) noise, then looping without averaging (an endless buzz), then looping with averaging (a plucked string); (2) a little melody where each note just uses a different number of boxes, ending with six strings strummed together; (3) bright and long (less sanding) versus dull and short (smoothed starting noise, more loss per lap); (4) one low string, then a drum rhythm made by randomly flipping signs. Averaging is like sanding off sharp edges, which filters out high frequencies, so the high overtones fade first, just like a real string; it needs only additions, so cheap 1980s chips could run it. The number of boxes sets the pitch: at 44,100 boxes per second, 200 boxes gives about 220 Hz, and half as many is an octave higher. The physical modeling family: Jaffe and Julius Smith's 1983 extensions (more accurate pitch, pluck position), Jaffe's piece Silicon Valley Breakdown, Smith's digital waveguides and the 1994 Yamaha VL1, and StifKarp and Mandolin in ChucK.
+
+References:
+Karplus & Strong (1983) Digital Synthesis of Plucked-String and Drum Timbres, Computer Music Journal 7(2): https://doi.org/10.2307/3680062
+Jaffe & Smith (1983) Extensions of the Karplus-Strong Plucked-String Algorithm, Computer Music Journal 7(2): https://doi.org/10.2307/3680063
+Karplus–Strong string synthesis（維基百科）: https://en.wikipedia.org/wiki/Karplus%E2%80%93Strong_string_synthesis
+Julius O. Smith：Physical Audio Signal Processing（線上書，數位波導）: https://ccrma.stanford.edu/~jos/pasp/
+Yamaha VL1（維基百科）: https://en.wikipedia.org/wiki/Yamaha_VL1
+STK Synthesis ToolKit（Perry Cook & Gary Scavone）: https://ccrma.stanford.edu/software/stk/
+ChucK 官網: https://chuck.stanford.edu/]]></description>
+      <itunes:summary><![CDATA[A burst of noise plus a simple average makes a sound a lot like a plucked guitar! When a real string is plucked, the wave runs back and forth between the two ends; one round trip sets the pitch, and high overtones lose energy faster. Karplus-Strong (1983) turns this into a row of boxes: read the front box and send it to the speaker, average it with the next box, and put the result at the back. Four listening examples (headphones, medium volume): (1) noise, then looping without averaging (an endless buzz), then looping with averaging (a plucked string); (2) a little melody where each note just uses a different number of boxes, ending with six strings strummed together; (3) bright and long (less sanding) versus dull and short (smoothed starting noise, more loss per lap); (4) one low string, then a drum rhythm made by randomly flipping signs. Averaging is like sanding off sharp edges, which filters out high frequencies, so the high overtones fade first, just like a real string; it needs only additions, so cheap 1980s chips could run it. The number of boxes sets the pitch: at 44,100 boxes per second, 200 boxes gives about 220 Hz, and half as many is an octave higher. The physical modeling family: Jaffe and Julius Smith's 1983 extensions (more accurate pitch, pluck position), Jaffe's piece Silicon Valley Breakdown, Smith's digital waveguides and the 1994 Yamaha VL1, and StifKarp and Mandolin in ChucK.
+
+References:
+Karplus & Strong (1983) Digital Synthesis of Plucked-String and Drum Timbres, Computer Music Journal 7(2): https://doi.org/10.2307/3680062
+Jaffe & Smith (1983) Extensions of the Karplus-Strong Plucked-String Algorithm, Computer Music Journal 7(2): https://doi.org/10.2307/3680063
+Karplus–Strong string synthesis（維基百科）: https://en.wikipedia.org/wiki/Karplus%E2%80%93Strong_string_synthesis
+Julius O. Smith：Physical Audio Signal Processing（線上書，數位波導）: https://ccrma.stanford.edu/~jos/pasp/
+Yamaha VL1（維基百科）: https://en.wikipedia.org/wiki/Yamaha_VL1
+STK Synthesis ToolKit（Perry Cook & Gary Scavone）: https://ccrma.stanford.edu/software/stk/
+ChucK 官網: https://chuck.stanford.edu/]]></itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep95.mp3" length="5342815" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep95.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:34</itunes:duration>
+      <itunes:episode>95</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

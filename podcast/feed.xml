@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2717,6 +2717,39 @@ YouTube Content ID 運作方式：https://support.google.com/youtube/answer/2797
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:22</itunes:duration>
       <itunes:episode>94</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>一串亂數怎麼變成吉他聲？Karplus-Strong 撥弦演算法：一排格子、平均一下｜物理模型合成</title>
+      <description><![CDATA[只要一團雜訊，加上「平均」，就能做出很像吉他的撥弦聲！真的弦被撥了以後，波在兩端之間來回跑，來回一趟決定音高，高音的能量掉得比較快。Karplus-Strong（1983）把它變成一排格子：讀出最前面那格送去喇叭、跟下一格平均、放回最後面。本集有四段示範聲音（建議戴耳機、中等音量）：①雜訊 → 只轉圈不平均（嗡嗡不停）→ 轉圈加平均（變成撥弦）；②換格子數就換音高的小旋律，最後六條弦一起撥；③少磨一點的亮又久 vs 亂數先抹平、每圈多掉一點的悶又短；④一根低音弦，再聽隨機翻正負號後變成鼓的節奏。平均就像砂紙磨掉尖角＝濾掉高頻，所以頻譜上高音先安靜，跟真的弦一樣；只要加法，八零年代便宜晶片就跑得動。格子數決定音高：每秒 44100 格，200 格約 220 赫茲，少一半高八度。物理模型合成的家族：Jaffe & Julius Smith 1983 擴充版（音高更準、撥弦位置），Jaffe 作品 Silicon Valley Breakdown，Smith 的數位波導與 1994 年 Yamaha VL1，ChucK 裡的 StifKarp、Mandolin。
+
+參考資料：
+Karplus & Strong (1983) Digital Synthesis of Plucked-String and Drum Timbres, Computer Music Journal 7(2)：https://doi.org/10.2307/3680062
+Jaffe & Smith (1983) Extensions of the Karplus-Strong Plucked-String Algorithm, Computer Music Journal 7(2)：https://doi.org/10.2307/3680063
+Karplus–Strong string synthesis（維基百科）：https://en.wikipedia.org/wiki/Karplus%E2%80%93Strong_string_synthesis
+Julius O. Smith：Physical Audio Signal Processing（線上書，數位波導）：https://ccrma.stanford.edu/~jos/pasp/
+Yamaha VL1（維基百科）：https://en.wikipedia.org/wiki/Yamaha_VL1
+STK Synthesis ToolKit（Perry Cook & Gary Scavone）：https://ccrma.stanford.edu/software/stk/
+ChucK 官網：https://chuck.stanford.edu/]]></description>
+      <itunes:summary><![CDATA[只要一團雜訊，加上「平均」，就能做出很像吉他的撥弦聲！真的弦被撥了以後，波在兩端之間來回跑，來回一趟決定音高，高音的能量掉得比較快。Karplus-Strong（1983）把它變成一排格子：讀出最前面那格送去喇叭、跟下一格平均、放回最後面。本集有四段示範聲音（建議戴耳機、中等音量）：①雜訊 → 只轉圈不平均（嗡嗡不停）→ 轉圈加平均（變成撥弦）；②換格子數就換音高的小旋律，最後六條弦一起撥；③少磨一點的亮又久 vs 亂數先抹平、每圈多掉一點的悶又短；④一根低音弦，再聽隨機翻正負號後變成鼓的節奏。平均就像砂紙磨掉尖角＝濾掉高頻，所以頻譜上高音先安靜，跟真的弦一樣；只要加法，八零年代便宜晶片就跑得動。格子數決定音高：每秒 44100 格，200 格約 220 赫茲，少一半高八度。物理模型合成的家族：Jaffe & Julius Smith 1983 擴充版（音高更準、撥弦位置），Jaffe 作品 Silicon Valley Breakdown，Smith 的數位波導與 1994 年 Yamaha VL1，ChucK 裡的 StifKarp、Mandolin。
+
+參考資料：
+Karplus & Strong (1983) Digital Synthesis of Plucked-String and Drum Timbres, Computer Music Journal 7(2)：https://doi.org/10.2307/3680062
+Jaffe & Smith (1983) Extensions of the Karplus-Strong Plucked-String Algorithm, Computer Music Journal 7(2)：https://doi.org/10.2307/3680063
+Karplus–Strong string synthesis（維基百科）：https://en.wikipedia.org/wiki/Karplus%E2%80%93Strong_string_synthesis
+Julius O. Smith：Physical Audio Signal Processing（線上書，數位波導）：https://ccrma.stanford.edu/~jos/pasp/
+Yamaha VL1（維基百科）：https://en.wikipedia.org/wiki/Yamaha_VL1
+STK Synthesis ToolKit（Perry Cook & Gary Scavone）：https://ccrma.stanford.edu/software/stk/
+ChucK 官網：https://chuck.stanford.edu/]]></itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep95.mp3" length="5016910" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep95.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:14</itunes:duration>
+      <itunes:episode>95</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
