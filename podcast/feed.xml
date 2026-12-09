@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2750,6 +2750,37 @@ ChucK 官網：https://chuck.stanford.edu/]]></itunes:summary>
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:14</itunes:duration>
       <itunes:episode>95</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>串流平台怎麼猜中你喜歡的歌？音樂推薦系統：協同過濾、歌曲地圖與冷啟動</title>
+      <description><![CDATA[每週一的推薦歌單，裡面的歌你沒聽過卻常常喜歡，它是怎麼猜中的？最早的做法是請人來聽：Pandora 2000 年開始的「音樂基因組計畫」，由音樂分析師替每首歌標上最多約 400 個特徵，一首要花 20～30 分鐘，追不上每天十萬首以上的新歌。協同過濾：電腦不用聽歌，只看大家聽了什麼——你和小明口味像，小明喜歡的歌就推給你；聽完、按愛心、加進歌單都是線索。把巨大的聽歌表格壓縮成每首歌幾個數字，就像地圖座標，小皮實測：電腦只知道誰聽了哪些歌，算出的地圖上爵士、搖滾、電子自己分成三群。冷啟動：新歌沒人聽過怎麼辦？2013 年 van den Oord、Dieleman 等人讓神經網路直接聽聲音，猜它在地圖上的位置，也可以讀網路樂評。2015 年 7 月 Spotify 推出 Discover Weekly（每週新發現），從內部黑客週專案起家，混合協同過濾、聲音分析與文字資料。最後談探索與利用、熱門偏差，以及讓推薦更懂你的小撇步。
+
+參考資料：
+van den Oord, Dieleman & Schrauwen (2013) Deep content-based music recommendation, NeurIPS：https://papers.nips.cc/paper/5004-deep-content-based-music-recommendation
+Hu, Koren & Volinsky (2008) Collaborative Filtering for Implicit Feedback Datasets, ICDM：https://doi.org/10.1109/ICDM.2008.22
+Spotify Engineering (2015) What made Discover Weekly one of our most successful feature launches to date?：https://engineering.atspotify.com/2015/11/what-made-discover-weekly-one-of-our-most-successful-feature-launches-to-date
+IEEE Spectrum: The little hack that could — the story of Spotify's Discover Weekly：https://spectrum.ieee.org/the-little-hack-that-could-the-story-of-spotifys-discover-weekly-recommendation-engine
+Pandora: About The Music Genome Project：https://www.pandora.com/corporate/mgp.shtml
+McInerney et al. (2018) Explore, Exploit, and Explain, RecSys：https://doi.org/10.1145/3240323.3240354]]></description>
+      <itunes:summary><![CDATA[每週一的推薦歌單，裡面的歌你沒聽過卻常常喜歡，它是怎麼猜中的？最早的做法是請人來聽：Pandora 2000 年開始的「音樂基因組計畫」，由音樂分析師替每首歌標上最多約 400 個特徵，一首要花 20～30 分鐘，追不上每天十萬首以上的新歌。協同過濾：電腦不用聽歌，只看大家聽了什麼——你和小明口味像，小明喜歡的歌就推給你；聽完、按愛心、加進歌單都是線索。把巨大的聽歌表格壓縮成每首歌幾個數字，就像地圖座標，小皮實測：電腦只知道誰聽了哪些歌，算出的地圖上爵士、搖滾、電子自己分成三群。冷啟動：新歌沒人聽過怎麼辦？2013 年 van den Oord、Dieleman 等人讓神經網路直接聽聲音，猜它在地圖上的位置，也可以讀網路樂評。2015 年 7 月 Spotify 推出 Discover Weekly（每週新發現），從內部黑客週專案起家，混合協同過濾、聲音分析與文字資料。最後談探索與利用、熱門偏差，以及讓推薦更懂你的小撇步。
+
+參考資料：
+van den Oord, Dieleman & Schrauwen (2013) Deep content-based music recommendation, NeurIPS：https://papers.nips.cc/paper/5004-deep-content-based-music-recommendation
+Hu, Koren & Volinsky (2008) Collaborative Filtering for Implicit Feedback Datasets, ICDM：https://doi.org/10.1109/ICDM.2008.22
+Spotify Engineering (2015) What made Discover Weekly one of our most successful feature launches to date?：https://engineering.atspotify.com/2015/11/what-made-discover-weekly-one-of-our-most-successful-feature-launches-to-date
+IEEE Spectrum: The little hack that could — the story of Spotify's Discover Weekly：https://spectrum.ieee.org/the-little-hack-that-could-the-story-of-spotifys-discover-weekly-recommendation-engine
+Pandora: About The Music Genome Project：https://www.pandora.com/corporate/mgp.shtml
+McInerney et al. (2018) Explore, Exploit, and Explain, RecSys：https://doi.org/10.1145/3240323.3240354]]></itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep96.mp3" length="3791453" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep96.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:03:57</itunes:duration>
+      <itunes:episode>96</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

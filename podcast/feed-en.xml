@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -2750,6 +2750,37 @@ ChucK 官網: https://chuck.stanford.edu/]]></itunes:summary>
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:34</itunes:duration>
       <itunes:episode>95</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>How Does Your Streaming App Guess the Songs You Like? Music Recommendation: Collaborative Filtering, Song Maps, and Cold Start</title>
+      <description><![CDATA[Every Monday there's a playlist made just for you, full of songs you've never heard but often like. How does it guess? The first approach was to ask people: starting in 2000, Pandora's Music Genome Project had trained analysts tag each song with up to about 400 characteristics, at 20 to 30 minutes per song, far too slow for the 100,000+ new songs uploaded every day. Collaborative filtering doesn't listen at all; it only looks at what everyone plays: you and Xiao Ming share a taste, so Xiao Ming's favorites get recommended to you, and listening all the way through, tapping the heart, or adding to a playlist are all clues. Squeezing the huge listening table down gives each song a few numbers, like coordinates on a map; in Little Pi's small experiment, knowing only who listened to what, jazz, rock, and electronic songs split into three groups on their own. Cold start: what about a brand new song nobody has played? In 2013, van den Oord, Dieleman, and colleagues had a neural network listen to the audio and guess its place on the map; web text like reviews helps too. Spotify's Discover Weekly (July 2015), born as a hack week project, mixes collaborative filtering, audio analysis, and text. Plus: explore vs. exploit, popularity bias, and tips to help your recommendations understand you.
+
+References:
+van den Oord, Dieleman & Schrauwen (2013) Deep content-based music recommendation, NeurIPS: https://papers.nips.cc/paper/5004-deep-content-based-music-recommendation
+Hu, Koren & Volinsky (2008) Collaborative Filtering for Implicit Feedback Datasets, ICDM: https://doi.org/10.1109/ICDM.2008.22
+Spotify Engineering (2015) What made Discover Weekly one of our most successful feature launches to date?: https://engineering.atspotify.com/2015/11/what-made-discover-weekly-one-of-our-most-successful-feature-launches-to-date
+IEEE Spectrum: The little hack that could — the story of Spotify's Discover Weekly: https://spectrum.ieee.org/the-little-hack-that-could-the-story-of-spotifys-discover-weekly-recommendation-engine
+Pandora: About The Music Genome Project: https://www.pandora.com/corporate/mgp.shtml
+McInerney et al. (2018) Explore, Exploit, and Explain, RecSys: https://doi.org/10.1145/3240323.3240354]]></description>
+      <itunes:summary><![CDATA[Every Monday there's a playlist made just for you, full of songs you've never heard but often like. How does it guess? The first approach was to ask people: starting in 2000, Pandora's Music Genome Project had trained analysts tag each song with up to about 400 characteristics, at 20 to 30 minutes per song, far too slow for the 100,000+ new songs uploaded every day. Collaborative filtering doesn't listen at all; it only looks at what everyone plays: you and Xiao Ming share a taste, so Xiao Ming's favorites get recommended to you, and listening all the way through, tapping the heart, or adding to a playlist are all clues. Squeezing the huge listening table down gives each song a few numbers, like coordinates on a map; in Little Pi's small experiment, knowing only who listened to what, jazz, rock, and electronic songs split into three groups on their own. Cold start: what about a brand new song nobody has played? In 2013, van den Oord, Dieleman, and colleagues had a neural network listen to the audio and guess its place on the map; web text like reviews helps too. Spotify's Discover Weekly (July 2015), born as a hack week project, mixes collaborative filtering, audio analysis, and text. Plus: explore vs. exploit, popularity bias, and tips to help your recommendations understand you.
+
+References:
+van den Oord, Dieleman & Schrauwen (2013) Deep content-based music recommendation, NeurIPS: https://papers.nips.cc/paper/5004-deep-content-based-music-recommendation
+Hu, Koren & Volinsky (2008) Collaborative Filtering for Implicit Feedback Datasets, ICDM: https://doi.org/10.1109/ICDM.2008.22
+Spotify Engineering (2015) What made Discover Weekly one of our most successful feature launches to date?: https://engineering.atspotify.com/2015/11/what-made-discover-weekly-one-of-our-most-successful-feature-launches-to-date
+IEEE Spectrum: The little hack that could — the story of Spotify's Discover Weekly: https://spectrum.ieee.org/the-little-hack-that-could-the-story-of-spotifys-discover-weekly-recommendation-engine
+Pandora: About The Music Genome Project: https://www.pandora.com/corporate/mgp.shtml
+McInerney et al. (2018) Explore, Exploit, and Explain, RecSys: https://doi.org/10.1145/3240323.3240354]]></itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep96.mp3" length="4028751" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep96.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:12</itunes:duration>
+      <itunes:episode>96</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
