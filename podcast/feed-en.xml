@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -2781,6 +2781,39 @@ McInerney et al. (2018) Explore, Exploit, and Explain, RecSys: https://doi.org/1
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:12</itunes:duration>
       <itunes:episode>96</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Cutting Sound into Ten Thousand Grains of Sand: Granular Synthesis | Slow Down Without Pitch Change, Freeze Time, Turn Sound into Clouds</title>
+      <description><![CDATA[Cut a sound into tens of thousands of tiny pieces and scatter them back out like sand, and you can slow it down without it getting deeper, make time stand still, and turn a chord into a cloud. In 1947 the physicist Dennis Gabor proposed "acoustical quanta": sound pictured as a grid of tiny particles in time and pitch, like the pixels of a photo (he later invented holography and won the Nobel Prize in Physics). How to make one grain: cut a 1 to 100 millisecond slice and give it a bell-shaped volume curve so it doesn't pop. Four listening examples (headphones, medium volume): (1) one grain, then 8, 60, and 600 grains per second, from raindrops to a sparkling sheet; (2) Little Pi's voice, slowed three times like tape (a monster!), then slowed three times with grains (same pitch); (3) same speed, new pitch: an octave up and a fifth down; (4) freezing a plucked chord into a slowly drifting cloud. History: Xenakis splicing tape in the late 1950s, Curtis Roads on a computer around 1974, and Barry Truax in real time in 1986 with Riverrun. The five knobs: grain size, density, position, pitch, randomness; tools include Mutable Instruments Clouds, Ableton Granulator, Logic Alchemy, and ChucK's LiSa.
+
+References:
+Gabor (1947) Acoustical Quanta and the Theory of Hearing, Nature 159: https://doi.org/10.1038/159591a0
+Granular synthesis - Wikipedia: https://en.wikipedia.org/wiki/Granular_synthesis
+Curtis Roads: Microsound (MIT Press, 2001): https://mitpress.mit.edu/9780262681544/microsound/
+Barry Truax: Granular Synthesis (Simon Fraser University): https://www.sfu.ca/~truax/gran.html
+Truax (1988) Real-Time Granular Synthesis with a Digital Signal Processor, Computer Music Journal 12(2): https://doi.org/10.2307/3679938
+Mutable Instruments Clouds (manual): https://pichenettes.github.io/mutable-instruments-documentation/modules/clouds/
+ChucK (LiSa live sampling): https://chuck.stanford.edu/]]></description>
+      <itunes:summary><![CDATA[Cut a sound into tens of thousands of tiny pieces and scatter them back out like sand, and you can slow it down without it getting deeper, make time stand still, and turn a chord into a cloud. In 1947 the physicist Dennis Gabor proposed "acoustical quanta": sound pictured as a grid of tiny particles in time and pitch, like the pixels of a photo (he later invented holography and won the Nobel Prize in Physics). How to make one grain: cut a 1 to 100 millisecond slice and give it a bell-shaped volume curve so it doesn't pop. Four listening examples (headphones, medium volume): (1) one grain, then 8, 60, and 600 grains per second, from raindrops to a sparkling sheet; (2) Little Pi's voice, slowed three times like tape (a monster!), then slowed three times with grains (same pitch); (3) same speed, new pitch: an octave up and a fifth down; (4) freezing a plucked chord into a slowly drifting cloud. History: Xenakis splicing tape in the late 1950s, Curtis Roads on a computer around 1974, and Barry Truax in real time in 1986 with Riverrun. The five knobs: grain size, density, position, pitch, randomness; tools include Mutable Instruments Clouds, Ableton Granulator, Logic Alchemy, and ChucK's LiSa.
+
+References:
+Gabor (1947) Acoustical Quanta and the Theory of Hearing, Nature 159: https://doi.org/10.1038/159591a0
+Granular synthesis - Wikipedia: https://en.wikipedia.org/wiki/Granular_synthesis
+Curtis Roads: Microsound (MIT Press, 2001): https://mitpress.mit.edu/9780262681544/microsound/
+Barry Truax: Granular Synthesis (Simon Fraser University): https://www.sfu.ca/~truax/gran.html
+Truax (1988) Real-Time Granular Synthesis with a Digital Signal Processor, Computer Music Journal 12(2): https://doi.org/10.2307/3679938
+Mutable Instruments Clouds (manual): https://pichenettes.github.io/mutable-instruments-documentation/modules/clouds/
+ChucK (LiSa live sampling): https://chuck.stanford.edu/]]></itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep97.mp3" length="5996085" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep97.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:06:15</itunes:duration>
+      <itunes:episode>97</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

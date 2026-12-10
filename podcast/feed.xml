@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2781,6 +2781,39 @@ McInerney et al. (2018) Explore, Exploit, and Explain, RecSys：https://doi.org/
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:03:57</itunes:duration>
       <itunes:episode>96</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>把聲音剪成一萬顆沙：粒子合成 Granular Synthesis｜放慢不變調、凍結時間、聲音變雲霧</title>
+      <description><![CDATA[把一段聲音剪成上萬顆小碎片，再像撒沙子一樣撒出來，就能放慢不變低沉、讓時間停住、把和弦變成雲霧。1947 年物理學家嘉柏提出「聲音的量子」：聲音可以想成時間 × 音高的一格格小粒子，像照片的像素（他後來發明全像術、得諾貝爾物理獎）。一顆粒子怎麼做：剪下 1～100 毫秒的一小段，套上鐘形的音量曲線，頭尾才不會爆音。本集有四段示範聲音（建議戴耳機、中等音量）：①一顆粒子 → 每秒 8、60、600 顆，從雨滴變成一整片；②小皮原聲 → 錄音帶式放慢三倍（變怪獸）→ 粒子放慢三倍（音高不變）；③速度不變，只換音高：高八度、低五度；④凍結：撥弦和弦停在某一刻，變成慢慢飄動的雲霧。歷史：澤納基斯 1950 年代末剪膠帶做聲音粒子、柯蒂斯·羅茲 1974 年前後第一次用電腦做、貝瑞·卓克斯 1986 年做到即時，作品《Riverrun》。五個旋鈕：粒子大小、密度、讀的位置、音高、隨機程度；工具有 Mutable Instruments Clouds、Ableton Granulator、Logic Alchemy、ChucK 的 LiSa。
+
+參考資料：
+Gabor (1947) Acoustical Quanta and the Theory of Hearing, Nature 159：https://doi.org/10.1038/159591a0
+Granular synthesis（維基百科）：https://en.wikipedia.org/wiki/Granular_synthesis
+Curtis Roads：Microsound（MIT Press, 2001）：https://mitpress.mit.edu/9780262681544/microsound/
+Barry Truax：Granular Synthesis（Simon Fraser University）：https://www.sfu.ca/~truax/gran.html
+Truax (1988) Real-Time Granular Synthesis with a Digital Signal Processor, Computer Music Journal 12(2)：https://doi.org/10.2307/3679938
+Mutable Instruments Clouds（說明書）：https://pichenettes.github.io/mutable-instruments-documentation/modules/clouds/
+ChucK 官網（LiSa 即時取樣）：https://chuck.stanford.edu/]]></description>
+      <itunes:summary><![CDATA[把一段聲音剪成上萬顆小碎片，再像撒沙子一樣撒出來，就能放慢不變低沉、讓時間停住、把和弦變成雲霧。1947 年物理學家嘉柏提出「聲音的量子」：聲音可以想成時間 × 音高的一格格小粒子，像照片的像素（他後來發明全像術、得諾貝爾物理獎）。一顆粒子怎麼做：剪下 1～100 毫秒的一小段，套上鐘形的音量曲線，頭尾才不會爆音。本集有四段示範聲音（建議戴耳機、中等音量）：①一顆粒子 → 每秒 8、60、600 顆，從雨滴變成一整片；②小皮原聲 → 錄音帶式放慢三倍（變怪獸）→ 粒子放慢三倍（音高不變）；③速度不變，只換音高：高八度、低五度；④凍結：撥弦和弦停在某一刻，變成慢慢飄動的雲霧。歷史：澤納基斯 1950 年代末剪膠帶做聲音粒子、柯蒂斯·羅茲 1974 年前後第一次用電腦做、貝瑞·卓克斯 1986 年做到即時，作品《Riverrun》。五個旋鈕：粒子大小、密度、讀的位置、音高、隨機程度；工具有 Mutable Instruments Clouds、Ableton Granulator、Logic Alchemy、ChucK 的 LiSa。
+
+參考資料：
+Gabor (1947) Acoustical Quanta and the Theory of Hearing, Nature 159：https://doi.org/10.1038/159591a0
+Granular synthesis（維基百科）：https://en.wikipedia.org/wiki/Granular_synthesis
+Curtis Roads：Microsound（MIT Press, 2001）：https://mitpress.mit.edu/9780262681544/microsound/
+Barry Truax：Granular Synthesis（Simon Fraser University）：https://www.sfu.ca/~truax/gran.html
+Truax (1988) Real-Time Granular Synthesis with a Digital Signal Processor, Computer Music Journal 12(2)：https://doi.org/10.2307/3679938
+Mutable Instruments Clouds（說明書）：https://pichenettes.github.io/mutable-instruments-documentation/modules/clouds/
+ChucK 官網（LiSa 即時取樣）：https://chuck.stanford.edu/]]></itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep97.mp3" length="5822317" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep97.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:06:04</itunes:duration>
+      <itunes:episode>97</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
