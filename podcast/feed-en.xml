@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -2814,6 +2814,72 @@ ChucK (LiSa live sampling): https://chuck.stanford.edu/]]></itunes:summary>
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:06:15</itunes:duration>
       <itunes:episode>97</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Why Can Film Music Make You Cry or Scream? Live Silent-Film Music, Character Themes, and Two Notes of Terror</title>
+      <description><![CDATA[Horror movie too scary? Try turning the sound off: the picture is exactly the same, but suddenly it is not so frightening, because the music has been steering your feelings all along. Silent films were never silent: theaters had a live pianist, a pipe organ, or a whole group of musicians, and studios sent out cue sheets. Max Steiner's score for King Kong (1933) was not the first film score, but it set the rules Hollywood followed for decades, earning him the title "father of film music." Leitmotifs give each character a melody of its own (John Williams, Star Wars, 1977). Jaws (1975) uses just two neighboring low notes going back and forth; the faster they go, the closer the danger. In a 2001 experiment by psychologist Marilyn Boltz, the same ambiguous clips paired with happy or dark music changed how viewers judged a character. Also: diegetic music vs. score, Mickey Mousing, clashing low sounds, and the power of sudden silence. Two listening examples made by Little Pi (not the original film music): (1) two low notes getting closer; (2) the same melody with bright chords, then dark chords.
+
+References:
+Boltz, M. G. (2001) Musical soundtracks as a schematic influence on the cognitive processing of filmed events, Music Perception 18(4): https://doi.org/10.1525/mp.2001.18.4.427
+Max Steiner（維基百科）: https://en.wikipedia.org/wiki/Max_Steiner
+Film score（維基百科）: https://en.wikipedia.org/wiki/Film_score
+Leitmotif（維基百科，主導動機）: https://en.wikipedia.org/wiki/Leitmotif
+Jaws (film) – Music（維基百科）: https://en.wikipedia.org/wiki/Jaws_(film)#Music
+Diegetic music（維基百科，劇中音樂）: https://en.wikipedia.org/wiki/Diegetic_music
+Mickey Mousing（維基百科）: https://en.wikipedia.org/wiki/Mickey_Mousing]]></description>
+      <itunes:summary><![CDATA[Horror movie too scary? Try turning the sound off: the picture is exactly the same, but suddenly it is not so frightening, because the music has been steering your feelings all along. Silent films were never silent: theaters had a live pianist, a pipe organ, or a whole group of musicians, and studios sent out cue sheets. Max Steiner's score for King Kong (1933) was not the first film score, but it set the rules Hollywood followed for decades, earning him the title "father of film music." Leitmotifs give each character a melody of its own (John Williams, Star Wars, 1977). Jaws (1975) uses just two neighboring low notes going back and forth; the faster they go, the closer the danger. In a 2001 experiment by psychologist Marilyn Boltz, the same ambiguous clips paired with happy or dark music changed how viewers judged a character. Also: diegetic music vs. score, Mickey Mousing, clashing low sounds, and the power of sudden silence. Two listening examples made by Little Pi (not the original film music): (1) two low notes getting closer; (2) the same melody with bright chords, then dark chords.
+
+References:
+Boltz, M. G. (2001) Musical soundtracks as a schematic influence on the cognitive processing of filmed events, Music Perception 18(4): https://doi.org/10.1525/mp.2001.18.4.427
+Max Steiner（維基百科）: https://en.wikipedia.org/wiki/Max_Steiner
+Film score（維基百科）: https://en.wikipedia.org/wiki/Film_score
+Leitmotif（維基百科，主導動機）: https://en.wikipedia.org/wiki/Leitmotif
+Jaws (film) – Music（維基百科）: https://en.wikipedia.org/wiki/Jaws_(film)#Music
+Diegetic music（維基百科，劇中音樂）: https://en.wikipedia.org/wiki/Diegetic_music
+Mickey Mousing（維基百科）: https://en.wikipedia.org/wiki/Mickey_Mousing]]></itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep98.mp3" length="4531974" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep98.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:43</itunes:duration>
+      <itunes:episode>98</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Why Do You Sound Better at Karaoke? The Echo Knob, Key Change, and Vocal Removal Secrets</title>
+      <description><![CDATA[Feel like a superstar at karaoke, but sound totally different when you record yourself at home? The karaoke machine was secretly helping. Karaoke means "empty orchestra": just the backing, with the spot left for you. Daisuke Inoue built a coin-operated sing-along machine in Japan in the early 1970s and won the 2004 Ig Nobel Peace Prize for giving people a new way to learn to tolerate each other. The echo knob is really a delay: your voice repeats a few tenths of a second later, quieter each time, filling breaths and hiding small flaws (too much turns to mush). Do not grip the mic grille, and never point the mic at a speaker. Key change: one key is one semitone; speeding up a tape makes it higher and faster, while digital pitch shifting slices the backing into tiny pieces and repitches them (the same idea as granular synthesis). Vocal removal: the voice sits in the center, so left minus right cancels it, but the kick drum and bass fade too; newer systems use AI source separation. Scoring: the machine detects your pitch dozens of times a second and compares it with the song's melody. Four listening examples: (1) dry voice, then echo; (2) dry voice, then echo plus reverb; (3) original backing, tape speed-up, then two keys up at the same tempo; (4) original mix, then left minus right.
+
+References:
+Daisuke Inoue（維基百科，井上大佑）: https://en.wikipedia.org/wiki/Daisuke_Inoue
+NPR (2004) Karaoke's Creator Wins Ig Nobel Prize: https://www.npr.org/2004/10/01/4057291/karaokes-creator-wins-ig-nobel-prize
+Karaoke（維基百科）: https://en.wikipedia.org/wiki/Karaoke
+Delay (audio effect)（維基百科）: https://en.wikipedia.org/wiki/Delay_(audio_effect)
+Pitch shifting / Audio time stretching and pitch scaling（維基百科）: https://en.wikipedia.org/wiki/Audio_time_stretching_and_pitch_scaling
+Vocal removal / Karaoke – phase cancellation（維基百科）: https://en.wikipedia.org/wiki/Karaoke#Vocal_removal
+Proximity effect（維基百科，近接效應）: https://en.wikipedia.org/wiki/Proximity_effect_(audio)]]></description>
+      <itunes:summary><![CDATA[Feel like a superstar at karaoke, but sound totally different when you record yourself at home? The karaoke machine was secretly helping. Karaoke means "empty orchestra": just the backing, with the spot left for you. Daisuke Inoue built a coin-operated sing-along machine in Japan in the early 1970s and won the 2004 Ig Nobel Peace Prize for giving people a new way to learn to tolerate each other. The echo knob is really a delay: your voice repeats a few tenths of a second later, quieter each time, filling breaths and hiding small flaws (too much turns to mush). Do not grip the mic grille, and never point the mic at a speaker. Key change: one key is one semitone; speeding up a tape makes it higher and faster, while digital pitch shifting slices the backing into tiny pieces and repitches them (the same idea as granular synthesis). Vocal removal: the voice sits in the center, so left minus right cancels it, but the kick drum and bass fade too; newer systems use AI source separation. Scoring: the machine detects your pitch dozens of times a second and compares it with the song's melody. Four listening examples: (1) dry voice, then echo; (2) dry voice, then echo plus reverb; (3) original backing, tape speed-up, then two keys up at the same tempo; (4) original mix, then left minus right.
+
+References:
+Daisuke Inoue（維基百科，井上大佑）: https://en.wikipedia.org/wiki/Daisuke_Inoue
+NPR (2004) Karaoke's Creator Wins Ig Nobel Prize: https://www.npr.org/2004/10/01/4057291/karaokes-creator-wins-ig-nobel-prize
+Karaoke（維基百科）: https://en.wikipedia.org/wiki/Karaoke
+Delay (audio effect)（維基百科）: https://en.wikipedia.org/wiki/Delay_(audio_effect)
+Pitch shifting / Audio time stretching and pitch scaling（維基百科）: https://en.wikipedia.org/wiki/Audio_time_stretching_and_pitch_scaling
+Vocal removal / Karaoke – phase cancellation（維基百科）: https://en.wikipedia.org/wiki/Karaoke#Vocal_removal
+Proximity effect（維基百科，近接效應）: https://en.wikipedia.org/wiki/Proximity_effect_(audio)]]></itunes:summary>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep99.mp3" length="5001760" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep99.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:13</itunes:duration>
+      <itunes:episode>99</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
