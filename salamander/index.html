@@ -500,12 +500,12 @@ const INST_GAIN = { synth: 0.035, synth_air: 0.05, synth_fm: 0.06, contrabass: 0
 const params = {
   主音量: 0.8, 音符連貫度: 0.85, 其他族群音量: 0, 淡入淡出秒數: 0.8, 聆聽範圍: 30, 區分度: 6,
   起始每格秒數: 0.35, 最終每格秒數: 0.7, 放慢所需小節: 24, 呼吸最多幾拍: 2, 突變率: 0.06, 族群大小: 24, 鳥鳴: 0.5, 卡片停留秒數: 15, 輪流獨奏: true, 閒置幾秒開始獨奏: 4, 獨奏秒數最短: 8, 獨奏秒數最長: 12, 獨奏音量: 1.5, 顫音深度: 1.6, 聲像寬度: 1.15, 聲像飄動: 0.34,   // 10/12 她試聽後調定
-  獨奏時其他音量: 0.15, 旁白音量: 1.0, 旁白時音樂: 0.45, 伴奏音量: 0.6, 殘響: 0.3,
+  獨奏時其他音量: 0.15, 旁白音量: 0.47, 旁白時音樂: 0.5, 旁白時音樂固定: false, 伴奏音量: 0.6, 殘響: 0.3,
   // 12/14 混音：EQ 讓位、殘響清理、總輸出壓縮＋限幅
   混音處理: true, 讓位深度: 6, 背景讓位深度: 4, 高音切低頻: true, 殘響切低頻: 250, 殘響切高頻: 6500,
   壓縮門檻: -22, 壓縮比: 2, 限幅門檻: -1.5, 輸出補償: 0.52, 伴奏平衡: -5, 鳥鳴平衡: -4,
   // 12/14 音色變化：亮度呼吸、亮度跟著族群、拍頻代表暖化壓力、合成器滑音、整體音量
-  曲式模式: true, 悲傷和弦音量: 1.0, 結束和弦: true, 尾聲細緻: 0.8, 鳥鳴跟著減少: true, 鳥鳴最少: 0.15, 結尾鳥鳴: 0, 結尾流水: true, 流水音量: 0.1, 流水淡入秒數: 5, 和弦生動: true, 和弦顫音: 8, 和弦呼吸: 0.35, 和弦寬度: 0.6, 和弦殘響: 0.5, 和弦音量補償: 1.6, 結束和弦秒數: 9, 旁白融合: true, 旁白高於音樂: 8, 旁白挖洞: 4, 旁白殘響: 0.12, 曲式每格秒數: 0.42, 暖化後最慢每格秒數: 0.52, 最亮轉調次數: 3, 主唱音量: 1.0, 配角音量: 0.5, 主題權重: 0.6, 暖化碎裂: 0.45,   // 12/14 像一首曲子：主唱／配角、樂句重複與終止、主題變奏、段落、共同和弦
+  曲式模式: true, 悲傷和弦音量: 1.0, 結束和弦: true, 尾聲細緻: 0.8, 鳥鳴跟著減少: true, 鳥鳴最少: 0.15, 結尾鳥鳴: 0, 結尾流水: true, 遮蔽讓位: true, 遮蔽最多讓位: 9, 遮蔽餘量: 6, 遮蔽上斜: 15, 遮蔽偏移: 6, 配角讓位比例: 0.8, 旁白去齒音: true, 去齒音頻率: 4000, 去齒音門檻: -16, 去齒音比例: 6, 去齒音最多: 9, 前後景深: true, 景深程度: 0.2, 主唱殘響倍數: 0.5, 主唱預延遲毫秒: 25, 配角殘響倍數: 1.6, 配角高頻衰減: 3, 配角乾聲衰減: 1, 景深轉換秒數: 1.5, 流水音量: 0.1, 流水淡入秒數: 5, 和弦生動: true, 和弦顫音: 8, 和弦呼吸: 0.35, 和弦寬度: 0.6, 和弦殘響: 0.5, 和弦音量補償: 1.6, 結束和弦秒數: 9, 旁白融合: true, 旁白高於音樂: 8, 旁白挖洞: 4, 旁白殘響: 0.12, 曲式每格秒數: 0.42, 暖化後最慢每格秒數: 0.52, 最亮轉調次數: 3, 主唱音量: 1.0, 配角音量: 0.5, 主題權重: 0.6, 暖化碎裂: 0.45,   // 12/14 像一首曲子：主唱／配角、樂句重複與終止、主題變奏、段落、共同和弦
   音色變化: true, 呼吸深度: 500, 最暗倍數: 3, 拍頻最快: 6, 拍頻最大混入: 0.55, 滑音秒數: 0.06, 整體提升: 12,
   重新開始() { restartAll(); },
   繁盛起始代數: 20, 繁盛所需代數: 12, 裝飾目標比例: 0.4, 對話機率: 0.2, 引用加入族群: true,
@@ -781,6 +781,41 @@ function stepGeneration(sp) {
 let ctx, master, reverb, wetGain, bgDuck, bgDuckRev, bgPans = [];
 let birdLifeG, birdDist, voicePocket, musicMeter, narrIn, musicDb = -40, duckNow = 1, glue, limiter, finalBus, outTrim, accCarve, bgCarve, birdCarve, wetHp, wetLp, accTrim, birdTrim;
 // 12/14 各族主要頻率（Hz，錄音量測的頻譜重心），EQ 讓位時伴奏就在這裡挖洞
+// 12/14 v12 聽覺遮蔽讓位
+const BARK_EDGES = [0, 100, 200, 300, 400, 510, 630, 770, 920, 1080, 1270, 1480, 1720, 2000, 2320, 2700, 3150, 3700, 4400, 5300, 6400, 7700, 9500, 12000, 15500];
+const MASK_EQ_HZ = [150, 350, 570, 840, 1170, 1600, 2150, 2900, 4000, 5800, 8500];   // 每段約 2 Bark（第 1、3、5…21 個臨界頻帶的中心）
+let maskEQ = [], maskOut = null, fgMeter, bgMeter, fgSpec, bgSpec, maskCuts = MASK_EQ_HZ.map(() => 0), maskNeed = [];
+function barkBands(spec, sr, n) {                            // dB 頻譜 → 24 個臨界頻帶能量(dB)
+  const hz = sr / (2 * n), out = new Array(BARK_EDGES.length - 1).fill(0);
+  for (let i = 1; i < n; i++) { const f = i * hz; let z = 0; while (z < out.length - 1 && f >= BARK_EDGES[z + 1]) z++;
+    if (f < BARK_EDGES[out.length]) out[z] += Math.pow(10, spec[i] / 10); }
+  return out.map(p => 10 * Math.log10(p + 1e-20));
+}
+function maskTick() {
+  if (!ctx || !maskEQ.length) return;
+  const T = ctx.currentTime, on = params.遮蔽讓位 && params.混音處理;
+  let cut = MASK_EQ_HZ.map(() => 0);
+  if (on) {
+    bgMeter.getFloatFrequencyData(bgSpec);
+    const B = barkBands(bgSpec, ctx.sampleRate, bgSpec.length), Z = B.length;
+    const thr = B.map((_, z) => { let s = 0; for (let k = 0; k < Z; k++) { const d = z - k; s += Math.pow(10, (B[k] + (d >= 0 ? -params.遮蔽上斜 * d : 27 * d)) / 10); }
+      return 10 * Math.log10(s + 1e-20) - params.遮蔽偏移; });   // 背景造成的遮蔽門檻（往高頻擴散）
+    const lead = typeof song !== "undefined" && params.曲式模式 ? song.lastLead : null;
+    maskNeed = B.map(() => 0);
+    SPECIES.forEach((sp, si) => {                              // 每一族各自看：主唱全額、配角打折
+      if (sp.extinct) return;
+      sp.maskMeter.getFloatFrequencyData(sp.maskSpec);
+      const F = barkBands(sp.maskSpec, ctx.sampleRate, sp.maskSpec.length), fMax = Math.max(...F);
+      if (fMax < -100) return;                                 // 這族現在沒在唱
+      const w = lead === null || lead === undefined || si === lead ? 1 : params.配角讓位比例;
+      F.forEach((f, z) => { if (f < fMax - 25) return;          // 只看這族自己主要的頻帶
+        maskNeed[z] = Math.max(maskNeed[z], w * Math.min(params.遮蔽最多讓位, Math.max(0, thr[z] - (f - params.遮蔽餘量)))); });
+    });
+    cut = MASK_EQ_HZ.map((_, j) => Math.max(maskNeed[2 * j + 1] || 0, 0.7 * Math.max(maskNeed[2 * j] || 0, maskNeed[2 * j + 2] || 0)));
+  }
+  maskEQ.forEach((q, j) => { const tgt = -cut[j]; q.gain.setTargetAtTime(tgt, T, tgt < q.gain.value ? 0.05 : 0.25); });
+  maskCuts = cut;
+}
 const LANE_HZ = { fucus: 140, formosanus: 270, arisanensis: 360, sonani: 555, glacialis: 3500 };
 // 12/14 量響度後的平衡（dB）：五族往同樣大聲拉近一半（保留原本的個性），最小聲的觀霧、台灣補最多
 const SP_TRIM_DB = { fucus: 3, formosanus: 2, arisanensis: 0, sonani: 1, glacialis: 1 };
@@ -891,11 +926,25 @@ function setupAudio() {
     sp.beatWet = ctx.createGain(); sp.beatWet.gain.value = 0;
     sp.bus.connect(sp.hpf); sp.hpf.connect(sp.tone); sp.tone.connect(sp.trim);
     sp.tone.connect(sp.beatDelay); sp.beatDelay.connect(sp.beatWet); sp.beatWet.connect(sp.trim);
-    sp.trim.connect(sp.popGain); sp.popGain.connect(pan); pan.connect(master); pan.connect(reverb);
+    sp.trim.connect(sp.popGain); sp.popGain.connect(pan);
+    // 12/14 v10 前後景深：pan → 遠近高架(highshelf) → 乾聲 → master；→ 預延遲 → 殘響送出量 → reverb
+    sp.far = ctx.createBiquadFilter(); sp.far.type = "highshelf"; sp.far.frequency.value = 5000; sp.far.gain.value = 0;
+    sp.dryG = ctx.createGain(); sp.sendG = ctx.createGain(); sp.preD = ctx.createDelay(0.1); sp.preD.delayTime.value = 0;
+    pan.connect(sp.far); sp.far.connect(sp.dryG); sp.dryG.connect(master);
+    sp.far.connect(sp.preD); sp.preD.connect(sp.sendG); sp.sendG.connect(reverb);
     sp.analyser = ctx.createAnalyser(); sp.analyser.fftSize = 512; sp.bus.connect(sp.analyser);
   }
   // 背景（鼓刷、伴奏、鳥鳴）共用的閃避音量：滑鼠指著某物種獨奏時淡到 0（10/12 她要求）
-  bgDuck = ctx.createGain(); bgDuck.connect(master);
+  bgDuck = ctx.createGain();
+  // 12/14 v12 聽覺遮蔽讓位：背景總線 → 11 段 EQ → master；前景(五族乾聲)與背景各一個頻譜分析器
+  maskEQ = MASK_EQ_HZ.map(f => { const q = ctx.createBiquadFilter(); q.type = "peaking"; q.frequency.value = f; q.Q.value = 1.4; q.gain.value = 0; return q; });
+  bgDuck.connect(maskEQ[0]); for (let i = 0; i < maskEQ.length - 1; i++) maskEQ[i].connect(maskEQ[i + 1]); maskEQ[maskEQ.length - 1].connect(master);
+  maskOut = maskEQ[maskEQ.length - 1];
+  const mkMeter = () => { const a = ctx.createAnalyser(); a.fftSize = 4096; a.smoothingTimeConstant = 0.5; return a; };
+  bgMeter = mkMeter(); bgDuck.connect(bgMeter); bgSpec = new Float32Array(bgMeter.frequencyBinCount);
+  SPECIES.forEach(sp => { sp.maskMeter = mkMeter(); (sp.dryG || sp.pan).connect(sp.maskMeter); sp.maskSpec = new Float32Array(bgMeter.frequencyBinCount); });
+  fgMeter = true;
+  setInterval(maskTick, 50);
   bgDuckRev = ctx.createGain(); bgDuckRev.connect(reverb);
   drumBus = ctx.createGain(); drumBus.gain.value = params.鼓刷音量 * 0.25;
   // 10/12 背景也動態聲像：鼓刷、伴奏、鳥鳴各自繞著中間慢慢晃（週期跟五族錯開）
@@ -1800,12 +1849,27 @@ function updateMix() {
   const duck = hover && !SPECIES[hover.s].extinct ? 1 - hover.p : 1;   // 指著已消失的物種就不關背景（結尾只剩鳥鳴）
   if (ctx) for (const g of [bgDuck, bgDuckRev]) g.gain.setTargetAtTime(duck, ctx.currentTime, params.淡入淡出秒數 / 3);
   // 12/14 動態 EQ 讓位：有主角（獨奏或滑鼠指著）→ 伴奏在主角音域挖洞；沒有主角 → 伴奏淺淺讓給同音域的台灣山椒魚
-  if (ctx && accCarve && params.混音處理) {
+  if (ctx && accCarve && params.混音處理 && params.遮蔽讓位) {         // v12：改用聽覺遮蔽讓位，舊的固定挖洞歸零
+    for (const c of [accCarve, bgCarve, birdCarve]) c.gain.setTargetAtTime(0, ctx.currentTime, 0.3);
+  } else if (ctx && accCarve && params.混音處理) {
     const lead = hover ? hover.s : solo, has = lead !== null && lead !== undefined, T = ctx.currentTime, tc = params.淡入淡出秒數 / 3;
     accCarve.frequency.setTargetAtTime(LANE_HZ[has ? SPECIES[lead].key : "formosanus"], T, tc);
     accCarve.gain.setTargetAtTime(-params.讓位深度 * (has ? 1 : 0.6), T, tc);
     const bgDepth = SPECIES[4].extinct ? 0 : params.背景讓位深度 * (lead === 4 ? 1.5 : 1);   // 南湖還在才讓
     for (const c of [bgCarve, birdCarve]) { c.frequency.setTargetAtTime(LANE_HZ.glacialis, T, tc); c.gain.setTargetAtTime(-bgDepth, T, tc); }
+  }
+  // 12/14 v10 前後景深：有主角 → 主角靠近（乾、預延遲）、其他族退後（濕、暗一點、小一點）；沒有主角 → 都在原位
+  if (ctx && SPECIES[0].far) {
+    const lead = hover ? hover.s : solo, has = params.前後景深 && lead !== null && lead !== undefined;
+    const T = ctx.currentTime, tc = params.景深轉換秒數 / 3, d = params.景深程度;
+    SPECIES.forEach((sp, s) => {
+      const near = has && s === lead, back = has && s !== lead;
+      const send = near ? 1 + (params.主唱殘響倍數 - 1) * d : back ? 1 + (params.配角殘響倍數 - 1) * d : 1;
+      sp.sendG.gain.setTargetAtTime(send, T, tc);
+      sp.preD.delayTime.setTargetAtTime(near ? params.主唱預延遲毫秒 / 1000 * d : 0, T, tc);
+      sp.far.gain.setTargetAtTime(back ? -params.配角高頻衰減 * d : 0, T, tc);
+      sp.dryG.gain.setTargetAtTime(back ? Math.pow(10, -params.配角乾聲衰減 * d / 20) : 1, T, tc);
+    });
   }
   // 12/14 音色變化：族群越興盛聲音越亮、越開闊；族群變小就慢慢變暗、變悶
   //       暖化壓力越大，拍頻（第二個聲音的忽快忽慢起伏）越快、混得越多 → 越不安
@@ -1865,25 +1929,70 @@ renderInfoTables();
 // 旁白：edge-tts 台灣女聲（見 build_narration.py）；說話時音樂自動降低；介紹到某族時，照片在地圖外圍淡入並以箭頭指向分布區
 const subsEl = document.getElementById("subs"), skipBtn = document.getElementById("skipIntro");
 let narrVerb, narrGain, narrQueue = [], narrBusy = false, narrSrc = null, narrTimer = null, introOn = false, lastCueGroup = null;
-const narrBufs = { zh: {}, en: {} }, captionsShown = new Set();
+const narrBufs = { zh: {}, en: {} }, narrRaw = { zh: {}, en: {} }, narrDe = { zh: {}, en: {} }, captionsShown = new Set();
+// 12/14 v11 旁白去齒音（離線處理：旁白是預先合成好的音檔，解碼後處理一次，可以「往前看」不會慢半拍）
+// 分頻式：高頻帶(高通 fc) 偵測；只有齒音冒出來的瞬間，把高頻帶減掉一部分（其他時候原音不動）
+function deEssArr(x, sr, o) {
+  const biq = (fc, type, x) => {                     // RBJ 二階
+    const w = 2 * Math.PI * fc / sr, c = Math.cos(w), al = Math.sin(w) / (2 * 0.7071);
+    let b0, b1, b2; if (type === "hp") { b0 = (1 + c) / 2; b1 = -(1 + c); b2 = b0; } else { b0 = (1 - c) / 2; b1 = 1 - c; b2 = b0; }
+    const a0 = 1 + al, a1 = -2 * c, a2 = 1 - al, y = new Float32Array(x.length);
+    let x1 = 0, x2 = 0, y1 = 0, y2 = 0;
+    for (let i = 0; i < x.length; i++) { const v = (b0 * x[i] + b1 * x1 + b2 * x2 - a1 * y1 - a2 * y2) / a0; x2 = x1; x1 = x[i]; y2 = y1; y1 = v; y[i] = v; }
+    return y;
+  };
+  // 零相位：正向濾一次、反向再濾一次（離線才做得到），高頻帶跟原音相位一致，減掉時才乾淨
+  const rev = a => { const r = new Float32Array(a.length); for (let i = 0; i < a.length; i++) r[i] = a[a.length - 1 - i]; return r; };
+  const ff = (fc, type) => { const y1 = biq(fc, type, x); return rev(biq(fc, type, rev(y1))); };
+  const hb = ff(o.fc, "hp"), body = biq(3000, "lp", x), n = x.length;
+  const env = (s, tau) => { const k = Math.exp(-1 / (tau * sr)), e = new Float32Array(n); let v = 0; for (let i = 0; i < n; i++) { v = k * v + (1 - k) * s[i] * s[i]; e[i] = v; } return e; };
+  const eh = env(hb, 0.003), eb = env(body, 0.010);
+  // 參考位準：這句話母音的大聲程度（body 包絡 dB 的第 90 百分位）
+  const bd = []; for (let i = 0; i < n; i += 64) if (eb[i] > 1e-8) bd.push(10 * Math.log10(eb[i])); bd.sort((a, b) => a - b);
+  const V = bd.length ? bd[Math.floor(bd.length * 0.9)] : -40, T = V + o.thr;
+  // 目標減量（dB）→ 往前看 la 秒、起音 1 ms、釋放 40 ms 平滑
+  const red = new Float32Array(n), la = Math.round(o.la * sr);
+  for (let i = 0; i < n; i++) { const d = 10 * Math.log10(eh[i] + 1e-12) - T; red[i] = d > 0 ? Math.min(o.max, d * (1 - 1 / o.ratio)) : 0; }
+  const ka = Math.exp(-1 / (0.001 * sr)), kr = Math.exp(-1 / (0.040 * sr)), out = new Float32Array(n);
+  let g = 0, maxRed = 0, sumRed = 0, cnt = 0;
+  for (let i = 0; i < n; i++) {
+    const tgt = red[Math.min(n - 1, i + la)]; g = tgt > g ? ka * g + (1 - ka) * tgt : kr * g + (1 - kr) * tgt;
+    const keep = Math.pow(10, -g / 20); out[i] = x[i] - (1 - keep) * hb[i];
+    if (g > 0.5) { cnt++; sumRed += g; } if (g > maxRed) maxRed = g;
+  }
+  return { out, stats: { V: +V.toFixed(1), maxRed: +maxRed.toFixed(1), activePct: +(cnt / n * 100).toFixed(1), meanRed: cnt ? +(sumRed / cnt).toFixed(1) : 0 } };
+}
+function deEssBuf(buf) {
+  const nb = ctx.createBuffer(buf.numberOfChannels, buf.length, buf.sampleRate);
+  for (let c = 0; c < buf.numberOfChannels; c++)
+    nb.copyToChannel(deEssArr(buf.getChannelData(c), buf.sampleRate, { fc: params.去齒音頻率, thr: params.去齒音門檻, ratio: params.去齒音比例, max: params.去齒音最多, la: 0.003 }).out, c);
+  return nb;
+}
+function refreshNarrBufs(redo) {                                 // 依開關選原音或去齒音版；改參數時重算
+  for (const L of ["zh", "en"]) for (const g in narrRaw[L]) {
+    if (redo || !narrDe[L][g]) narrDe[L][g] = narrRaw[L][g].map(deEssBuf);
+    narrBufs[L][g] = params.旁白去齒音 ? narrDe[L][g] : narrRaw[L][g];
+  }
+}
 const NARR = { zh: NARRATION, en: NARRATION_EN };
 async function decodeNarration() {
   for (const L of ["zh", "en"])
     for (const [g, cues] of Object.entries(NARR[L])) {
-      narrBufs[L][g] = [];
+      narrRaw[L][g] = [];
       for (const c of cues) {
         const bin = atob(c.data.split(",")[1]), arr = new Uint8Array(bin.length);
         for (let k = 0; k < bin.length; k++) arr[k] = bin.charCodeAt(k);
-        narrBufs[L][g].push(await ctx.decodeAudioData(arr.buffer));
+        narrRaw[L][g].push(await ctx.decodeAudioData(arr.buffer));
       }
     }
+  refreshNarrBufs(false);
 }
 const cueOf = (group, idx) => ({ ...NARR[LANG][group][idx], group, idx, buf: narrBufs[LANG][group][idx] });
 function duck(on) {
   if (!(params.混音處理 && params.旁白融合)) { master.gain.setTargetAtTime(params.主音量 * (on ? params.旁白時音樂 : 1), ctx.currentTime, 0.4); return; }
   // 12/14 v4 自動讓位：旁白約 −20 dBFS RMS×旁白音量；音樂只降到「比旁白小 N dB」為止（音樂本來就小聲時幾乎不降），最多降 12 dB
   const voiceDb = -20 + 20 * Math.log10(params.旁白音量 + 1e-4);
-  const target = on ? Math.min(1, Math.max(0.25, Math.pow(10, (voiceDb - params.旁白高於音樂 - musicDb) / 20))) : 1;
+  const target = on && params.旁白時音樂固定 ? params.旁白時音樂 : on ? Math.min(1, Math.max(0.25, Math.pow(10, (voiceDb - params.旁白高於音樂 - musicDb) / 20))) : 1;
   const first = Math.abs(target - duckNow) > 0.02 && on !== duck.was; duck.was = on;
   duckNow = target;
   master.gain.setTargetAtTime(params.主音量 * target, ctx.currentTime, on ? (first ? 0.35 : 1.2) : 0.8);
@@ -2099,6 +2208,30 @@ so.add(params, "獨奏秒數最短", 3, 30, 1);
 so.add(params, "獨奏秒數最長", 3, 40, 1);
 so.add(params, "獨奏音量", 1, 2.5, 0.05);
 so.add(params, "顫音深度", 0, 2, 0.05).name("合成器顫音深度");
+const mk = gui.addFolder("聽覺遮蔽讓位（背景只在真的蓋到五族的頻帶讓開）");
+mk.add(params, "遮蔽讓位").name("開啟（關掉＝舊的固定挖洞）");
+mk.add(params, "遮蔽最多讓位", 0, 18, 0.5).name("最多讓位（dB）");
+mk.add(params, "遮蔽餘量", -6, 12, 0.5).name("要讓五族高出遮蔽門檻幾 dB");
+mk.add(params, "遮蔽上斜", 5, 30, 1).name("遮蔽往高頻擴散斜率（dB/Bark，越小擴散越廣）");
+mk.add(params, "遮蔽偏移", 0, 15, 0.5).name("遮蔽門檻低於背景幾 dB");
+mk.add(params, "配角讓位比例", 0, 1, 0.05).name("配角被蓋時讓多少（主唱＝1）");
+mk.close();
+const de = gui.addFolder("旁白去齒音");
+de.add(params, "旁白去齒音").name("開啟去齒音（可即時比較）").onChange(() => refreshNarrBufs(false));
+de.add(params, "去齒音門檻", -30, 0, 1).name("門檻（dB，越低壓越多）").onFinishChange(() => refreshNarrBufs(true));
+de.add(params, "去齒音比例", 1, 20, 0.5).name("比例").onFinishChange(() => refreshNarrBufs(true));
+de.add(params, "去齒音最多", 0, 18, 0.5).name("最多減（dB）").onFinishChange(() => refreshNarrBufs(true));
+de.add(params, "去齒音頻率", 2500, 8000, 100).name("齒音頻率起點（Hz）").onFinishChange(() => refreshNarrBufs(true));
+de.close();
+const dp = gui.addFolder("前後景深（主唱近、配角遠）");
+dp.add(params, "前後景深").name("開啟前後景深");
+dp.add(params, "景深程度", 0, 2, 0.05).name("景深程度（0＝關）");
+dp.add(params, "主唱殘響倍數", 0, 1, 0.05).name("主唱殘響倍數");
+dp.add(params, "主唱預延遲毫秒", 0, 60, 1).name("主唱殘響預延遲（ms）");
+dp.add(params, "配角殘響倍數", 1, 3, 0.05).name("配角殘響倍數");
+dp.add(params, "配角高頻衰減", 0, 9, 0.5).name("配角高頻衰減（dB，5 kHz 以上）");
+dp.add(params, "配角乾聲衰減", 0, 6, 0.5).name("配角乾聲衰減（dB）");
+dp.close();
 so.add(params, "聲像寬度", 0, 1.3, 0.05).onChange(v => SPECIES.forEach(sp => sp.pan && sp.pan.pan.setTargetAtTime(sp.panBase * v, ctx.currentTime, 0.2)));
 so.add(params, "聲像飄動", 0, 0.6, 0.01).onChange(v => { SPECIES.forEach(sp => sp.panDepth && sp.panDepth.gain.setTargetAtTime(v, ctx.currentTime, 0.2));
   bgPans.forEach(b => b.dg.gain.setTargetAtTime(v * b.k, ctx.currentTime, 0.2)); });
@@ -2107,6 +2240,7 @@ so.add(params, "卡片停留秒數", 3, 60, 1).name("點選後卡片停留（秒
 so.close();
 gui.add(params, "旁白音量", 0, 1.5, 0.01).onChange(v => narrGain && narrGain.gain.setTargetAtTime(v, ctx.currentTime, 0.1));
 gui.add(params, "旁白時音樂", 0, 1, 0.01).name("旁白時音樂降到（比例）");
+gui.add(params, "旁白時音樂固定").name("旁白時音樂固定降到上面比例（關＝自動算）");
 gui.add(params, "殘響", 0, 1, 0.01).onChange(v => wetGain && wetGain.gain.setTargetAtTime(v, ctx.currentTime, 0.1));
 const ga = gui.addFolder("演化");
 ga.add(params, "起始每格秒數", 0.15, 1.5, 0.01);
