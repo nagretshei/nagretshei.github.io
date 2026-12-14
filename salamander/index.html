@@ -560,9 +560,26 @@ function buildScale(sp) {
   sp.homeIdx = sp.notes.reduce((b, m, i) => Math.abs(m - sp.homeMidi) < Math.abs(sp.notes[b] - sp.homeMidi) ? i : b, 0);
 }
 // 換音階（楚南氏第 20 代起全音 → 藍調）：族群裡每個音換成新音階裡最近的音，旋律輪廓保留
+// 12/14 v9 音階名稱照實際主音＋音階算（轉調後卡片才會對）
+const MODE_NAMES = {
+  "0,2,3,5,7,9,10": ["多利亞", "Dorian"], "0,2,4,7,9": ["大調五聲", "major pentatonic"],
+  "0,2,4,5,7,9,10": ["混合利地亞", "Mixolydian"], "0,2,4,6,8,10": ["全音音階", "whole-tone"],
+  "0,3,5,6,7,10": ["藍調", "blues"], "0,3,5,7,10": ["小調五聲", "minor pentatonic"],
+  "0,2,3,5,7,8,10": ["自然小調", "natural minor"], "0,1,3,7,8": ["佩洛格五聲", "pelog pentatonic"],
+};
+const SHARP_NAMES = ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"];
+const FLAT_NAMES = ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"];
+let scaleSpellFlat = false;
+function scaleNameOf(sp, sc) {
+  const m = MODE_NAMES[sc.steps.join(",")];
+  if (!m) return [sc.scaleName, sc.en];
+  if (sp.extinct && sp.scaleName) return [sp.scaleName, sp.en.scale];
+  const k = (scaleSpellFlat ? FLAT_NAMES : SHARP_NAMES)[sp.tonic];
+  return [`${k} ${m[0]}`, `${k} ${m[1]}`];
+}
 function setScale(sp, sc) {
   const old = sp.notes, oldTop = old[sp.maxIdx ?? old.length - 1], wasFull = (sp.maxIdx ?? old.length - 1) === old.length - 1;
-  sp.steps = sc.steps; sp.scaleName = sc.scaleName; sp.en.scale = sc.en;
+  sp.steps = sc.steps; [sp.scaleName, sp.en.scale] = scaleNameOf(sp, sc);
   buildScale(sp);
   const near = m => sp.notes.reduce((b, x, i) => (Math.abs(x - m) < Math.abs(sp.notes[b] - m) ? i : b), 0);
   for (const ind of sp.pop || []) ind.n = ind.n.map(g => (g === REST ? REST : near(old[g])));
@@ -591,7 +608,7 @@ function vitality(sp) {
   return v * (sp.K / params.族群大小);
 }
 function initPopulation(sp) {
-  if (sp.scale1 && sp.steps !== sp.scale1.steps) { sp.pop = null; setScale(sp, sp.scale1); }   // 重新開始：換回全音
+  if (sp.scale1 && sp.steps !== sp.scale1.steps) { sp.pop = null; sp.extinct = false; setScale(sp, sp.scale1); }   // 重新開始：換回全音
   sp.pop = Array.from({ length: params.族群大小 }, () => ({
     n: Array.from({ length: sp.len }, () => sp.initIdx[randInt(0, sp.initIdx.length - 1)]),
     o: new Array(sp.len).fill(ORN_NONE) }));
@@ -1311,7 +1328,7 @@ function stopStream() {
 function restartAll() {
   stopStream();
   params.目前暖化 = 0; simYear = null;
-  SPECIES.forEach(sp => { sp.upper = null; sp.stress = 1; sp.lastYear = null; });
+  SPECIES.forEach(sp => { sp.upper = null; sp.stress = 1; sp.lastYear = null; if (sp.baseSteps) { sp.naturalSteps = sp.baseSteps; sp.minorNow = true; } });
   captionsShown.clear();
   SPECIES.forEach(initPopulation);
   if (ctx) SPECIES.forEach(sp => sp.popGain.gain.setTargetAtTime(1, ctx.currentTime, 0.3));
@@ -1337,7 +1354,7 @@ const LEAD_ORDER = [2, 1, 3, 0, 4];
 //         暖化後先轉同主音小調，之後每段往降記號方向（越來越多降記號），音域越來越低
 const WARM_STEPS = { fucus: [0, 2, 3, 5, 7, 8, 10], formosanus: [0, 3, 5, 7, 10], arisanensis: [0, 2, 3, 5, 7, 8, 10], glacialis: [0, 1, 3, 7, 8] };
 const KEY_NAMES = ["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"];
-for (const sp of SPECIES) { sp.baseTonic = sp.tonic; sp.keyOff = 0; }
+for (const sp of SPECIES) { sp.baseTonic = sp.tonic; sp.keyOff = 0; sp.baseSteps = sp.steps; }
 function nextKey(prev, sec) {
   if (sec === "intro") return { off: 0, minor: false, bright: 0 };
   if (sec === "A" || sec === "rich") {
@@ -1350,8 +1367,11 @@ function nextKey(prev, sec) {
   return { off: o, minor: true, bright: prev.bright };
 }
 function applyKey(key) {
+  { let f = ((key.off * 7) % 12 + 12) % 12; if (f > 6) f -= 12;   // 這段調號（D 大調＝2 個升記號）
+    scaleSpellFlat = 2 + f - (key.minor ? 3 : 0) < 0; }
   for (const sp of SPECIES) {
-    if (!key.minor) sp.naturalSteps = sp.steps;
+    if (!key.minor && !sp.minorNow) sp.naturalSteps = sp.steps;
+    sp.minorNow = !!(key.minor && WARM_STEPS[sp.key]);
     const steps = key.minor ? (WARM_STEPS[sp.key] || sp.naturalSteps || sp.steps) : (sp.naturalSteps || sp.steps);
     const tonic = ((sp.baseTonic + key.off) % 12 + 12) % 12;
     if (sp.tonic === tonic && sp.steps === steps && sp.keyOff === key.off) continue;
