@@ -505,7 +505,7 @@ const params = {
   混音處理: true, 讓位深度: 6, 背景讓位深度: 4, 高音切低頻: true, 殘響切低頻: 250, 殘響切高頻: 6500,
   壓縮門檻: -22, 壓縮比: 2, 限幅門檻: -1.5, 輸出補償: 0.52, 伴奏平衡: -5, 鳥鳴平衡: -4,
   // 12/14 音色變化：亮度呼吸、亮度跟著族群、拍頻代表暖化壓力、合成器滑音、整體音量
-  曲式模式: true, 悲傷和弦音量: 1.0, 結束和弦: true, 尾聲細緻: 0.8, 鳥鳴跟著減少: true, 鳥鳴最少: 0.15, 結尾鳥鳴: 0, 結尾流水: true, 遮蔽讓位: true, 遮蔽最多讓位: 9, 遮蔽餘量: 6, 遮蔽上斜: 15, 遮蔽偏移: 6, 配角讓位比例: 0.8, 旁白去齒音: true, 去齒音頻率: 4000, 去齒音門檻: -16, 去齒音比例: 6, 去齒音最多: 9, 前後景深: true, 景深程度: 0.2, 主唱殘響倍數: 0.5, 主唱預延遲毫秒: 25, 配角殘響倍數: 1.6, 配角高頻衰減: 3, 配角乾聲衰減: 1, 景深轉換秒數: 1.5, 流水音量: 0.1, 流水淡入秒數: 5, 和弦生動: true, 和弦顫音: 8, 和弦呼吸: 0.35, 和弦寬度: 0.6, 和弦殘響: 0.5, 和弦音量補償: 1.6, 結束和弦秒數: 9, 旁白融合: true, 旁白高於音樂: 8, 旁白挖洞: 4, 旁白殘響: 0.12, 曲式每格秒數: 0.42, 暖化後最慢每格秒數: 0.52, 最亮轉調次數: 3, 主唱音量: 1.0, 配角音量: 0.5, 主題權重: 0.6, 暖化碎裂: 0.45,   // 12/14 像一首曲子：主唱／配角、樂句重複與終止、主題變奏、段落、共同和弦
+  曲式模式: true, 悲傷和弦音量: 1.0, 結束和弦: true, 尾聲細緻: 0.8, 鳥鳴跟著減少: true, 鳥鳴最少: 0.15, 結尾鳥鳴: 0, 結尾流水: true, 手機旁白調整: -3, 遮蔽讓位: true, 遮蔽最多讓位: 9, 遮蔽餘量: 6, 遮蔽上斜: 15, 遮蔽偏移: 6, 配角讓位比例: 0.8, 旁白去齒音: true, 去齒音頻率: 4000, 去齒音門檻: -16, 去齒音比例: 6, 去齒音最多: 9, 前後景深: true, 景深程度: 0.2, 主唱殘響倍數: 0.5, 主唱預延遲毫秒: 25, 配角殘響倍數: 1.6, 配角高頻衰減: 3, 配角乾聲衰減: 1, 景深轉換秒數: 1.5, 流水音量: 0.1, 流水淡入秒數: 5, 和弦生動: true, 和弦顫音: 8, 和弦呼吸: 0.35, 和弦寬度: 0.6, 和弦殘響: 0.5, 和弦音量補償: 1.6, 結束和弦秒數: 9, 旁白融合: true, 旁白高於音樂: 8, 旁白挖洞: 4, 旁白殘響: 0.12, 曲式每格秒數: 0.42, 暖化後最慢每格秒數: 0.52, 最亮轉調次數: 3, 主唱音量: 1.0, 配角音量: 0.5, 主題權重: 0.6, 暖化碎裂: 0.45,   // 12/14 像一首曲子：主唱／配角、樂句重複與終止、主題變奏、段落、共同和弦
   音色變化: true, 呼吸深度: 500, 最暗倍數: 3, 拍頻最快: 6, 拍頻最大混入: 0.55, 滑音秒數: 0.06, 整體提升: 12,
   重新開始() { restartAll(); },
   繁盛起始代數: 20, 繁盛所需代數: 12, 裝飾目標比例: 0.4, 對話機率: 0.2, 引用加入族群: true,
@@ -1928,6 +1928,9 @@ renderInfoTables();
 // ================================================================ 旁白＋字幕＋博物館式圖說
 // 旁白：edge-tts 台灣女聲（見 build_narration.py）；說話時音樂自動降低；介紹到某族時，照片在地圖外圍淡入並以箭頭指向分布區
 const subsEl = document.getElementById("subs"), skipBtn = document.getElementById("skipIntro");
+// 12/14 v13 手機（觸控＋窄螢幕）旁白小一點
+const IS_PHONE = matchMedia("(pointer: coarse)").matches && Math.min(screen.width, screen.height) <= 900;
+const narrLevel = () => params.旁白音量 * (IS_PHONE ? Math.pow(10, params.手機旁白調整 / 20) : 1);
 let narrVerb, narrGain, narrQueue = [], narrBusy = false, narrSrc = null, narrTimer = null, introOn = false, lastCueGroup = null;
 const narrBufs = { zh: {}, en: {} }, narrRaw = { zh: {}, en: {} }, narrDe = { zh: {}, en: {} }, captionsShown = new Set();
 // 12/14 v11 旁白去齒音（離線處理：旁白是預先合成好的音檔，解碼後處理一次，可以「往前看」不會慢半拍）
@@ -2238,7 +2241,8 @@ so.add(params, "聲像飄動", 0, 0.6, 0.01).onChange(v => { SPECIES.forEach(sp 
 so.add(params, "獨奏時其他音量", 0, 0.6, 0.01);
 so.add(params, "卡片停留秒數", 3, 60, 1).name("點選後卡片停留（秒）");
 so.close();
-gui.add(params, "旁白音量", 0, 1.5, 0.01).onChange(v => narrGain && narrGain.gain.setTargetAtTime(v, ctx.currentTime, 0.1));
+gui.add(params, "旁白音量", 0, 1.5, 0.01).onChange(() => narrGain && narrGain.gain.setTargetAtTime(narrLevel(), ctx.currentTime, 0.1));
+gui.add(params, "手機旁白調整", -12, 6, 0.5).name("手機上旁白調整（dB）").onChange(() => narrGain && narrGain.gain.setTargetAtTime(narrLevel(), ctx.currentTime, 0.1));
 gui.add(params, "旁白時音樂", 0, 1, 0.01).name("旁白時音樂降到（比例）");
 gui.add(params, "旁白時音樂固定").name("旁白時音樂固定降到上面比例（關＝自動算）");
 gui.add(params, "殘響", 0, 1, 0.01).onChange(v => wetGain && wetGain.gain.setTargetAtTime(v, ctx.currentTime, 0.1));
@@ -2352,7 +2356,7 @@ go.addEventListener("click", async () => {
     streamBuf = await ctx.decodeAudioData(b.buffer);
   }
   status.textContent = tr("loadNarr");
-  narrGain = ctx.createGain(); narrGain.gain.value = params.旁白音量;
+  narrGain = ctx.createGain(); narrGain.gain.value = narrLevel();
   if (params.混音處理 && params.旁白融合) {
     // 12/14 v4 旁白鏈：切 90 Hz 以下、250 Hz 以下稍微收（跟低音區的觀霧／台灣山椒魚不打架）→ 直接進限幅器（不吃 +12 dB）
     const vhp = ctx.createBiquadFilter(); vhp.type = "highpass"; vhp.frequency.value = 90; vhp.Q.value = 0.7;
