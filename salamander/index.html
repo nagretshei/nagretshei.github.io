@@ -492,6 +492,11 @@ const params = {
   主音量: 0.8, 音符連貫度: 0.85, 其他族群音量: 0, 淡入淡出秒數: 0.8, 聆聽範圍: 30, 區分度: 6,
   起始每格秒數: 0.35, 最終每格秒數: 0.7, 放慢所需小節: 24, 呼吸最多幾拍: 2, 突變率: 0.06, 族群大小: 24, 鳥鳴: 0.5, 卡片停留秒數: 15, 輪流獨奏: true, 閒置幾秒開始獨奏: 4, 獨奏秒數最短: 8, 獨奏秒數最長: 12, 獨奏音量: 1.5, 顫音深度: 1.6, 聲像寬度: 1.15, 聲像飄動: 0.34,   // 10/12 她試聽後調定
   獨奏時其他音量: 0.15, 旁白音量: 0.8, 旁白時音樂: 0.45, 伴奏音量: 0.6, 殘響: 0.3,
+  // 12/14 混音：EQ 讓位、殘響清理、總輸出壓縮＋限幅
+  混音處理: true, 讓位深度: 6, 背景讓位深度: 4, 高音切低頻: true, 殘響切低頻: 250, 殘響切高頻: 6500,
+  壓縮門檻: -22, 壓縮比: 2, 限幅門檻: -1.5, 輸出補償: 0.52, 伴奏平衡: -5, 鳥鳴平衡: -4,
+  // 12/14 音色變化：亮度呼吸、亮度跟著族群、拍頻代表暖化壓力、合成器滑音、整體音量
+  音色變化: true, 呼吸深度: 500, 最暗倍數: 3, 拍頻最快: 6, 拍頻最大混入: 0.55, 滑音秒數: 0.06, 整體提升: 12,
   重新開始() { restartAll(); },
   繁盛起始代數: 20, 繁盛所需代數: 12, 裝飾目標比例: 0.4, 對話機率: 0.2, 引用加入族群: true,
   暖化模型: "依海拔資料", 遞減率: 0.6, 每百公尺半音: 1, 最高升溫: 16,
@@ -741,6 +746,15 @@ function stepGeneration(sp) {
 
 // ================================================================ 聲音
 let ctx, master, reverb, wetGain, bgDuck, bgDuckRev, bgPans = [];
+let glue, limiter, finalBus, outTrim, accCarve, bgCarve, birdCarve, wetHp, wetLp, accTrim, birdTrim;
+// 12/14 各族主要頻率（Hz，錄音量測的頻譜重心），EQ 讓位時伴奏就在這裡挖洞
+const LANE_HZ = { fucus: 140, formosanus: 270, arisanensis: 360, sonani: 555, glacialis: 3500 };
+// 12/14 量響度後的平衡（dB）：五族往同樣大聲拉近一半（保留原本的個性），最小聲的觀霧、台灣補最多
+const SP_TRIM_DB = { fucus: 3, formosanus: 2, arisanensis: 0, sonani: 1, glacialis: 1 };
+const dbg = x => Math.pow(10, x / 20);
+const BREATH_PERIOD = [7, 11, 9, 13, 8.5];                     // 秒；五族亮度呼吸互相錯開
+const spHealth = sp => sp.extinct ? 0 : Math.min(1, sp.size / params.族群大小);
+const spPressure = sp => sp.extinct ? 0 : Math.min(1, Math.max(0, (1 - (sp.stress ?? 1)) * 1.5 + (params.目前暖化 > 0 ? 0.15 : 0)));
 const PAN_BASE = { fucus: -0.7, arisanensis: -0.35, sonani: 0, glacialis: 0.35, formosanus: 0.7 };
 const PAN_PERIOD = [11, 17, 13, 19, 23];                         // 秒；互不整除，位置組合一直變
 const buffers = {};
@@ -793,10 +807,24 @@ function setupAudio() {
   ctx = new AudioContext();
   master = ctx.createGain(); master.gain.value = params.主音量;
   const hp = ctx.createBiquadFilter(); hp.type = "highpass"; hp.frequency.value = 60;
-  master.connect(hp); hp.connect(ctx.destination);
+  // 12/14 總輸出：音樂先過「膠水」壓縮器（把整體收穩），再和旁白一起過限幅器（擋住最高的峰值，不破音）
+  glue = ctx.createDynamicsCompressor();
+  glue.threshold.value = params.壓縮門檻; glue.ratio.value = params.壓縮比; glue.knee.value = 8;
+  glue.attack.value = 0.03; glue.release.value = 0.3;
+  outTrim = ctx.createGain(); outTrim.gain.value = params.輸出補償;
+  finalBus = ctx.createGain(); finalBus.gain.value = params.混音處理 ? dbg(params.整體提升) : 1;   // 12/14 整體拉到約 −20 LUFS
+  limiter = ctx.createDynamicsCompressor();
+  limiter.threshold.value = params.限幅門檻; limiter.ratio.value = 20; limiter.knee.value = 0;
+  limiter.attack.value = 0.002; limiter.release.value = 0.12;
+  master.connect(hp);
+  if (params.混音處理) { hp.connect(glue); glue.connect(outTrim); outTrim.connect(finalBus); finalBus.connect(limiter); limiter.connect(ctx.destination); }
+  else { hp.connect(finalBus); finalBus.connect(ctx.destination); }
   reverb = ctx.createConvolver(); reverb.buffer = makeImpulse(3.2);
   wetGain = ctx.createGain(); wetGain.gain.value = params.殘響;
-  reverb.connect(wetGain); wetGain.connect(master);
+  // 殘響只留中間：切掉讓低音糊成一團的低頻、和蓋住鐵琴與鳥鳴的高頻
+  wetHp = ctx.createBiquadFilter(); wetHp.type = "highpass"; wetHp.frequency.value = params.混音處理 ? params.殘響切低頻 : 10;
+  wetLp = ctx.createBiquadFilter(); wetLp.type = "lowpass"; wetLp.frequency.value = params.混音處理 ? params.殘響切高頻 : 20000;
+  reverb.connect(wetHp); wetHp.connect(wetLp); wetLp.connect(wetGain); wetGain.connect(master);
   for (const sp of SPECIES) {
     sp.bus = ctx.createGain(); sp.bus.gain.value = 0.5;
     sp.popGain = ctx.createGain(); sp.popGain.gain.value = 1;   // 族群越小越小聲
@@ -808,7 +836,23 @@ function setupAudio() {
     sp.panLfo.frequency.value = 1 / PAN_PERIOD[si]; sp.panDepth.gain.value = params.聲像飄動;
     sp.panLfo.connect(sp.panDepth); sp.panDepth.connect(pan.pan); sp.panLfo.start();
     sp.pan = pan;
-    sp.bus.connect(sp.popGain); sp.popGain.connect(pan); pan.connect(master); pan.connect(reverb);
+    // 12/14 各族切掉用不到的低頻（截止＝這一族最低音的 0.6 倍），低音區留給觀霧與台灣山椒魚
+    sp.hpf = ctx.createBiquadFilter(); sp.hpf.type = "highpass"; sp.hpf.Q.value = 0.6;
+    sp.hpf.frequency.value = params.混音處理 && params.高音切低頻 ? Math.max(30, 440 * Math.pow(2, (Math.min(...sp.notes) - 69) / 12) * 0.6) : 10;
+    sp.trim = ctx.createGain(); sp.trim.gain.value = params.混音處理 ? dbg(SP_TRIM_DB[sp.key]) : 1;
+    sp.tone = ctx.createBiquadFilter(); sp.tone.type = "lowpass"; sp.tone.Q.value = 0.8; sp.tone.frequency.value = 20000;
+    sp.fHome = 440 * Math.pow(2, (sp.home - 69) / 12);   // 這一族旋律的中心音
+    sp.breath = ctx.createOscillator(); sp.breath.frequency.value = 1 / BREATH_PERIOD[si];
+    sp.breathDepth = ctx.createGain(); sp.breathDepth.gain.value = params.音色變化 ? params.呼吸深度 : 0;   // cents
+    sp.breath.connect(sp.breathDepth); sp.breathDepth.connect(sp.tone.detune); sp.breath.start();
+    sp.beatDelay = ctx.createDelay(0.05); sp.beatDelay.delayTime.value = 0.012;
+    sp.beatLfo = ctx.createOscillator(); sp.beatLfo.frequency.value = 0.6;
+    sp.beatDepth = ctx.createGain(); sp.beatDepth.gain.value = 0;
+    sp.beatLfo.connect(sp.beatDepth); sp.beatDepth.connect(sp.beatDelay.delayTime); sp.beatLfo.start();
+    sp.beatWet = ctx.createGain(); sp.beatWet.gain.value = 0;
+    sp.bus.connect(sp.hpf); sp.hpf.connect(sp.tone); sp.tone.connect(sp.trim);
+    sp.tone.connect(sp.beatDelay); sp.beatDelay.connect(sp.beatWet); sp.beatWet.connect(sp.trim);
+    sp.trim.connect(sp.popGain); sp.popGain.connect(pan); pan.connect(master); pan.connect(reverb);
     sp.analyser = ctx.createAnalyser(); sp.analyser.fftSize = 512; sp.bus.connect(sp.analyser);
   }
   // 背景（鼓刷、伴奏、鳥鳴）共用的閃避音量：滑鼠指著某物種獨奏時淡到 0（10/12 她要求）
@@ -823,17 +867,23 @@ function setupAudio() {
     return pn;
   };
   const drumPan = bgPan(9, 1.5);                                  // 鼓刷 ±0.5 左右
-  drumBus.connect(drumPan); drumPan.connect(bgDuck); drumPan.connect(bgDuckRev);
+  bgCarve = ctx.createBiquadFilter(); bgCarve.type = "peaking"; bgCarve.Q.value = 0.9; bgCarve.gain.value = 0;   // 鼓刷讓出鐵琴頻段
+  drumBus.connect(bgCarve); bgCarve.connect(drumPan); drumPan.connect(bgDuck); drumPan.connect(bgDuckRev);
   noiseBuf = ctx.createBuffer(1, ctx.sampleRate * 3, ctx.sampleRate);
   { const nd = noiseBuf.getChannelData(0); for (let i = 0; i < nd.length; i++) nd[i] = rand() * 2 - 1; }
   birdsGain = ctx.createGain(); birdsGain.gain.value = params.鳥鳴 * BIRDS_K;
   const birdPan = bgPan(15, 2);                                   // 鳥鳴晃最大，像在林間飛
-  birdsGain.connect(birdPan); birdPan.connect(bgDuck);
+  birdCarve = ctx.createBiquadFilter(); birdCarve.type = "peaking"; birdCarve.Q.value = 0.9; birdCarve.gain.value = 0;   // 鳥鳴讓出鐵琴頻段
+  birdTrim = ctx.createGain(); birdTrim.gain.value = params.混音處理 ? dbg(params.鳥鳴平衡) : 1;   // 鳥鳴原本比五族都大聲
+  birdsGain.connect(birdCarve); birdCarve.connect(birdTrim); birdTrim.connect(birdPan); birdPan.connect(bgDuck);
   ambAnalyser = ctx.createAnalyser(); ambAnalyser.fftSize = 2048;
   birdsGain.connect(ambAnalyser);
   accBus = ctx.createGain(); accBus.gain.value = 0;
   const accPan = bgPan(29, 1);
-  accBus.connect(accPan); accPan.connect(bgDuck); accPan.connect(bgDuckRev);
+  // 12/14 EQ 讓位：伴奏在「主角」音域挖洞（見 updateMix）
+  accCarve = ctx.createBiquadFilter(); accCarve.type = "peaking"; accCarve.Q.value = 1.0; accCarve.gain.value = 0;
+  accTrim = ctx.createGain(); accTrim.gain.value = params.混音處理 ? dbg(params.伴奏平衡) : 1;   // 伴奏比主角小聲
+  accBus.connect(accCarve); accCarve.connect(accTrim); accTrim.connect(accPan); accPan.connect(bgDuck); accPan.connect(bgDuckRev);
 }
 
 // 鳥鳴：台灣高山鳥種的乾淨錄音（見 CREDITS.txt），隨機挑一段 8～15 秒的片段播放，片段之間交叉淡化
@@ -866,6 +916,14 @@ function scheduleBirds(now) {
 
 // 觀霧的合成器：三角波＋高八度正弦，濾波器音頭稍亮後漸暗，輕一點
 // 滑音（scoop）：從低半音滑上來
+function glideOsc(sp, oscs, f, t) {
+  const prev = sp.lastF, near = sp.lastT !== undefined && t - sp.lastT < 0.8;
+  sp.lastF = f; sp.lastT = t;
+  if (!params.音色變化 || !prev || !near || Math.abs(prev / f - 1) < 0.01) return;
+  const c = 1200 * Math.log2(prev / f);
+  if (Math.abs(c) > 700) return;                                  // 跳太遠就不滑
+  for (const o of oscs) { const b = o.detune.value; o.detune.setValueAtTime(b + c, t); o.detune.linearRampToValueAtTime(b, t + params.滑音秒數); }
+}
 function scoopOsc(oscs, t) {
   for (const o of oscs) { const b = o.detune.value; o.detune.setValueAtTime(b - 100, t); o.detune.linearRampToValueAtTime(b, t + 0.09); }
 }
@@ -893,7 +951,7 @@ function playSynth(sp, midi, t, dur, vel, scoop) {
   vg.gain.linearRampToValueAtTime(14 * params.顫音深度, t + 0.55);      // ±14 cents
   vib.connect(vg); for (const o of [o1, o2, o3]) vg.connect(o.detune);
   o1.connect(lp); o2.connect(lp); o3.connect(g3); g3.connect(lp); lp.connect(g); g.connect(sp.bus);
-  if (scoop) scoopOsc([o1, o2, o3], t);
+  if (scoop) scoopOsc([o1, o2, o3], t); else glideOsc(sp, [o1, o2, o3], f, t);
   for (const o of [o1, o2, o3, vib]) { o.start(t); o.stop(t + dur + 1); }
 }
 
@@ -918,7 +976,7 @@ function playAirSynth(sp, midi, t, dur, vel, scoop) {
   g.gain.setValueAtTime(v * 0.7, t + dur);
   g.gain.setTargetAtTime(0, t + dur, 0.18);
   o1.connect(g); o3.connect(g3); g3.connect(g); g.connect(tw); tw.connect(sp.bus);
-  if (scoop) scoopOsc([o1, o3], t);
+  if (scoop) scoopOsc([o1, o3], t); else glideOsc(sp, [o1, o3], f, t);
   for (const o of [o1, o3, lfo, trem]) { o.start(t); o.stop(t + dur + 1.2); }
 }
 
@@ -941,7 +999,7 @@ function playFMSynth(sp, midi, t, dur, vel, scoop) {
   car2.type = "sine"; car2.frequency.value = f; car2.detune.value = 9 * params.顫音深度; idx.connect(car2.frequency);
   g2.gain.value = 0.5; car2.connect(g2); g2.connect(g);
   car.connect(g); g.connect(sp.bus);
-  if (scoop) scoopOsc([car, car2, mod], t);
+  if (scoop) scoopOsc([car, car2, mod], t); else glideOsc(sp, [car, car2, mod], f, t);
   for (const o of [car, car2, mod]) { o.start(t); o.stop(t + dur + 1.2); }
 }
 
@@ -1361,6 +1419,25 @@ function updateMix() {
     : SPECIES.map(() => 0.5);
   const duck = hover && !SPECIES[hover.s].extinct ? 1 - hover.p : 1;   // 指著已消失的物種就不關背景（結尾只剩鳥鳴）
   if (ctx) for (const g of [bgDuck, bgDuckRev]) g.gain.setTargetAtTime(duck, ctx.currentTime, params.淡入淡出秒數 / 3);
+  // 12/14 動態 EQ 讓位：有主角（獨奏或滑鼠指著）→ 伴奏在主角音域挖洞；沒有主角 → 伴奏淺淺讓給同音域的台灣山椒魚
+  if (ctx && accCarve && params.混音處理) {
+    const lead = hover ? hover.s : solo, has = lead !== null && lead !== undefined, T = ctx.currentTime, tc = params.淡入淡出秒數 / 3;
+    accCarve.frequency.setTargetAtTime(LANE_HZ[has ? SPECIES[lead].key : "formosanus"], T, tc);
+    accCarve.gain.setTargetAtTime(-params.讓位深度 * (has ? 1 : 0.6), T, tc);
+    const bgDepth = SPECIES[4].extinct ? 0 : params.背景讓位深度 * (lead === 4 ? 1.5 : 1);   // 南湖還在才讓
+    for (const c of [bgCarve, birdCarve]) { c.frequency.setTargetAtTime(LANE_HZ.glacialis, T, tc); c.gain.setTargetAtTime(-bgDepth, T, tc); }
+  }
+  // 12/14 音色變化：族群越興盛聲音越亮、越開闊；族群變小就慢慢變暗、變悶
+  //       暖化壓力越大，拍頻（第二個聲音的忽快忽慢起伏）越快、混得越多 → 越不安
+  if (ctx && params.音色變化) SPECIES.forEach(sp => {
+    if (!sp.tone) return;
+    const T = ctx.currentTime, h = spHealth(sp), pr = spPressure(sp);
+    const dark = sp.fHome * params.最暗倍數;                       // 族群滿：完全打開（保留原音色）；族群越少越暗
+    sp.tone.frequency.setTargetAtTime(dark * Math.pow(18000 / dark, h), T, 2.0);
+    sp.beatLfo.frequency.setTargetAtTime(0.6 + (params.拍頻最快 - 0.6) * pr, T, 1.5);
+    sp.beatDepth.gain.setTargetAtTime(0.0006 + 0.0025 * pr, T, 1.5);
+    sp.beatWet.gain.setTargetAtTime(params.拍頻最大混入 * pr, T, 1.5);
+  });
   SPECIES.forEach((sp, s) => {
     if (ctx) sp.bus.gain.setTargetAtTime(targets[s], ctx.currentTime, params.淡入淡出秒數 / 3);
     const k = 1 - Math.exp(-1 / 60 / Math.max(0.05, params.淡入淡出秒數 / 3));
@@ -1581,6 +1658,26 @@ gui.add(params, "淡入淡出秒數", 0.1, 3, 0.05);
 gui.add(params, "聆聽範圍", 10, 80, 1).name("聆聽範圍（px）");
 gui.add(params, "區分度", 1, 30, 0.5).name("重疊區混合（px，小=分得清）");
 gui.add(params, "鳥鳴", 0, 1, 0.01).name("鳥鳴（台灣高山鳥）").onChange(v => birdsGain && birdsGain.gain.setTargetAtTime(v * BIRDS_K, ctx.currentTime, 0.2));
+const mx = gui.addFolder("混音（12/14）");
+mx.add(params, "混音處理").name("混音處理（重新整理後生效）");
+mx.add(params, "讓位深度", 0, 12, 0.5).name("伴奏讓位深度（dB）");
+mx.add(params, "背景讓位深度", 0, 12, 0.5).name("鼓刷鳥鳴讓位深度（dB）");
+mx.add(params, "殘響切低頻", 20, 600, 10).onChange(v => wetHp && wetHp.frequency.setTargetAtTime(v, ctx.currentTime, 0.1));
+mx.add(params, "殘響切高頻", 2000, 20000, 100).onChange(v => wetLp && wetLp.frequency.setTargetAtTime(v, ctx.currentTime, 0.1));
+const tv = gui.addFolder("音色變化（12/14）");
+tv.add(params, "音色變化").name("音色變化（呼吸／亮度／拍頻／滑音）");
+tv.add(params, "呼吸深度", 0, 1200, 50).name("亮度呼吸深度（cents）").onChange(v => SPECIES.forEach(sp => sp.breathDepth && sp.breathDepth.gain.setTargetAtTime(v, ctx.currentTime, 0.2)));
+tv.add(params, "最暗倍數", 1, 10, 0.5).name("族群最少時亮度（中心音×）");
+tv.add(params, "拍頻最快", 1, 12, 0.5).name("暖化最嚴重時拍頻（Hz）");
+tv.add(params, "拍頻最大混入", 0, 1, 0.05);
+tv.add(params, "滑音秒數", 0.02, 0.3, 0.01);
+mx.add(params, "整體提升", -6, 20, 0.5).name("整體音量提升（dB）").onChange(v => finalBus && finalBus.gain.setTargetAtTime(dbg(v), ctx.currentTime, 0.1));
+mx.add(params, "伴奏平衡", -15, 6, 0.5).name("伴奏平衡（dB）").onChange(v => accTrim && accTrim.gain.setTargetAtTime(dbg(v), ctx.currentTime, 0.1));
+mx.add(params, "鳥鳴平衡", -15, 6, 0.5).name("鳥鳴平衡（dB）").onChange(v => birdTrim && birdTrim.gain.setTargetAtTime(dbg(v), ctx.currentTime, 0.1));
+mx.add(params, "壓縮門檻", -40, 0, 1).onChange(v => glue && glue.threshold.setTargetAtTime(v, ctx.currentTime, 0.1));
+mx.add(params, "壓縮比", 1, 6, 0.1).onChange(v => glue && glue.ratio.setTargetAtTime(v, ctx.currentTime, 0.1));
+mx.add(params, "限幅門檻", -12, 0, 0.5).onChange(v => limiter && limiter.threshold.setTargetAtTime(v, ctx.currentTime, 0.1));
+mx.add(params, "輸出補償", 0.3, 2, 0.01).onChange(v => outTrim && outTrim.gain.setTargetAtTime(v, ctx.currentTime, 0.1));
 gui.add(params, "伴奏音量", 0, 1.5, 0.01).name("伴奏音量（第 20 代起）");
 const so = gui.addFolder("輪流獨奏與卡片");
 so.add(params, "輪流獨奏");
@@ -1704,7 +1801,7 @@ go.addEventListener("click", async () => {
   status.textContent = tr("loadAmb");
   await loadAmbience();
   status.textContent = tr("loadNarr");
-  narrGain = ctx.createGain(); narrGain.gain.value = params.旁白音量; narrGain.connect(ctx.destination);
+  narrGain = ctx.createGain(); narrGain.gain.value = params.旁白音量; narrGain.connect(params.混音處理 ? finalBus : ctx.destination);
   await decodeNarration();
   document.getElementById("start").remove();
   startIntro();
