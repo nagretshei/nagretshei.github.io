@@ -21,6 +21,10 @@
 - 煤山雀（Periparus ater）XC562980 by Sunny Tseng，3200 m，CC BY-NC-SA 4.0 — https://xeno-canto.org/562980
 - 岩鷚（Prunella collaris）XC1153276 by Sheng-wun Jheng，3200 m，CC BY-NC-SA 4.0 — https://xeno-canto.org/1153276
 
+環境音（溪水聲，結語時）
+- Babbling Brook by thorvandahl — Freesound 184199，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）— https://freesound.org/s/184199/
+  處理：80 Hz 高通、統一音量、尾頭 4 秒交叉淡化成無縫循環
+
 樂器取樣
 - 豎琴、鐵琴：FluidR3 GM（MIDI.js soundfonts, gleitz/midi-js-soundfonts）— 授權條款公開前請再確認
 

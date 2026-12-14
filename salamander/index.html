@@ -191,6 +191,10 @@
     <li><a href="https://www.inaturalist.org/observations/14542549" target="_blank" rel="noopener">楚南氏山椒魚：Allen Lyu（iNaturalist），CC BY 4.0，裁切</a></li>
     <li><a href="https://www.inaturalist.org/observations/343665145" target="_blank" rel="noopener">南湖山椒魚：小翰（iNaturalist），CC BY-NC 4.0</a></li>
   </ul>
+  <h4>溪水聲（結語）</h4>
+  <ul>
+    <li><a href="https://freesound.org/s/184199/" target="_blank" rel="noopener">Babbling Brook，thorvandahl（Freesound 184199），CC BY 4.0，80 Hz 高通、剪成循環</a></li>
+  </ul>
   <h4>鳥鳴（xeno-canto，台灣高山鳥，CC BY-NC-SA）</h4>
   <ul>
     <li><a href="https://xeno-canto.org/1040474" target="_blank" rel="noopener">鷦鷯（Troglodytes troglodytes）XC1040474，Lars Lachmann，2700 m，CC BY-NC-SA 4.0</a></li>
@@ -257,6 +261,10 @@
     <li><a href="https://commons.wikimedia.org/wiki/File:Alishan_Salamander_imported_from_iNaturalist_photo_40624720_on_20_April_2022.jpg" target="_blank" rel="noopener">Alishan salamander: Cheng-Tao Lin (iNaturalist), CC BY 4.0</a></li>
     <li><a href="https://www.inaturalist.org/observations/14542549" target="_blank" rel="noopener">Sonan's salamander: Allen Lyu (iNaturalist), CC BY 4.0, cropped</a></li>
     <li><a href="https://www.inaturalist.org/observations/343665145" target="_blank" rel="noopener">Nanhu salamander: 小翰 (iNaturalist), CC BY-NC 4.0</a></li>
+  </ul>
+  <h4>Stream (closing)</h4>
+  <ul>
+    <li><a href="https://freesound.org/s/184199/" target="_blank" rel="noopener">Babbling Brook, thorvandahl (Freesound 184199), CC BY 4.0, 80 Hz high-pass, looped</a></li>
   </ul>
   <h4>Birdsong (xeno-canto, Taiwan high-mountain birds, CC BY-NC-SA)</h4>
   <ul>
@@ -349,6 +357,7 @@
 <script src="lib/lil-gui.min.js"></script>
 <script src="map_data.js"></script>
 <script src="ambience.js"></script>
+<script src="stream.js"></script>
 <script src="narration.js"></script>
 <script src="narration_en.js"></script>
 <script>
@@ -491,11 +500,12 @@ const INST_GAIN = { synth: 0.035, synth_air: 0.05, synth_fm: 0.06, contrabass: 0
 const params = {
   主音量: 0.8, 音符連貫度: 0.85, 其他族群音量: 0, 淡入淡出秒數: 0.8, 聆聽範圍: 30, 區分度: 6,
   起始每格秒數: 0.35, 最終每格秒數: 0.7, 放慢所需小節: 24, 呼吸最多幾拍: 2, 突變率: 0.06, 族群大小: 24, 鳥鳴: 0.5, 卡片停留秒數: 15, 輪流獨奏: true, 閒置幾秒開始獨奏: 4, 獨奏秒數最短: 8, 獨奏秒數最長: 12, 獨奏音量: 1.5, 顫音深度: 1.6, 聲像寬度: 1.15, 聲像飄動: 0.34,   // 10/12 她試聽後調定
-  獨奏時其他音量: 0.15, 旁白音量: 0.8, 旁白時音樂: 0.45, 伴奏音量: 0.6, 殘響: 0.3,
+  獨奏時其他音量: 0.15, 旁白音量: 1.0, 旁白時音樂: 0.45, 伴奏音量: 0.6, 殘響: 0.3,
   // 12/14 混音：EQ 讓位、殘響清理、總輸出壓縮＋限幅
   混音處理: true, 讓位深度: 6, 背景讓位深度: 4, 高音切低頻: true, 殘響切低頻: 250, 殘響切高頻: 6500,
   壓縮門檻: -22, 壓縮比: 2, 限幅門檻: -1.5, 輸出補償: 0.52, 伴奏平衡: -5, 鳥鳴平衡: -4,
   // 12/14 音色變化：亮度呼吸、亮度跟著族群、拍頻代表暖化壓力、合成器滑音、整體音量
+  曲式模式: true, 悲傷和弦音量: 1.0, 結束和弦: true, 尾聲細緻: 0.8, 鳥鳴跟著減少: true, 鳥鳴最少: 0.15, 結尾鳥鳴: 0, 結尾流水: true, 流水音量: 0.1, 流水淡入秒數: 5, 和弦生動: true, 和弦顫音: 8, 和弦呼吸: 0.35, 和弦寬度: 0.6, 和弦殘響: 0.5, 和弦音量補償: 1.6, 結束和弦秒數: 9, 旁白融合: true, 旁白高於音樂: 8, 旁白挖洞: 4, 旁白殘響: 0.12, 曲式每格秒數: 0.42, 暖化後最慢每格秒數: 0.52, 最亮轉調次數: 3, 主唱音量: 1.0, 配角音量: 0.5, 主題權重: 0.6, 暖化碎裂: 0.45,   // 12/14 像一首曲子：主唱／配角、樂句重複與終止、主題變奏、段落、共同和弦
   音色變化: true, 呼吸深度: 500, 最暗倍數: 3, 拍頻最快: 6, 拍頻最大混入: 0.55, 滑音秒數: 0.06, 整體提升: 12,
   重新開始() { restartAll(); },
   繁盛起始代數: 20, 繁盛所需代數: 12, 裝飾目標比例: 0.4, 對話機率: 0.2, 引用加入族群: true,
@@ -513,6 +523,11 @@ const REST = -1;
 // 節奏也隨演化：一開始短音符，隨小節數平滑放慢到最終長度（全體共用，拍點才對得齊）
 // 一拍 = 四連音的 2 格；一句 = 4 拍 = 一小節
 function baseStepAt(beat) {
+  if (params.曲式模式) {                                // 12/14 曲式：速度固定，靠音符時值變化；暖化後隨年份慢慢放緩
+    if (simYear === null) return params.曲式每格秒數;
+    const w = Math.min(1, (simYear - params.起始年) / Math.max(1, params.情境終年 - params.起始年)), ew = w * w * (3 - 2 * w);
+    return params.曲式每格秒數 + (params.暖化後最慢每格秒數 - params.曲式每格秒數) * ew;
+  }
   const p = Math.min(1, Math.max(0, beat - grid.startBeat) / 4 / Math.max(1, params.放慢所需小節));
   const e = p * p * (3 - 2 * p);
   let step = params.起始每格秒數 + (params.最終每格秒數 - params.起始每格秒數) * e;
@@ -614,7 +629,8 @@ function fitness(sp, ind) {
   const frac = ind.o.filter((x, i) => x && mel[i] !== REST).length / sp.len, tgt = params.裝飾目標比例;
   const ornScore = Math.max(0, 1 - Math.abs(frac - tgt) / tgt);
   const stress = 1 - sp.K / params.族群大小;
-  return base * (1 + 0.6 * vitality(sp) * ornScore) * (1 - 0.4 * stress * frac);
+  const w = params.曲式模式 && song.theme ? params.主題權重 * (1 - stress) : 0;   // 12/14 主題變奏：像主題的旋律比較容易留下來
+  return base * (1 + 0.6 * vitality(sp) * ornScore) * (1 - 0.4 * stress * frac) * (1 - w + w * (song.theme ? themeSim(sp, ind) : 1));
 }
 
 function mutate(sp, ind) {
@@ -708,8 +724,8 @@ function stepGeneration(sp) {
     //   這是「假設紅皮書反映的風險延續、威脅沒有減少」的情境，不是預測（山椒魚實際可能依分布範圍等其他標準評定）
     const threat = params.其他威脅 ? RED_HAZARD[sp.redlist] * Math.log(params.族群大小 / 2) / Math.LN2 * params.威脅強度 : 0;
     sp.stress = (sp.stress ?? 1) * Math.exp(-(params.長期壓力 / 100 * V * (dT / params.情境升溫) * squeeze + threat) * yrs);
-    sp.optimum = sp.home + shift / 100 * params.每百公尺半音;           // 音高跟著海拔往上
-    const summit = sp.home + (P - (L + U) / 2) / 100 * params.每百公尺半音;   // 山頂 = 旋律上限
+    sp.optimum = params.曲式模式 ? sp.home + (sp.keyOff || 0) : sp.home + shift / 100 * params.每百公尺半音;           // 音高跟著海拔往上
+    const summit = sp.home + (sp.keyOff || 0) + (P - (L + U) / 2) / 100 * params.每百公尺半音;   // 山頂 = 旋律上限
     sp.maxIdx = Math.max(0, sp.notes.reduce((b, m, i) => (m <= summit ? i : b), 0));
     sp.pop = sp.pop.map(m => ({ n: m.n.map(g => (g === REST ? REST : Math.min(g, sp.maxIdx))), o: m.o }));
     sp.K = Math.round(params.族群大小 * sp.habitat * sp.stress);
@@ -724,7 +740,7 @@ function stepGeneration(sp) {
     const excess = Math.max(0, sp.optimum - (summit - 3));    // 最適音高逼近山頂 → 棲地縮小
     sp.K = Math.round(params.族群大小 * Math.exp(-(excess * excess) / (2 * 1.5 * 1.5)));
     if (sp.K < 2) { sp.extinct = true; sp.size = 0; sp.extinctAt = dT; sp.div = 0; return null; }
-  } else { sp.optimum = sp.home; sp.habitat = 1; }
+  } else { sp.optimum = sp.home + (params.曲式模式 ? (sp.keyOff || 0) : 0); sp.habitat = 1; }
   const pop = sp.pop, fits = pop.map(m => fitness(sp, m));
   const played = pop[randInt(0, pop.length - 1)];   // 隨機抽一條演奏，不挑最好的
   sp.div = diversity(pop);
@@ -746,7 +762,7 @@ function stepGeneration(sp) {
 
 // ================================================================ 聲音
 let ctx, master, reverb, wetGain, bgDuck, bgDuckRev, bgPans = [];
-let glue, limiter, finalBus, outTrim, accCarve, bgCarve, birdCarve, wetHp, wetLp, accTrim, birdTrim;
+let birdLifeG, birdDist, voicePocket, musicMeter, narrIn, musicDb = -40, duckNow = 1, glue, limiter, finalBus, outTrim, accCarve, bgCarve, birdCarve, wetHp, wetLp, accTrim, birdTrim;
 // 12/14 各族主要頻率（Hz，錄音量測的頻譜重心），EQ 讓位時伴奏就在這裡挖洞
 const LANE_HZ = { fucus: 140, formosanus: 270, arisanensis: 360, sonani: 555, glacialis: 3500 };
 // 12/14 量響度後的平衡（dB）：五族往同樣大聲拉近一半（保留原本的個性），最小聲的觀霧、台灣補最多
@@ -812,12 +828,18 @@ function setupAudio() {
   glue.threshold.value = params.壓縮門檻; glue.ratio.value = params.壓縮比; glue.knee.value = 8;
   glue.attack.value = 0.03; glue.release.value = 0.3;
   outTrim = ctx.createGain(); outTrim.gain.value = params.輸出補償;
+  // 12/14 v4 音樂在旁白時於人聲清晰度頻段（約 2.5 kHz）挖一個淺洞，而不是整體壓很小聲；並量音樂音量給自動讓位用
+  voicePocket = ctx.createBiquadFilter(); voicePocket.type = "peaking"; voicePocket.frequency.value = 2500; voicePocket.Q.value = 0.8; voicePocket.gain.value = 0;
+  musicMeter = ctx.createAnalyser(); musicMeter.fftSize = 2048;
   finalBus = ctx.createGain(); finalBus.gain.value = params.混音處理 ? dbg(params.整體提升) : 1;   // 12/14 整體拉到約 −20 LUFS
   limiter = ctx.createDynamicsCompressor();
   limiter.threshold.value = params.限幅門檻; limiter.ratio.value = 20; limiter.knee.value = 0;
   limiter.attack.value = 0.002; limiter.release.value = 0.12;
   master.connect(hp);
-  if (params.混音處理) { hp.connect(glue); glue.connect(outTrim); outTrim.connect(finalBus); finalBus.connect(limiter); limiter.connect(ctx.destination); }
+  if (params.混音處理) { hp.connect(glue); glue.connect(outTrim); outTrim.connect(voicePocket); voicePocket.connect(finalBus); voicePocket.connect(musicMeter); finalBus.connect(limiter);
+    const safe = ctx.createWaveShaper(), N = 2048, cv = new Float32Array(N);       // 12/14 最後保險：超過 −1 dBFS 的部分柔和壓到 0.97 以下
+    for (let i = 0; i < N; i++) { const x = i / (N - 1) * 2 - 1, a = Math.abs(x), k = 0.89; cv[i] = Math.sign(x) * (a <= k ? a : k + (0.97 - k) * Math.tanh((a - k) / (0.97 - k))); }
+    safe.curve = cv; safe.oversample = "4x"; limiter.connect(safe); safe.connect(ctx.destination); }
   else { hp.connect(finalBus); finalBus.connect(ctx.destination); }
   reverb = ctx.createConvolver(); reverb.buffer = makeImpulse(3.2);
   wetGain = ctx.createGain(); wetGain.gain.value = params.殘響;
@@ -875,7 +897,9 @@ function setupAudio() {
   const birdPan = bgPan(15, 2);                                   // 鳥鳴晃最大，像在林間飛
   birdCarve = ctx.createBiquadFilter(); birdCarve.type = "peaking"; birdCarve.Q.value = 0.9; birdCarve.gain.value = 0;   // 鳥鳴讓出鐵琴頻段
   birdTrim = ctx.createGain(); birdTrim.gain.value = params.混音處理 ? dbg(params.鳥鳴平衡) : 1;   // 鳥鳴原本比五族都大聲
-  birdsGain.connect(birdCarve); birdCarve.connect(birdTrim); birdTrim.connect(birdPan); birdPan.connect(bgDuck);
+  // 12/14 v7 鳥鳴生氣：暖化時音量變小、變遠（高頻慢慢消失）
+  birdLifeG = ctx.createGain(); birdDist = ctx.createBiquadFilter(); birdDist.type = "lowpass"; birdDist.frequency.value = 20000; birdDist.Q.value = 0.5;
+  birdsGain.connect(birdLifeG); birdLifeG.connect(birdDist); birdDist.connect(birdCarve); birdCarve.connect(birdTrim); birdTrim.connect(birdPan); birdPan.connect(bgDuck);
   ambAnalyser = ctx.createAnalyser(); ambAnalyser.fftSize = 2048;
   birdsGain.connect(ambAnalyser);
   accBus = ctx.createGain(); accBus.gain.value = 0;
@@ -897,8 +921,21 @@ async function loadAmbience() {
     birdBufs.push({ name: c.name, buf: await ctx.decodeAudioData(arr.buffer) });
   }
 }
+// 鳥鳴生氣 1＝滿山鳥叫；暖化越久、剩越少族 → 越接近「鳥鳴最少」
+function birdLife() {
+  if (params.鳥鳴跟著減少 && typeof song !== "undefined" && song.ended) return -1;   // 結束和弦一出來，鳥叫淡出
+  if (!params.鳥鳴跟著減少 || !(params.目前暖化 > 0)) return 1;
+  const prog = Math.min(1, 0.5 * params.目前暖化 / params.情境升溫 + 0.5 * (1 - aliveIdx().length / SPECIES.length));
+  return 1 - (1 - params.鳥鳴最少) * prog;
+}
 function scheduleBirds(now) {
   if (!birdBufs.length) return;
+  const life = birdLife();
+  if (birdLifeG) {
+    if (life < 0) { birdLifeG.gain.setTargetAtTime(params.結尾鳥鳴, now, 1.2); birdNext = Math.max(birdNext, now + 1); return; }   // 12/14 結尾和弦：鳥叫消失（約 3–4 秒淡出），不再排新的
+    birdLifeG.gain.setTargetAtTime(0.12 + 0.88 * life, now, 4);                        // 最少時約 −12 dB（遠遠的偶爾一聲，還聽得到）
+    birdDist.frequency.setTargetAtTime(4500 * Math.pow(20000 / 4500, life), now, 4);   // 越少越遠：高頻慢慢收到約 5 kHz
+  }
   if (birdNext < now) birdNext = now + 0.1;
   while (birdNext < now + 1) {
     const c = birdBufs[randInt(0, birdBufs.length - 1)], d = c.buf.duration;
@@ -911,6 +948,7 @@ function scheduleBirds(now) {
     src.connect(g); g.connect(pan); pan.connect(birdsGain);
     src.start(birdNext, off, L);
     birdNext += L - F + (rand() < 0.3 ? rand() * 3 : 0);      // 交叉淡化，偶爾留一點空白
+    if (life < 1) birdNext += (1 - life) * (3 + Math.random() * 9);   // 12/14 v7 鳥越少，片段之間的空白越長（用 Math.random，不動演化亂數）
   }
 }
 
@@ -1168,11 +1206,82 @@ function accVoice(midi, t, dur, v, attack, release, bright) {
   for (const o of [o1, o2]) { o.start(t); o.stop(t + dur + release * 6); }
 }
 const COMP = [[0, "1+"], ["1+", "3+"], [0, 2], ["1+"], [0, "2+"]];   // Charleston 與幾種變化（拍；+ = 搖擺的後半拍）
+let accBeat = 0, lamentBus = null;
+// 12/14 暖化後的悲傷和弦：像弦樂的長音，完整小調和弦（小三度在中音區聽得清楚）＋低音；族群越少越大聲
+function playLamentStatic(c, t, dur, lvl) {
+  if (!lamentBus) { lamentBus = ctx.createGain(); lamentBus.connect(accCarve || accBus); }
+  const bass = 38 + ((c.r - 38) % 12 + 12) % 12;
+  const ups = c.pcs.filter(pc => pc !== c.r).map(pc => 53 + ((pc - 53) % 12 + 12) % 12).sort((a, b) => a - b);
+  const voice = (m, v, bright, bassy) => {
+    const f = 440 * Math.pow(2, (m - 69) / 12), g = ctx.createGain(), lp = ctx.createBiquadFilter();
+    lp.type = "lowpass"; lp.frequency.value = bright; lp.Q.value = 0.5;
+    const dtn = params.曲式模式 && aliveIdx().length <= 1 ? 6 * (1 - params.尾聲細緻 * 0.7) : 6, os = bassy ? [["triangle", 0]] : [["sawtooth", -dtn], ["sawtooth", dtn]];
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + Math.min(0.6, dur * 0.3));
+    g.gain.setValueAtTime(v, t + dur * 0.92); g.gain.setTargetAtTime(0, t + dur * 0.92, 0.5);
+    lp.connect(g); g.connect(lamentBus);
+    for (const [ty, dt] of os) { const o = ctx.createOscillator(); o.type = ty; o.frequency.value = f; o.detune.value = dt; o.connect(lp); o.start(t); o.stop(t + dur + 3); }
+  };
+  voice(bass, 0.05 * lvl, 400, true);
+  ups.forEach(m => voice(m, 0.011 * lvl, 1500, false));
+}
+// 12/14 v6 生動版：每個音三把弦（各自走音、各自顫音），一小節裡漸強漸弱、亮度跟著呼吸，聲部左右散開
+let lamentVerb = null;
+function playLament(c, t, dur, lvl) {
+  if (!params.和弦生動) return playLamentStatic(c, t, dur, lvl);
+  if (!lamentBus) { lamentBus = ctx.createGain(); lamentBus.connect(accCarve || accBus); }
+  if (!lamentVerb) { lamentVerb = ctx.createGain(); lamentBus.connect(lamentVerb); lamentVerb.connect(reverb); }
+  lamentVerb.gain.setTargetAtTime(params.和弦殘響 * 0.5, t, 0.5);
+  const calm = params.曲式模式 && aliveIdx().length <= 1 ? params.尾聲細緻 : 0;
+  const bass = 38 + ((c.r - 38) % 12 + 12) % 12;
+  const ups = c.pcs.filter(pc => pc !== c.r).map(pc => 53 + ((pc - 53) % 12 + 12) % 12).sort((a, b) => a - b);
+  const br = params.和弦呼吸, peakAt = t + dur * (0.4 + Math.random() * 0.2);   // 每小節的「最強點」位置有點不一樣
+  const rel = Math.min(1.2, dur * 0.3);                                        // 和弦之間交疊，不會斷一下
+  const voice = (m, v, bright, bassy, pan) => {
+    const f = 440 * Math.pow(2, (m - 69) / 12), g = ctx.createGain(), lp = ctx.createBiquadFilter(), pn = ctx.createStereoPanner();
+    lp.type = "lowpass"; lp.Q.value = 0.7; pn.pan.value = pan;
+    // 亮度跟著呼吸：弱的時候暗、最強時亮
+    lp.frequency.setValueAtTime(bright * (1 - br * 0.9), t); lp.frequency.linearRampToValueAtTime(bright * (1 + br * 1.2), peakAt);
+    lp.frequency.linearRampToValueAtTime(bright * (1 - br * 0.5), t + dur + rel);
+    // 音量：淡入 → 漸強到最強點 → 漸弱 → 和下一個和弦交疊淡出
+    const att = Math.min(0.9, dur * 0.35, (peakAt - t) * 0.8);
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v * (1 - br), t + att);
+    g.gain.linearRampToValueAtTime(v, peakAt); g.gain.linearRampToValueAtTime(v * (1 - br * 0.6), t + dur);
+    g.gain.setTargetAtTime(0, t + dur, rel / 3);
+    lp.connect(pn); pn.connect(g); g.connect(lamentBus);
+    const dtn = 6 * (1 - calm * 0.7);
+    const os = bassy ? [["triangle", 0]] : [["sawtooth", -dtn], ["sawtooth", 0.3 * dtn], ["sawtooth", dtn]];
+    for (const [ty, dt] of os) {
+      const o = ctx.createOscillator(); o.type = ty; o.frequency.value = f; o.detune.value = dt;
+      if (!bassy) {                                                             // 各自的顫音：速度 4.5–5.7 Hz 不同、半拍後才慢慢出現
+        const lfo = ctx.createOscillator(), d = ctx.createGain(); lfo.frequency.value = 4.5 + Math.random() * 1.2;
+        const depth = params.和弦顫音 * (1 - calm * 0.6) * (0.7 + Math.random() * 0.6);
+        d.gain.setValueAtTime(0, t); d.gain.linearRampToValueAtTime(depth, t + Math.min(1.2, dur * 0.5));
+        lfo.connect(d); d.connect(o.detune); lfo.start(t); lfo.stop(t + dur + rel * 3);
+      }
+      o.connect(lp); o.start(t); o.stop(t + dur + rel * 3);
+    }
+  };
+  const k = params.和弦音量補償;
+  voice(bass, 0.05 * lvl * k, 400, true, 0);
+  ups.forEach((m, i) => voice(m, 0.011 * lvl * k * 0.82, 1500, false, ups.length > 1 ? (i / (ups.length - 1) * 2 - 1) * params.和弦寬度 : 0));
+}
 function scheduleAccomp(t, beatDur) {
+  if (params.曲式模式 && params.悲傷和弦音量 > 0 && !allExtinct()) {
+    const k = Math.floor((accBeat - grid.startBeat) / 4 / 8), info = periodInfo(k);
+    if (info.sec === "warm" || info.sec === "coda") {
+      const lvl = params.悲傷和弦音量 * (0.45 + 0.55 * (1 - aliveFrac()));
+      playLament(songChordAtBeat(accBeat), t, beatDur * 4, lvl);
+    }
+  }
   const r = richness(), level = params.伴奏音量 * r * Math.sqrt(aliveFrac());
   accBus.gain.setTargetAtTime(level, t, 1.5);                     // 第 20 代起慢慢淡入
   if (level < 0.01) return;
-  const ch = currentChord(); if (!ch) return;
+  let ch = currentChord();
+  if (params.曲式模式) {                                           // 12/14 照共同和弦進行
+    const c = songChordAtBeat(accBeat);
+    ch = { root: 38 + ((c.r - 38) % 12 + 12) % 12, voicing: c.pcs.slice(0, 4).map(pc => 50 + ((pc - 50) % 12 + 12) % 12).sort((a, b) => a - b) };
+  }
+  if (!ch) return;
   const bar = beatDur * 4, sw = params.爵士感 ? params.搖擺比例 : 0.5;
   for (const m of ch.voicing) accVoice(m, t, bar * 0.95, 0.010, bar * 0.3, 0.6, 900);        // pad
   if (r > 0.3) {                                                    // 點奏：繁盛到一定程度才出現
@@ -1185,7 +1294,22 @@ function scheduleAccomp(t, beatDur) {
   }
 }
 const allExtinct = () => SPECIES.every(sp => sp.extinct);
+// 12/14 v8 結尾流水聲：最後只剩溪水，沒有鳥叫（接到 master，所以「結尾淡出」會一起淡掉）
+let streamBuf = null, streamSrc = null, streamG = null;
+function startStream() {
+  if (!params.結尾流水 || !streamBuf || streamSrc) return;
+  const t = ctx.currentTime;
+  streamG = ctx.createGain(); streamG.gain.setValueAtTime(0, t); streamG.gain.linearRampToValueAtTime(params.流水音量, t + params.流水淡入秒數);
+  streamSrc = ctx.createBufferSource(); streamSrc.buffer = streamBuf; streamSrc.loop = true;
+  streamSrc.loopStart = 0.06; streamSrc.loopEnd = streamBuf.duration - 0.06;      // 避開 mp3 頭尾的空白
+  streamSrc.connect(streamG); streamG.connect(master); streamSrc.start(t, 0.06);
+}
+function stopStream() {
+  if (!streamSrc) return;
+  const s = streamSrc, t = ctx.currentTime; streamG.gain.setTargetAtTime(0, t, 0.5); s.stop(t + 3); streamSrc = null;
+}
 function restartAll() {
+  stopStream();
   params.目前暖化 = 0; simYear = null;
   SPECIES.forEach(sp => { sp.upper = null; sp.stress = 1; sp.lastYear = null; });
   captionsShown.clear();
@@ -1196,6 +1320,232 @@ function restartAll() {
 
 // 共用拍子網格：grid 依序排出每一拍的時間；各族群在不同拍點進場，句與句之間隨機休息 0～N 拍
 // 分三組（依海拔）：同組同時開始、一起休息；三組依序進場（拍）
+// ================================================================ 曲式（12/14）
+// 一個樂段 = 8 小節：問句（1–4，第 4 小節停在 A）＋答句（5–8，第 8 小節回到 D）。
+// 每 2 小節演化 2 代（跟原本的演化速度差不多），同一條旋律唱兩次再換，聽眾才抓得到。
+// 段落跟著故事走：前奏 → A 主題 → B 繁盛（對話、琶音）→ C 暖化（轉小調、旋律碎裂）→ 尾聲（最後一族唱完整主題）
+const PC = { D: 2, E: 4, F: 5, Fs: 6, G: 7, A: 9, B: 11, C: 0, Cs: 1, Bb: 10 };
+const PROG = {
+  major: [ { r: PC.D, pcs: [2, 6, 9, 11, 4] }, { r: PC.G, pcs: [7, 11, 2, 4, 9] }, { r: PC.D, pcs: [2, 6, 9, 11, 4] }, { r: PC.A, pcs: [9, 1, 4, 7, 11] },
+           { r: PC.D, pcs: [2, 6, 9, 11, 4] }, { r: PC.G, pcs: [7, 11, 2, 4, 9] }, { r: PC.E, pcs: [4, 7, 11, 2] }, { r: PC.D, pcs: [2, 6, 9, 11, 4] } ],   // D6/9 G6/9 D A9 | D G Em7 D
+  // 12/14 哀歌低音：Dm | Dm/C | B♭maj7 | A7 ‖ Dm | Gm/B♭ | A7 | Dm（低音 D–C–B♭–A 一路往下）
+  minor: [ { r: PC.D, pcs: [2, 5, 9, 0] }, { r: PC.C, pcs: [0, 2, 5, 9] }, { r: PC.Bb, pcs: [10, 2, 5, 9] }, { r: PC.A, pcs: [9, 1, 4, 7] },
+           { r: PC.D, pcs: [2, 5, 9, 0] }, { r: PC.Bb, pcs: [10, 7, 2, 5] }, { r: PC.A, pcs: [9, 1, 4, 7] }, { r: PC.D, pcs: [2, 5, 9] } ],
+};
+const LEAD_ORDER = [2, 1, 3, 0, 4];
+// 12/14 調性：序奏 D → 每個樂段往五度圈升記號方向（A、E、B）越來越亮；
+//         暖化後先轉同主音小調，之後每段往降記號方向（越來越多降記號），音域越來越低
+const WARM_STEPS = { fucus: [0, 2, 3, 5, 7, 8, 10], formosanus: [0, 3, 5, 7, 10], arisanensis: [0, 2, 3, 5, 7, 8, 10], glacialis: [0, 1, 3, 7, 8] };
+const KEY_NAMES = ["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"];
+for (const sp of SPECIES) { sp.baseTonic = sp.tonic; sp.keyOff = 0; }
+function nextKey(prev, sec) {
+  if (sec === "intro") return { off: 0, minor: false, bright: 0 };
+  if (sec === "A" || sec === "rich") {
+    if (prev.minor || prev.bright >= params.最亮轉調次數) return { ...prev, minor: false };
+    let o = prev.off + 7; if (o > 9) o -= 12;
+    return { off: o, minor: false, bright: prev.bright + 1 };
+  }
+  if (!prev.minor) return { off: prev.off, minor: true, bright: prev.bright };     // 暖化第一段：同主音小調
+  let o = prev.off - 7; if (o < -12) o += 12;                                        // 之後每段往下五度（多一個降記號）
+  return { off: o, minor: true, bright: prev.bright };
+}
+function applyKey(key) {
+  for (const sp of SPECIES) {
+    if (!key.minor) sp.naturalSteps = sp.steps;
+    const steps = key.minor ? (WARM_STEPS[sp.key] || sp.naturalSteps || sp.steps) : (sp.naturalSteps || sp.steps);
+    const tonic = ((sp.baseTonic + key.off) % 12 + 12) % 12;
+    if (sp.tonic === tonic && sp.steps === steps && sp.keyOff === key.off) continue;
+    sp.tonic = tonic; sp.keyOff = key.off; sp.homeMidi = sp.home + key.off;
+    sp.optimum = sp.home + key.off;
+    setScale(sp, { steps, scaleName: sp.scaleName, en: sp.en.scale });
+  }
+}
+// 12/14 時值密度：0＝每半小節一個長音（序奏）、1＝四分音符（A）、2＝八分音符（繁盛）、3＝繁盛後期加倍密度
+function densityOf(sec, sp) {
+  if (sec === "intro") return 0;
+  if (sec === "A") return 1;
+  if (sec === "rich") return vitality(sp) > 0.5 ? 3 : 2;
+  if (sec === "warm") { const pr = spPressure(sp); return pr < 0.35 ? 2 : pr < 0.7 ? 1 : 0; }
+  return 1;
+}
+function applyDensity(sp, ind, dens) {
+  if (dens >= 2) return ind;
+  const n = ind.n.slice(), keep = dens === 0 ? [0] : (sp.toes === 4 ? [0, 2] : [0, 3]);
+  for (let i = 0; i < sp.len; i++) { const p = i % sp.toes; if (!keep.includes(p)) n[i] = n[i - 1]; }
+  return { n, o: ind.o.map((x, i) => (keep.includes(i % sp.toes) ? x : 0)) };
+}                          // 阿里山（豎琴，最清楚）先唱
+const song = { bar: 0, nextBeat: 0, periods: {}, theme: null, lastLead: null, answerer: null };
+const aliveIdx = () => SPECIES.map((sp, i) => i).filter(i => !SPECIES[i].extinct);
+function sectionNow(periodIdx) {
+  const alive = aliveIdx().length;
+  if (alive <= 1) return "coda";
+  if (params.目前暖化 > 0) return "warm";
+  if (periodIdx === 0) return "intro";
+  return meanGen() >= params.繁盛起始代數 ? "rich" : "A";
+}
+function periodInfo(k) {                                     // 第 k 個樂段：段落、主唱（第一次問到時決定）
+  if (song.periods[k]) return song.periods[k];
+  const sec = sectionNow(k), alive = aliveIdx();
+  let lead = alive[0] ?? 0;
+  if (sec === "coda") lead = alive[0] ?? 0;
+  else if (alive.length) {
+    const start = song.lastLead === null ? -1 : LEAD_ORDER.indexOf(song.lastLead);
+    for (let j = 1; j <= 5; j++) { const c = LEAD_ORDER[(start + j) % 5]; if (alive.includes(c)) { lead = c; break; } }
+  }
+  song.answerer = song.lastLead !== null && alive.includes(song.lastLead) && song.lastLead !== lead ? song.lastLead : null;
+  song.lastLead = lead;
+  const prev = k > 0 ? periodInfo(k - 1).key : { off: 0, minor: false, bright: 0 };
+  return (song.periods[k] = { sec, lead, P: {}, key: nextKey(prev, sec) });
+}
+function chordOf(sec, pos, key) {
+  const c = PROG[key && key.minor ? "minor" : "major"][pos], o = key ? key.off : 0, t = pc => ((pc + o) % 12 + 12) % 12;
+  return { r: t(c.r), pcs: c.pcs.map(t) };
+}
+function songChordAtBeat(beat) {
+  const bar = Math.floor((beat - grid.startBeat) / 4), info = periodInfo(Math.floor(bar / 8));
+  return chordOf(info.sec, bar % 8, info.key);
+}
+const nearestIdxPc = (sp, fromIdx, pcs, maxStep = 2) => {   // 往上下找最近、音級在和弦裡的音
+  for (let d = 0; d <= maxStep; d++) for (const s of d ? [-d, d] : [0]) {
+    const i = clampIdx(sp, fromIdx + s); if (pcs.includes(sp.notes[i] % 12)) return i;
+  }
+  return null;
+};
+function bestOf(sp) {
+  let b = 0, bf = -1; sp.pop.forEach((m, i) => { const f = fitness(sp, m); if (f > bf) { bf = f; b = i; } });
+  return copyInd(sp.pop[b]);
+}
+// 主題：前奏最後主唱的最佳旋律，存成「離中心音幾個音階音」＋休止（各族用自己的音階唱）
+function captureTheme(sp, ind) {
+  song.theme = ind.n.map(g => (g === REST ? null : g - sp.homeIdx));
+}
+function themeAt(sp, k) { const L = song.theme.length; return song.theme[Math.min(L - 1, Math.floor(k * L / sp.len))]; }
+function themeInd(sp) {
+  return { n: Array.from({ length: sp.len }, (_, k) => { const d = themeAt(sp, k); return d === null ? REST : clampIdx(sp, sp.homeIdx + d); }),
+           o: new Array(sp.len).fill(ORN_NONE) };
+}
+function themeSim(sp, ind) {
+  let s = 0;
+  for (let k = 0; k < sp.len; k++) {
+    const d = themeAt(sp, k), g = ind.n[k];
+    if (d === null || g === REST) s += (d === null && g === REST) ? 1 : 0.3;
+    else s += Math.exp(-Math.abs(g - sp.homeIdx - d) / 1.5);
+  }
+  return s / sp.len;
+}
+// 樂句加工：重拍落在和弦音、句尾終止（長音＋換氣）、暖化時碎裂
+function shapePhrase(sp, ind, chord, cad, frag) {
+  const n = ind.n.slice(), o = ind.o.slice(), L = sp.len;
+  for (let i = 0; i < L; i += sp.toes) if (n[i] !== REST) { const q = nearestIdxPc(sp, n[i], chord.pcs); if (q !== null) n[i] = q; }
+  if (cad) {
+    let prev = sp.homeIdx; for (let i = L - 4; i >= 0; i--) if (n[i] !== REST) { prev = n[i]; break; }
+    const tgt = nearestIdxPc(sp, prev, [cad], 4) ?? prev;
+    n[L - 3] = tgt; n[L - 2] = tgt; n[L - 1] = REST; o[L - 3] = o[L - 2] = o[L - 1] = ORN_NONE;
+  }
+  if (frag > 0) for (let i = 1; i < L - (cad ? 3 : 0); i++) if (rand() < frag) n[i] = REST;
+  return { n, o };
+}
+// 配角：各族用自己的樂器，在自己的音域彈和弦音
+function chordMidi(pcs, center, lo, hi) {
+  const out = [];
+  for (let m = Math.max(lo, center - 9); m <= Math.min(hi, center + 9); m++) if (pcs.includes(m % 12)) out.push(m);
+  return out.length ? out : [center];
+}
+function supportBar(sp, t, beatDur, chord, sec, pos) {
+  const s = SPECIES.indexOf(sp), [lo, hi] = RANGE[sp.lead], c = sp.optimum ?? sp.home;
+  const tones = chordMidi(chord.pcs, Math.round(c), lo, hi), rootM = chordMidi([chord.r], Math.round(c) - 4, lo, hi)[0];
+  const rich = sec === "rich", soft = sec === "warm" ? 0.7 : 1;
+  if (s === 0) {                                             // 觀霧：低音（根音、五度）
+    const fifth = chordMidi([(chord.r + 7) % 12], rootM + 7, lo, hi)[0];
+    playNote(sp, sp.lead, rootM, t, beatDur * 1.8, 0.75 * soft);
+    if (sec !== "A" || pos % 2) playNote(sp, sp.lead, fifth, t + beatDur * 2, beatDur * 1.8, 0.6 * soft);
+  } else if (s === 1) {                                      // 台灣：兩個和弦音長音（FM 電鋼琴），繁盛時加切分
+    const two = tones.slice(Math.max(0, Math.floor(tones.length / 2) - 1)).slice(0, 2);
+    for (const m of two) playNote(sp, sp.lead, m, t, beatDur * (rich ? 1.4 : 3.6), 0.5 * soft);
+    if (rich) for (const m of two) playNote(sp, sp.lead, m, t + beatDur * (1 + params.搖擺比例), beatDur * 1.6, 0.42);
+  } else if (s === 2) {                                      // 阿里山：豎琴琶音（繁盛才有，其他時候一個和弦音）
+    if (rich) { const arp = tones.slice(0, 6); arp.forEach((m, i) => playNote(sp, sp.lead, m, t + i * beatDur * 0.5, beatDur * 1.5, 0.45 + 0.05 * (i === 0))); }
+    else playNote(sp, sp.lead, tones[Math.floor(tones.length / 2)], t, beatDur * 3.5, 0.5 * soft);
+  } else if (s === 3) {                                      // 楚南氏：空氣感長音（和弦的三度或七度）
+    const col = tones.find(m => (m - chord.r + 12) % 12 === 4 || (m - chord.r + 12) % 12 === 3 || (m - chord.r + 12) % 12 === 10) ?? tones[0];
+    playNote(sp, sp.lead, col, t, beatDur * 3.8, 0.45 * soft);
+  } else if (s === 4) {                                      // 南湖：鐵琴偶爾點一下
+    if (pos % 2 === 0) playNote(sp, sp.lead, tones[tones.length - 1], t, beatDur, 0.4 * soft);
+  }
+}
+function answerPhrase(sp, leadSp, leadInd, t, beatDur) {   // 主唱在句尾長音時，上一位主唱回一句（取主唱旋律的前半句）
+  const q = quotePhrase(sp, { ...leadInd, sp: leadSp }); if (!q) return;
+  const half = Math.floor(sp.len / 2), step = beatDur / 2 * tupletOf(sp);
+  const frag = { n: q.n.slice(0, half).concat(new Array(sp.len - half).fill(REST)), o: q.o.slice(0, half).concat(new Array(sp.len - half).fill(0)) };
+  schedulePhrase(sp, frag, t + beatDur * 2, step);
+  if (params.引用加入族群) { const fits = sp.pop.map(m => fitness(sp, m)); let w = 0; fits.forEach((f, i) => { if (f < fits[w]) w = i; }); sp.pop[w] = copyInd(q); }
+  trades.push([t + beatDur * 2, SPECIES.indexOf(leadSp), SPECIES.indexOf(sp)]);
+}
+function sectionFill(t, beatDur) {                           // 換段落：最後一拍鼓刷過門，下一小節第一拍鈸
+  for (let k = 0; k < 4; k++) hit(t + beatDur * (3 + k / 4), 1800, 0.05, 0.18 + 0.08 * k);
+  kick(t + beatDur * 3.75, 0.4);
+  hit(t + beatDur * 4, 3500, 1.4, 0.5);
+}
+// 12/14 v4 結尾：最後一族消失後，放慢一小節屬七和弦（V7）→ 主和弦（小調 i）長音延留；
+//          消失的最後一族在主和弦上唱出主音當「結束音」，低音落在主音，輕輕一聲鈸
+function playEnding(t, beatDur, key) {
+  song.ended = true;
+  const tk = pc => ((pc + key.off) % 12 + 12) % 12, last = SPECIES[song.lastLead ?? 0];   // 尾聲主唱＝最後消失的那一族
+  const V = { r: tk(PC.A), pcs: [9, 1, 4, 7].map(tk) }, I = { r: tk(PC.D), pcs: [2, 5, 9].map(tk) };
+  const lv = Math.max(0.8, params.悲傷和弦音量);
+  const v7 = beatDur * 4 * 1.5, hold = params.結束和弦秒數;           // 屬七和弦放慢 1.5 倍（漸慢）
+  playLament(V, t, v7, lv);
+  const tI = t + v7;
+  playLament(I, tI, hold, lv);
+  hit(tI, 3500, 3.0, 0.35);                                      // 鈸輕輕一聲
+  // 結束音：最後一族用自己的樂器唱主音（在牠的主音域），長音
+  const ton = I.r, home = last.home + key.off;
+  let m = home - (((home - ton) % 12) + 12) % 12; if (home - m > 6) m += 12;
+  last.popGain.gain.cancelScheduledValues(tI - 0.1); last.popGain.gain.setValueAtTime(1.0, tI - 0.05);
+  last.beatWet.gain.cancelScheduledValues(tI - 0.5); last.beatWet.gain.setTargetAtTime(0, tI - 0.5, 0.15); last.breathDepth.gain.setTargetAtTime(0, tI - 0.5, 0.3);
+  playNote(last, last.lead, m, tI + beatDur * 0.5, Math.min(hold * 0.7, 6), 1.0);
+  last.popGain.gain.setTargetAtTime(0, tI + hold, 1.0);
+  song.endAt = tI + Math.min(hold * 0.7, 6) + beatDur;             // 結束音唱完再說結語
+}
+function scheduleSongBar(t, beatDur) {
+  const bar = song.bar++, k = Math.floor(bar / 8), pos = bar % 8, info = periodInfo(k), sec = info.sec;
+  if (!aliveIdx().length) {                                  // 全部消失：結束和弦＋結束音，之後不再排
+    if (params.曲式模式 && params.結束和弦 && !song.ended) { const kk = Math.floor((bar - 1) / 8); playEnding(t, beatDur, (song.periods[kk] || info).key); }
+    return;
+  }
+  if (pos === 0) applyKey(info.key);                         // 每個樂段開頭轉調
+  const chord = chordOf(sec, pos, info.key);
+  // 演化：每 2 小節走 2 代（所有還活著的族，包括沒上台的）
+  if (bar % 2 === 0) for (const sp of SPECIES) {
+    if (sp.extinct) continue;
+    if (!stepGeneration(sp) || !stepGeneration(sp)) { sp.popGain.gain.setTargetAtTime(0, t, 1.0); continue; }
+    sp.popGain.gain.setTargetAtTime(aliveIdx().length <= 1 ? Math.max(0.6, Math.sqrt(sp.size / params.族群大小)) : Math.sqrt(sp.size / params.族群大小), t, 0.5);   // 最後一族：音量有下限，主題聽得到
+  }
+  if (bar === 8 && !song.theme) { const ip = song.periods[0], lsp = SPECIES[ip.lead]; captureTheme(lsp, bestOf(lsp)); }
+  const lead = SPECIES[info.lead];
+  if (!lead.extinct) {
+    // 樂句選擇：1–2、5–6 小節＝同一條（開頭句再現）；3–4、7–8 小節＝演化後的新句
+    const slot = pos <= 1 || pos === 4 || pos === 5 ? "p0" : pos <= 3 ? "p1" : "p3";
+    if (!info.P[slot]) info.P[slot] = sec === "coda" || (k === 1 && slot === "p0" && song.theme) ? themeInd(lead) : bestOf(lead);
+    if (sec === "coda" && song.theme) info.P[slot] = themeInd(lead);
+    const tk = t2 => ((t2 + info.key.off) % 12 + 12) % 12, cad = pos === 3 ? tk(PC.A) : pos === 7 ? tk(PC.D) : null;
+    const frag = sec === "warm" ? params.暖化碎裂 * spPressure(lead) : 0;
+    const themeBar = sec === "coda" || (k === 1 && slot === "p0");
+    const dens = themeBar ? 2 : densityOf(sec, lead);
+    const shaped = shapePhrase(lead, applyDensity(lead, info.P[slot], dens), chord, cad, frag);
+    const stp = beatDur / 2 * tupletOf(lead);
+    if (dens === 3 && cad === null && slot !== "p0") {       // 繁盛後期：同一小節唱兩條、每條快一倍
+      schedulePhrase(lead, shapePhrase(lead, info.P[slot], chord, null, 0), t, stp / 2);
+      schedulePhrase(lead, shapePhrase(lead, bestOf(lead), chord, null, 0), t + beatDur * 2, stp / 2);
+    } else schedulePhrase(lead, shaped, t, stp);
+    if (cad !== null && song.answerer !== null && (sec === "rich" || sec === "warm") && !SPECIES[song.answerer].extinct)
+      answerPhrase(SPECIES[song.answerer], lead, shaped, t, beatDur);
+  }
+  if (sec !== "intro" && sec !== "coda")
+    SPECIES.forEach((sp, i) => { if (i !== info.lead && !sp.extinct && !(i === song.answerer && (pos === 3 || pos === 7))) supportBar(sp, t, beatDur, chord, sec, pos); });
+  if (pos === 7 && sectionNow(k + 1) !== sec) sectionFill(t, beatDur);
+}
+
 const GROUPS = [{ name: "低海拔", members: [0], entry: 0 },
                 { name: "中海拔", members: [1, 2], entry: 2 },
                 { name: "高海拔", members: [3, 4], entry: 5 }];
@@ -1204,6 +1554,8 @@ function resetClock() {
   const b = grid.times.length ? grid.beat : 0;
   grid.startBeat = b;
   GROUPS.forEach(g => { g.nextBeat = b + g.entry; });
+  Object.assign(song, { bar: 0, nextBeat: b, periods: {}, theme: null, lastLead: null, answerer: null, ended: false, endAt: null });
+  if (typeof applyKey === "function" && ctx) applyKey({ off: 0, minor: false, bright: 0 });
 }
 GROUPS.forEach(g => { g.nextBeat = g.entry; });
 
@@ -1215,7 +1567,7 @@ function scheduler() {
     const beatDur = baseStepAt(grid.beat) * 2;
     grid.times[grid.beat] = [grid.nextTime, beatDur];
     drumBeat(grid.nextTime, beatDur, grid.beat - grid.startBeat);
-    if ((grid.beat - grid.startBeat) % 4 === 0) scheduleAccomp(grid.nextTime, beatDur);   // 每小節一組和弦
+    if ((grid.beat - grid.startBeat) % 4 === 0) { accBeat = grid.beat; scheduleAccomp(grid.nextTime, beatDur); }   // 每小節一組和弦
     if (params.自動暖化 && !allExtinct() && meanGen() >= params.暖化起始代數) {   // 第 32 代起開始暖化
       if (params.暖化模型 === "依海拔資料") {
         // 現實情境：2025→2100 線性升溫到 情境升溫（相對現在），之後停住、時間繼續（2100 後走得較快）
@@ -1225,6 +1577,14 @@ function scheduler() {
       } else params.目前暖化 = Math.min(params.最高升溫, +(params.目前暖化 + params.暖化速度 / 4).toFixed(4));
     }
     grid.nextTime += beatDur; grid.beat++;
+  }
+  if (params.曲式模式) {
+    while (song.nextBeat < grid.beat) {
+      const [t, beatDur] = grid.times[song.nextBeat];
+      if (t >= now - 0.05) scheduleSongBar(t, beatDur); else song.bar++;
+      song.nextBeat += 4;
+    }
+    return;
   }
   for (const g of GROUPS) {
     while (g.nextBeat < grid.beat) {
@@ -1409,13 +1769,13 @@ function updateMix() {
   let w = focusWeights();
   if (w && Math.max(...w) < 0.05) w = null;
   updateCard(w);                                                  // 照片卡片只跟著觀眾的選擇
-  const solo = w ? null : autoSoloWeights();
+  const solo = w ? null : params.曲式模式 ? (song.lastLead ?? null) : autoSoloWeights();
   // 10/12 她要求：滑鼠移到某物種 → 只播該物種的獨奏（最近的那族拉到獨奏音量，其他族隨靠近程度淡到「其他族群音量」）
   let hover = null;
   if (w) { const p = Math.min(1, Math.max(...w) / 0.6), s = w.indexOf(Math.max(...w)); hover = { p, s }; }
   const targets = hover ? SPECIES.map((_, i) => (i === hover.s ? 0.5 + (params.獨奏音量 - 0.5) * hover.p
       : 0.5 + (params.其他族群音量 - 0.5) * hover.p))
-    : solo !== null ? SPECIES.map((_, i) => (i === solo ? params.獨奏音量 : params.獨奏時其他音量))
+    : solo !== null ? SPECIES.map((_, i) => (i === solo ? (params.曲式模式 ? params.主唱音量 : params.獨奏音量) : (params.曲式模式 ? params.配角音量 : params.獨奏時其他音量)))
     : SPECIES.map(() => 0.5);
   const duck = hover && !SPECIES[hover.s].extinct ? 1 - hover.p : 1;   // 指著已消失的物種就不關背景（結尾只剩鳥鳴）
   if (ctx) for (const g of [bgDuck, bgDuckRev]) g.gain.setTargetAtTime(duck, ctx.currentTime, params.淡入淡出秒數 / 3);
@@ -1431,12 +1791,15 @@ function updateMix() {
   //       暖化壓力越大，拍頻（第二個聲音的忽快忽慢起伏）越快、混得越多 → 越不安
   if (ctx && params.音色變化) SPECIES.forEach(sp => {
     if (!sp.tone) return;
-    const T = ctx.currentTime, h = spHealth(sp), pr = spPressure(sp);
+    // 12/14 v5 尾聲（只剩一族）：從「不安」轉成「脆弱但細緻」——抖動慢而少、亮度留一半、呼吸變淺
+    const calm = params.曲式模式 && aliveIdx().length <= 1 ? params.尾聲細緻 : 0;
+    const T = ctx.currentTime, h = Math.max(spHealth(sp), calm * 0.5), pr = spPressure(sp) * (1 - calm * 0.85);
     const dark = sp.fHome * params.最暗倍數;                       // 族群滿：完全打開（保留原音色）；族群越少越暗
     sp.tone.frequency.setTargetAtTime(dark * Math.pow(18000 / dark, h), T, 2.0);
     sp.beatLfo.frequency.setTargetAtTime(0.6 + (params.拍頻最快 - 0.6) * pr, T, 1.5);
     sp.beatDepth.gain.setTargetAtTime(0.0006 + 0.0025 * pr, T, 1.5);
     sp.beatWet.gain.setTargetAtTime(params.拍頻最大混入 * pr, T, 1.5);
+    sp.breathDepth.gain.setTargetAtTime(params.呼吸深度 * (1 - calm * 0.75), T, 1.5);
   });
   SPECIES.forEach((sp, s) => {
     if (ctx) sp.bus.gain.setTargetAtTime(targets[s], ctx.currentTime, params.淡入淡出秒數 / 3);
@@ -1481,7 +1844,7 @@ renderInfoTables();
 // ================================================================ 旁白＋字幕＋博物館式圖說
 // 旁白：edge-tts 台灣女聲（見 build_narration.py）；說話時音樂自動降低；介紹到某族時，照片在地圖外圍淡入並以箭頭指向分布區
 const subsEl = document.getElementById("subs"), skipBtn = document.getElementById("skipIntro");
-let narrGain, narrQueue = [], narrBusy = false, narrSrc = null, narrTimer = null, introOn = false, lastCueGroup = null;
+let narrVerb, narrGain, narrQueue = [], narrBusy = false, narrSrc = null, narrTimer = null, introOn = false, lastCueGroup = null;
 const narrBufs = { zh: {}, en: {} }, captionsShown = new Set();
 const NARR = { zh: NARRATION, en: NARRATION_EN };
 async function decodeNarration() {
@@ -1497,7 +1860,14 @@ async function decodeNarration() {
 }
 const cueOf = (group, idx) => ({ ...NARR[LANG][group][idx], group, idx, buf: narrBufs[LANG][group][idx] });
 function duck(on) {
-  master.gain.setTargetAtTime(params.主音量 * (on ? params.旁白時音樂 : 1), ctx.currentTime, 0.4);
+  if (!(params.混音處理 && params.旁白融合)) { master.gain.setTargetAtTime(params.主音量 * (on ? params.旁白時音樂 : 1), ctx.currentTime, 0.4); return; }
+  // 12/14 v4 自動讓位：旁白約 −20 dBFS RMS×旁白音量；音樂只降到「比旁白小 N dB」為止（音樂本來就小聲時幾乎不降），最多降 12 dB
+  const voiceDb = -20 + 20 * Math.log10(params.旁白音量 + 1e-4);
+  const target = on ? Math.min(1, Math.max(0.25, Math.pow(10, (voiceDb - params.旁白高於音樂 - musicDb) / 20))) : 1;
+  const first = Math.abs(target - duckNow) > 0.02 && on !== duck.was; duck.was = on;
+  duckNow = target;
+  master.gain.setTargetAtTime(params.主音量 * target, ctx.currentTime, on ? (first ? 0.35 : 1.2) : 0.8);
+  voicePocket.gain.setTargetAtTime(on ? -params.旁白挖洞 : 0, ctx.currentTime, on ? 0.3 : 0.8);
 }
 function queueNarration(group) {
   NARR[LANG][group].forEach((c, i) => narrQueue.push(cueOf(group, i)));
@@ -1517,7 +1887,7 @@ function playNextCue() {
   duck(true);
   subsEl.querySelector("span").textContent = c.text; subsEl.classList.add("show");
   if (c.callout) showCallout(c.callout);
-  narrSrc = ctx.createBufferSource(); narrSrc.buffer = c.buf; narrSrc.connect(narrGain);
+  narrSrc = ctx.createBufferSource(); narrSrc.buffer = c.buf; narrSrc.connect(narrIn);
   narrSrc.onended = () => { narrTimer = setTimeout(playNextCue, 650); };
   narrSrc.start();
 }
@@ -1559,7 +1929,7 @@ function checkCaptions() {
   if (params.目前暖化 > 0) say("warm");
   if (SPECIES.some(sp => sp.extinct)) say("first");
   if (simYear !== null && simYear >= params.情境終年) say("hold");
-  if (allExtinct()) { say("end"); say("outro"); }
+  if (allExtinct() && (!params.曲式模式 || !params.結束和弦 || (song.ended && ctx.currentTime >= song.endAt))) { startStream(); say("end"); say("outro"); }
 }
 
 function applyLangNames() { SPECIES.forEach((sp, s) => { legendEls[s].querySelector(".name").innerHTML = legendNameHTML(sp); }); }
@@ -1664,6 +2034,29 @@ mx.add(params, "讓位深度", 0, 12, 0.5).name("伴奏讓位深度（dB）");
 mx.add(params, "背景讓位深度", 0, 12, 0.5).name("鼓刷鳥鳴讓位深度（dB）");
 mx.add(params, "殘響切低頻", 20, 600, 10).onChange(v => wetHp && wetHp.frequency.setTargetAtTime(v, ctx.currentTime, 0.1));
 mx.add(params, "殘響切高頻", 2000, 20000, 100).onChange(v => wetLp && wetLp.frequency.setTargetAtTime(v, ctx.currentTime, 0.1));
+const sf = gui.addFolder("曲式（12/14）");
+sf.add(params, "曲式模式").name("曲式模式（關掉＝原本的自由演化）").onChange(() => resetClock());
+sf.add(params, "曲式每格秒數", 0.25, 0.7, 0.01).name("曲式速度（每格秒數）"); sf.add(params, "暖化後最慢每格秒數", 0.3, 0.9, 0.01); sf.add(params, "最亮轉調次數", 0, 5, 1);
+sf.add(params, "悲傷和弦音量", 0, 2.5, 0.05).name("暖化後悲傷和弦音量");
+sf.add(params, "結束和弦").name("最後有結束和弦＋結束音");
+sf.add(params, "尾聲細緻", 0, 1, 0.05).name("最後一族聲音細緻度（0＝照舊抖）");
+sf.add(params, "鳥鳴跟著減少").name("暖化時鳥叫越來越少");
+sf.add(params, "鳥鳴最少", 0, 1, 0.05).name("全部消失時鳥鳴剩多少（0–1）");
+sf.add(params, "結尾鳥鳴", 0, 0.3, 0.01).name("結束和弦時鳥鳴（0＝消失）");
+sf.add(params, "結尾流水").name("結語時有溪水聲");
+sf.add(params, "流水音量", 0, 0.6, 0.01).name("溪水聲音量").onChange(v => streamG && streamG.gain.setTargetAtTime(v, ctx.currentTime, 0.3));
+sf.add(params, "和弦生動").name("悲傷和弦：弦樂團式生動（關＝原本）");
+sf.add(params, "和弦顫音", 0, 25, 0.5).name("悲傷和弦顫音深度（cents）");
+sf.add(params, "和弦呼吸", 0, 0.7, 0.05).name("悲傷和弦漸強漸弱幅度");
+sf.add(params, "和弦寬度", 0, 1, 0.05).name("悲傷和弦左右寬度");
+sf.add(params, "和弦殘響", 0, 1.5, 0.05).name("悲傷和弦殘響");
+sf.add(params, "結束和弦秒數", 4, 16, 0.5).name("結束和弦長度（秒）");
+sf.add(params, "旁白高於音樂", 3, 16, 0.5).name("旁白比音樂大聲（dB）");
+sf.add(params, "旁白挖洞", 0, 9, 0.5).name("旁白時音樂人聲頻段讓位（dB）");
+sf.add(params, "旁白殘響", 0, 0.5, 0.01).name("旁白殘響").onChange(v => narrVerb && narrVerb.gain.setTargetAtTime(v * 0.036, ctx.currentTime, 0.1));
+sf.add(params, "主唱音量", 0.3, 2, 0.05); sf.add(params, "配角音量", 0, 1, 0.05);
+sf.add(params, "主題權重", 0, 1, 0.05).name("主題權重（越大越像主題）");
+sf.add(params, "暖化碎裂", 0, 0.9, 0.05).name("暖化時旋律碎裂程度");
 const tv = gui.addFolder("音色變化（12/14）");
 tv.add(params, "音色變化").name("音色變化（呼吸／亮度／拍頻／滑音）");
 tv.add(params, "呼吸深度", 0, 1200, 50).name("亮度呼吸深度（cents）").onChange(v => SPECIES.forEach(sp => sp.breathDepth && sp.breathDepth.gain.setTargetAtTime(v, ctx.currentTime, 0.2)));
@@ -1800,8 +2193,32 @@ go.addEventListener("click", async () => {
   await decodeAll(p => { status.textContent = tr("decoding")((p * 100).toFixed(0)); });
   status.textContent = tr("loadAmb");
   await loadAmbience();
+  if (typeof STREAM_SRC !== "undefined") {                       // 12/14 v8 結尾流水聲
+    const b = Uint8Array.from(atob(STREAM_SRC.split(",")[1]), ch => ch.charCodeAt(0));
+    streamBuf = await ctx.decodeAudioData(b.buffer);
+  }
   status.textContent = tr("loadNarr");
-  narrGain = ctx.createGain(); narrGain.gain.value = params.旁白音量; narrGain.connect(params.混音處理 ? finalBus : ctx.destination);
+  narrGain = ctx.createGain(); narrGain.gain.value = params.旁白音量;
+  if (params.混音處理 && params.旁白融合) {
+    // 12/14 v4 旁白鏈：切 90 Hz 以下、250 Hz 以下稍微收（跟低音區的觀霧／台灣山椒魚不打架）→ 直接進限幅器（不吃 +12 dB）
+    const vhp = ctx.createBiquadFilter(); vhp.type = "highpass"; vhp.frequency.value = 90; vhp.Q.value = 0.7;
+    const vls = ctx.createBiquadFilter(); vls.type = "lowshelf"; vls.frequency.value = 250; vls.gain.value = -3;
+    narrIn = vhp; vhp.connect(vls); vls.connect(narrGain); narrGain.connect(limiter);
+    // 小房間殘響：旁白跟音樂在同一個空間裡，不像貼在前面的錄音
+    const vr = ctx.createConvolver(), irN = Math.floor(ctx.sampleRate * 1.4), ir = ctx.createBuffer(2, irN, ctx.sampleRate);
+    for (let c = 0; c < 2; c++) { const d = ir.getChannelData(c); for (let i = 0; i < irN; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / irN, 4); }   // 用 Math.random，不動演化用的亂數序列
+    vr.buffer = ir;
+    const vrHp = ctx.createBiquadFilter(); vrHp.type = "highpass"; vrHp.frequency.value = 350;
+    const vrLp = ctx.createBiquadFilter(); vrLp.type = "lowpass"; vrLp.frequency.value = 5000;
+    narrVerb = ctx.createGain(); narrVerb.gain.value = params.旁白殘響 * 0.036;
+    narrGain.connect(vr); vr.connect(vrHp); vrHp.connect(vrLp); vrLp.connect(narrVerb); narrVerb.connect(limiter);
+    // 每 0.1 秒量音樂音量（扣掉目前的讓位量＝沒讓位時的音量），約 1.5 秒平均
+    const buf = new Float32Array(2048);
+    setInterval(() => { musicMeter.getFloatTimeDomainData(buf); let s = 0; for (const v of buf) s += v * v;
+      const db = 10 * Math.log10(s / buf.length + 1e-10) + params.整體提升 - 20 * Math.log10(duckNow + 1e-4);
+      if (db > -70) musicDb += (db - musicDb) * 0.07;
+      if (narrBusy) duck(true); }, 100);
+  } else { narrIn = narrGain; narrGain.connect(params.混音處理 ? finalBus : ctx.destination); }
   await decodeNarration();
   document.getElementById("start").remove();
   startIntro();
