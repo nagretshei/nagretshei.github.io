@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2880,6 +2880,33 @@ Proximity effect（維基百科，近接效應）：https://en.wikipedia.org/wik
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:15</itunes:duration>
       <itunes:episode>99</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>AI 自動混音與母帶：一鍵讓歌變專業？音量平衡、EQ 讓位、壓太扁的代價</title>
+      <description><![CDATA[小皮第一百集！一首歌錄完還要經過混音和母帶：混音管每一軌（音量平衡、左右位置、用 EQ 讓位避免遮蔽、壓縮與殘響），母帶管整首歌（整體 EQ、壓縮、限幅器、對到串流響度，Spotify 預設約 −14 LUFS）。自動混音不是新東西：1974 年 Dan Dugan 發表自動麥克風混音器，誰講話就推大誰、總音量不變。AI 學混音分規則派與學習派；2020 年 Dolby 與龐培法布拉大學提出「可微分混音台」，AI 不直接變出聲音，而是轉音量、左右、EQ、壓縮旋鈕，人看得懂也能再改。工具：LANDR（2014，蒙特婁）、iZotope Ozone／Neutron 助手、Logic Pro 10.8 Mastering Assistant（2023）、開源 Matchering。AI 很會讓歌不出錯，但混音也是藝術選擇。本集兩段示範聲音（自製藍調爵士小曲）：①沒混過 → 自動對齊音量 → EQ 讓位；②混好 → 母帶後 → 壓太扁（同響度比較）。\n\n參考資料：\nAutomatic microphone mixer（維基百科，Dan Dugan 1974 年發表）：https://en.wikipedia.org/wiki/Automixer
+Dan Dugan（維基百科）：https://en.wikipedia.org/wiki/Dan_Dugan_(audio_engineer)
+Steinmetz, Pons, Pascual & Serrà (2020) Automatic multitrack mixing with a differentiable mixing console of neural audio effects：https://arxiv.org/abs/2010.10291
+Diff-MST: Differentiable Mixing Style Transfer (2024)：https://arxiv.org/abs/2407.08889
+LANDR（維基百科）：https://en.wikipedia.org/wiki/LANDR
+Apple：Logic Pro 10.8 加入 Mastering Assistant（2023/11）：https://www.apple.com/newsroom/2023/11/apple-supercharges-logic-pro-for-mac-and-ipad/
+Matchering：開源參考曲母帶工具（GitHub）：https://github.com/sergree/matchering]]></description>
+      <itunes:summary><![CDATA[小皮第一百集！一首歌錄完還要經過混音和母帶：混音管每一軌（音量平衡、左右位置、用 EQ 讓位避免遮蔽、壓縮與殘響），母帶管整首歌（整體 EQ、壓縮、限幅器、對到串流響度，Spotify 預設約 −14 LUFS）。自動混音不是新東西：1974 年 Dan Dugan 發表自動麥克風混音器，誰講話就推大誰、總音量不變。AI 學混音分規則派與學習派；2020 年 Dolby 與龐培法布拉大學提出「可微分混音台」，AI 不直接變出聲音，而是轉音量、左右、EQ、壓縮旋鈕，人看得懂也能再改。工具：LANDR（2014，蒙特婁）、iZotope Ozone／Neutron 助手、Logic Pro 10.8 Mastering Assistant（2023）、開源 Matchering。AI 很會讓歌不出錯，但混音也是藝術選擇。本集兩段示範聲音（自製藍調爵士小曲）：①沒混過 → 自動對齊音量 → EQ 讓位；②混好 → 母帶後 → 壓太扁（同響度比較）。\n\n參考資料：\nAutomatic microphone mixer（維基百科，Dan Dugan 1974 年發表）：https://en.wikipedia.org/wiki/Automixer
+Dan Dugan（維基百科）：https://en.wikipedia.org/wiki/Dan_Dugan_(audio_engineer)
+Steinmetz, Pons, Pascual & Serrà (2020) Automatic multitrack mixing with a differentiable mixing console of neural audio effects：https://arxiv.org/abs/2010.10291
+Diff-MST: Differentiable Mixing Style Transfer (2024)：https://arxiv.org/abs/2407.08889
+LANDR（維基百科）：https://en.wikipedia.org/wiki/LANDR
+Apple：Logic Pro 10.8 加入 Mastering Assistant（2023/11）：https://www.apple.com/newsroom/2023/11/apple-supercharges-logic-pro-for-mac-and-ipad/
+Matchering：開源參考曲母帶工具（GitHub）：https://github.com/sergree/matchering]]></itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep100.mp3" length="6791146" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep100.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:07:04</itunes:duration>
+      <itunes:episode>100</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
