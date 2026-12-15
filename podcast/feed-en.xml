@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -2907,6 +2907,37 @@ Matchering：開源參考曲母帶工具（GitHub）: https://github.com/sergree
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:07:12</itunes:duration>
       <itunes:episode>100</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Hundreds of Tones from One Knob: Wavetable Synthesis, the Secret Behind PPG, Serum and Vital</title>
+      <description><![CDATA[Turn one knob and the sound goes from mellow to bright, even to talking: that's wavetable synthesis. One table stores one cycle of a wave; read it fast for a high pitch, slow for a low one. Max Mathews's MUSIC II already used a table lookup oscillator in 1958. Stack dozens of waveforms (often 64) and slide through them with a position knob, blending between neighbors, and you have a wavetable. Wolfgang Palm built the Wavecomputer 360 in 1978 (30 wavetables of 64 waves, no filter, thin sound), then the PPG Wave in 1981 with analog filters, used by Kitaro, Depeche Mode and Tangerine Dream; Waldorf followed with the Microwave in 1989. Unlike subtractive synthesis (start bright, then cut), a wavetable simply switches tables, so it can make vowel-like changes. Tools: Serum (2014) and Serum 2 (2025), the free Vital (2020), and Ableton's Wavetable. Three listening examples: (1) one pitch with four waveforms (sine, triangle, sawtooth, hand-drawn); (2) a jazz chord sliding through the wavetable, then moving with the beat; (3) a talking vowel wavetable and a short blues phrase.
+
+References:
+Wavetable synthesis（維基百科）: https://en.wikipedia.org/wiki/Wavetable_synthesis
+PPG Wave（維基百科）: https://en.wikipedia.org/wiki/PPG_Wave
+Wolfgang Palm（維基百科）: https://en.wikipedia.org/wiki/Wolfgang_Palm
+Xfer Records Serum 2: https://xferrecords.com/products/serum-2
+Vital（免費波表合成器）: https://vital.audio/
+Ableton Live 使用手冊：Wavetable: https://www.ableton.com/en/manual/live-instrument-reference/]]></description>
+      <itunes:summary><![CDATA[Turn one knob and the sound goes from mellow to bright, even to talking: that's wavetable synthesis. One table stores one cycle of a wave; read it fast for a high pitch, slow for a low one. Max Mathews's MUSIC II already used a table lookup oscillator in 1958. Stack dozens of waveforms (often 64) and slide through them with a position knob, blending between neighbors, and you have a wavetable. Wolfgang Palm built the Wavecomputer 360 in 1978 (30 wavetables of 64 waves, no filter, thin sound), then the PPG Wave in 1981 with analog filters, used by Kitaro, Depeche Mode and Tangerine Dream; Waldorf followed with the Microwave in 1989. Unlike subtractive synthesis (start bright, then cut), a wavetable simply switches tables, so it can make vowel-like changes. Tools: Serum (2014) and Serum 2 (2025), the free Vital (2020), and Ableton's Wavetable. Three listening examples: (1) one pitch with four waveforms (sine, triangle, sawtooth, hand-drawn); (2) a jazz chord sliding through the wavetable, then moving with the beat; (3) a talking vowel wavetable and a short blues phrase.
+
+References:
+Wavetable synthesis（維基百科）: https://en.wikipedia.org/wiki/Wavetable_synthesis
+PPG Wave（維基百科）: https://en.wikipedia.org/wiki/PPG_Wave
+Wolfgang Palm（維基百科）: https://en.wikipedia.org/wiki/Wolfgang_Palm
+Xfer Records Serum 2: https://xferrecords.com/products/serum-2
+Vital（免費波表合成器）: https://vital.audio/
+Ableton Live 使用手冊：Wavetable: https://www.ableton.com/en/manual/live-instrument-reference/]]></itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep101.mp3" length="5543017" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep101.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:46</itunes:duration>
+      <itunes:episode>101</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

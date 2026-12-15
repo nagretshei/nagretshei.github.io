@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2907,6 +2907,37 @@ Matchering：開源參考曲母帶工具（GitHub）：https://github.com/sergre
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:07:04</itunes:duration>
       <itunes:episode>100</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>一個旋鈕轉出上百種音色：波表合成 Wavetable Synthesis｜PPG、Serum、Vital 背後的祕密</title>
+      <description><![CDATA[轉一個旋鈕，聲音就從圓潤變明亮、甚至像在說話：這就是波表合成。一張表存一個週期的波形，讀得快音高、讀得慢音低；1958 年馬修斯的 MUSIC II 就用了查表振盪器。把幾十張（常見 64 張）波形疊成一疊、用「位置」旋鈕在中間滑動並內插，就是波表。德國的帕姆 1978 年做出 Wavecomputer 360（30 個波表×64 張，沒有濾波器、聲音很薄），1981 年 PPG Wave 配上類比濾波器，喜多郎、Depeche Mode、橘夢都用過；1989 年 Waldorf 推出 Microwave。跟減法合成「先亮再削」不同，波表直接換一張表，可以做出像母音的變化。工具：Serum（2014）／Serum 2（2025）、免費的 Vital（2020）、Ableton Wavetable。本集三段示範聲音：①同一個音高換四種波形（正弦、三角、鋸齒、手畫）；②爵士和弦在波表裡慢慢滑動，再跟著節拍自動來回；③會說話的母音波表＋藍調小句子。
+
+參考資料：
+Wavetable synthesis（維基百科）：https://en.wikipedia.org/wiki/Wavetable_synthesis
+PPG Wave（維基百科）：https://en.wikipedia.org/wiki/PPG_Wave
+Wolfgang Palm（維基百科）：https://en.wikipedia.org/wiki/Wolfgang_Palm
+Xfer Records Serum 2：https://xferrecords.com/products/serum-2
+Vital（免費波表合成器）：https://vital.audio/
+Ableton Live 使用手冊：Wavetable：https://www.ableton.com/en/manual/live-instrument-reference/]]></description>
+      <itunes:summary><![CDATA[轉一個旋鈕，聲音就從圓潤變明亮、甚至像在說話：這就是波表合成。一張表存一個週期的波形，讀得快音高、讀得慢音低；1958 年馬修斯的 MUSIC II 就用了查表振盪器。把幾十張（常見 64 張）波形疊成一疊、用「位置」旋鈕在中間滑動並內插，就是波表。德國的帕姆 1978 年做出 Wavecomputer 360（30 個波表×64 張，沒有濾波器、聲音很薄），1981 年 PPG Wave 配上類比濾波器，喜多郎、Depeche Mode、橘夢都用過；1989 年 Waldorf 推出 Microwave。跟減法合成「先亮再削」不同，波表直接換一張表，可以做出像母音的變化。工具：Serum（2014）／Serum 2（2025）、免費的 Vital（2020）、Ableton Wavetable。本集三段示範聲音：①同一個音高換四種波形（正弦、三角、鋸齒、手畫）；②爵士和弦在波表裡慢慢滑動，再跟著節拍自動來回；③會說話的母音波表＋藍調小句子。
+
+參考資料：
+Wavetable synthesis（維基百科）：https://en.wikipedia.org/wiki/Wavetable_synthesis
+PPG Wave（維基百科）：https://en.wikipedia.org/wiki/PPG_Wave
+Wolfgang Palm（維基百科）：https://en.wikipedia.org/wiki/Wolfgang_Palm
+Xfer Records Serum 2：https://xferrecords.com/products/serum-2
+Vital（免費波表合成器）：https://vital.audio/
+Ableton Live 使用手冊：Wavetable：https://www.ableton.com/en/manual/live-instrument-reference/]]></itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep101.mp3" length="5607904" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep101.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:50</itunes:duration>
+      <itunes:episode>101</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
