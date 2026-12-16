@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2938,6 +2938,39 @@ Ableton Live 使用手冊：Wavetable：https://www.ableton.com/en/manual/live-i
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:50</itunes:duration>
       <itunes:episode>101</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>AI 聽完一首歌，自己寫心得？音樂說明 Music Captioning｜MusicCaps、LP-MusicCaps、會聊音樂的 AI</title>
+      <description><![CDATA[把一首歌丟給 AI，它聽完自己寫出一段說明：這叫音樂說明（music captioning）。第 52 集的 CLAP 負責把現成文字和聲音配對，今天的 AI 要自己動手寫。標籤只說「有什麼」，一段話還能說「怎麼樣」。做法通常是一座聽的塔把音樂變成一串數字，再接一個像接龍一樣往下寫的語言模型；2021 年 MusCaps 是第一篇專門做音樂說明的論文，當時只有約六千組資料。最缺的是資料：2023 年 Google 隨 MusicLM 公開 MusicCaps（5,521 段 10 秒音樂，10 位專業音樂家親手寫），同年 Song Describer 有 142 位志工替 706 首歌寫了 1,106 句。於是請大型語言模型代筆：LP-MusicCaps 把標籤丟給 GPT-3.5 寫成句子，約 220 萬句配約 50 萬段音樂；Google 的 Noise2Music 先請語言模型寫一大堆描述，再請媒人 MuLan 挑最配的。Spotify 2023 年的 LLark 還能回答「這首幾拍？」這類問題。用途：替文字生成音樂準備資料、用一句話搜尋、替聽不到的人描述音樂、作品介紹草稿；但它會幻覺、拍子說不準、比較熟西方流行音樂。本集示範聲音：程式自製的藍調爵士小曲，配上標籤版與一段話版的說明。
+
+參考資料：
+MusCaps（Manco 等，2021）：https://arxiv.org/abs/2104.11984
+MusicLM 論文（含 MusicCaps，2023）：https://arxiv.org/abs/2301.11325
+MusicCaps 資料集（Hugging Face）：https://huggingface.co/datasets/google/MusicCaps
+LP-MusicCaps（ISMIR 2023）：https://arxiv.org/abs/2307.16372
+Noise2Music（Google，2023）：https://google-research.github.io/noise2music
+The Song Describer Dataset（2023）：https://arxiv.org/abs/2311.10057
+LLark（Spotify Research，2023）：https://arxiv.org/abs/2310.07160]]></description>
+      <itunes:summary><![CDATA[把一首歌丟給 AI，它聽完自己寫出一段說明：這叫音樂說明（music captioning）。第 52 集的 CLAP 負責把現成文字和聲音配對，今天的 AI 要自己動手寫。標籤只說「有什麼」，一段話還能說「怎麼樣」。做法通常是一座聽的塔把音樂變成一串數字，再接一個像接龍一樣往下寫的語言模型；2021 年 MusCaps 是第一篇專門做音樂說明的論文，當時只有約六千組資料。最缺的是資料：2023 年 Google 隨 MusicLM 公開 MusicCaps（5,521 段 10 秒音樂，10 位專業音樂家親手寫），同年 Song Describer 有 142 位志工替 706 首歌寫了 1,106 句。於是請大型語言模型代筆：LP-MusicCaps 把標籤丟給 GPT-3.5 寫成句子，約 220 萬句配約 50 萬段音樂；Google 的 Noise2Music 先請語言模型寫一大堆描述，再請媒人 MuLan 挑最配的。Spotify 2023 年的 LLark 還能回答「這首幾拍？」這類問題。用途：替文字生成音樂準備資料、用一句話搜尋、替聽不到的人描述音樂、作品介紹草稿；但它會幻覺、拍子說不準、比較熟西方流行音樂。本集示範聲音：程式自製的藍調爵士小曲，配上標籤版與一段話版的說明。
+
+參考資料：
+MusCaps（Manco 等，2021）：https://arxiv.org/abs/2104.11984
+MusicLM 論文（含 MusicCaps，2023）：https://arxiv.org/abs/2301.11325
+MusicCaps 資料集（Hugging Face）：https://huggingface.co/datasets/google/MusicCaps
+LP-MusicCaps（ISMIR 2023）：https://arxiv.org/abs/2307.16372
+Noise2Music（Google，2023）：https://google-research.github.io/noise2music
+The Song Describer Dataset（2023）：https://arxiv.org/abs/2311.10057
+LLark（Spotify Research，2023）：https://arxiv.org/abs/2310.07160]]></itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep102.mp3" length="5370921" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep102.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:36</itunes:duration>
+      <itunes:episode>102</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
