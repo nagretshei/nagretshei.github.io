@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -2971,6 +2971,37 @@ LLark (Spotify Research, 2023): https://arxiv.org/abs/2310.07160]]></itunes:summ
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:25</itunes:duration>
       <itunes:episode>102</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Adding Noise Makes It Cleaner?! Bit Depth and Dither: 16-bit, 24-bit, 32-bit Float and Noise Shaping</title>
+      <description><![CDATA[What is the difference between 16-bit, 24-bit and 32-bit float when you export, and why is there a strange option called dither that adds noise on purpose? Episode 9 covered sample rate, how many snapshots per second; this episode covers bit depth, how many ticks are on the ruler for each snapshot (65,536 at 16 bits, about 16.8 million at 24 bits), with about 6 dB of dynamic range per bit (about 96 dB at 16 bits, 144 dB at 24 bits). In very quiet passages, rounding turns waves into staircases and creates distortion that follows the music, and fading tails suddenly cut out. Adding about one step of dither turns that error into a steady hiss and even keeps detail smaller than one step. The word dither means to tremble: WWII bomber mechanical computers worked better when vibrating; Lawrence Roberts at MIT used added noise for digital images in 1961; Stanley Lipshitz and John Vanderkooy at the University of Waterloo worked out audio dither in the 1980s. Noise shaping pushes the noise to high frequencies where our ears are less sensitive (Logic Pro POW-r #2 and #3, Sony Super Bit Mapping). Rule of thumb: dither once, at the last step, when reducing bit depth. Listening examples: a blues tune at 16, 8 and 4 bits, and a fading electric piano chord with plain rounding, dither, and dither plus noise shaping.
+
+References:
+Audio bit depth (Wikipedia): https://en.wikipedia.org/wiki/Audio_bit_depth
+Dither (Wikipedia): https://en.wikipedia.org/wiki/Dither
+Noise shaping (Wikipedia): https://en.wikipedia.org/wiki/Noise_shaping
+Roberts, Picture Coding Using Pseudo-Random Noise (1962): https://doi.org/10.1109/TIT.1962.1057702
+Logic Pro User Guide: About dithering algorithms: https://support.apple.com/guide/logicpro/about-dithering-algorithms-lgcp44da971f/mac
+Super Bit Mapping (Wikipedia): https://en.wikipedia.org/wiki/Super_Bit_Mapping]]></description>
+      <itunes:summary><![CDATA[What is the difference between 16-bit, 24-bit and 32-bit float when you export, and why is there a strange option called dither that adds noise on purpose? Episode 9 covered sample rate, how many snapshots per second; this episode covers bit depth, how many ticks are on the ruler for each snapshot (65,536 at 16 bits, about 16.8 million at 24 bits), with about 6 dB of dynamic range per bit (about 96 dB at 16 bits, 144 dB at 24 bits). In very quiet passages, rounding turns waves into staircases and creates distortion that follows the music, and fading tails suddenly cut out. Adding about one step of dither turns that error into a steady hiss and even keeps detail smaller than one step. The word dither means to tremble: WWII bomber mechanical computers worked better when vibrating; Lawrence Roberts at MIT used added noise for digital images in 1961; Stanley Lipshitz and John Vanderkooy at the University of Waterloo worked out audio dither in the 1980s. Noise shaping pushes the noise to high frequencies where our ears are less sensitive (Logic Pro POW-r #2 and #3, Sony Super Bit Mapping). Rule of thumb: dither once, at the last step, when reducing bit depth. Listening examples: a blues tune at 16, 8 and 4 bits, and a fading electric piano chord with plain rounding, dither, and dither plus noise shaping.
+
+References:
+Audio bit depth (Wikipedia): https://en.wikipedia.org/wiki/Audio_bit_depth
+Dither (Wikipedia): https://en.wikipedia.org/wiki/Dither
+Noise shaping (Wikipedia): https://en.wikipedia.org/wiki/Noise_shaping
+Roberts, Picture Coding Using Pseudo-Random Noise (1962): https://doi.org/10.1109/TIT.1962.1057702
+Logic Pro User Guide: About dithering algorithms: https://support.apple.com/guide/logicpro/about-dithering-algorithms-lgcp44da971f/mac
+Super Bit Mapping (Wikipedia): https://en.wikipedia.org/wiki/Super_Bit_Mapping]]></itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep103.mp3" length="5807585" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep103.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:06:03</itunes:duration>
+      <itunes:episode>103</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

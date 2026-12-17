@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2971,6 +2971,37 @@ LLark（Spotify Research，2023）：https://arxiv.org/abs/2310.07160]]></itunes
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:36</itunes:duration>
       <itunes:episode>102</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>故意加雜訊，聲音反而更乾淨？！位元深度與抖動 Dither｜16 bit、24 bit、32 bit 浮點、噪音塑形</title>
+      <description><![CDATA[匯出檔案時的 16 位元、24 位元、32 位元浮點差在哪？還有一個怪選項「抖動 dither」：故意加一點雜訊，讓聲音更乾淨。第 9 集講取樣率是一秒拍幾張照片，這集補上另一個數字：位元深度＝每張照片的尺有幾格（16 位元 65,536 格、24 位元約 1,678 萬格），每多一位元約多 6 分貝（16 位元約 96、24 位元約 144 分貝）。聲音很小時，四捨五入會把波形變成階梯、變成跟著音樂走的破音，尾音還會突然消失；先加約一格大小的抖動，誤差就變成平穩的沙沙聲，比一格還小的起伏也留得住。dither 原意是發抖：二戰轟炸機的機械計算機在飛機上反而更準；1961 年 MIT 的 Lawrence Roberts 用加雜訊改善數位影像；1980 年代滑鐵盧大學的 Lipshitz 與 Vanderkooy 研究音訊該用的抖動。噪音塑形把雜訊推到耳朵較不敏感的高音（Logic Pro 的 POW-r #2、#3、Sony Super Bit Mapping）。原則：只在最後一步、降位元時加一次。本集示範聲音：藍調小曲 16／8／4 位元，以及電鋼琴尾音的三種做法（直接四捨五入／抖動／抖動＋噪音塑形）。
+
+參考資料：
+Audio bit depth（維基百科）：https://en.wikipedia.org/wiki/Audio_bit_depth
+Dither（維基百科）：https://en.wikipedia.org/wiki/Dither
+Noise shaping（維基百科）：https://en.wikipedia.org/wiki/Noise_shaping
+Roberts, Picture Coding Using Pseudo-Random Noise（1962）：https://doi.org/10.1109/TIT.1962.1057702
+Logic Pro 使用手冊：關於抖動演算法：https://support.apple.com/guide/logicpro/about-dithering-algorithms-lgcp44da971f/mac
+Super Bit Mapping（維基百科）：https://en.wikipedia.org/wiki/Super_Bit_Mapping]]></description>
+      <itunes:summary><![CDATA[匯出檔案時的 16 位元、24 位元、32 位元浮點差在哪？還有一個怪選項「抖動 dither」：故意加一點雜訊，讓聲音更乾淨。第 9 集講取樣率是一秒拍幾張照片，這集補上另一個數字：位元深度＝每張照片的尺有幾格（16 位元 65,536 格、24 位元約 1,678 萬格），每多一位元約多 6 分貝（16 位元約 96、24 位元約 144 分貝）。聲音很小時，四捨五入會把波形變成階梯、變成跟著音樂走的破音，尾音還會突然消失；先加約一格大小的抖動，誤差就變成平穩的沙沙聲，比一格還小的起伏也留得住。dither 原意是發抖：二戰轟炸機的機械計算機在飛機上反而更準；1961 年 MIT 的 Lawrence Roberts 用加雜訊改善數位影像；1980 年代滑鐵盧大學的 Lipshitz 與 Vanderkooy 研究音訊該用的抖動。噪音塑形把雜訊推到耳朵較不敏感的高音（Logic Pro 的 POW-r #2、#3、Sony Super Bit Mapping）。原則：只在最後一步、降位元時加一次。本集示範聲音：藍調小曲 16／8／4 位元，以及電鋼琴尾音的三種做法（直接四捨五入／抖動／抖動＋噪音塑形）。
+
+參考資料：
+Audio bit depth（維基百科）：https://en.wikipedia.org/wiki/Audio_bit_depth
+Dither（維基百科）：https://en.wikipedia.org/wiki/Dither
+Noise shaping（維基百科）：https://en.wikipedia.org/wiki/Noise_shaping
+Roberts, Picture Coding Using Pseudo-Random Noise（1962）：https://doi.org/10.1109/TIT.1962.1057702
+Logic Pro 使用手冊：關於抖動演算法：https://support.apple.com/guide/logicpro/about-dithering-algorithms-lgcp44da971f/mac
+Super Bit Mapping（維基百科）：https://en.wikipedia.org/wiki/Super_Bit_Mapping]]></itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep103.mp3" length="6131607" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep103.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:06:23</itunes:duration>
+      <itunes:episode>103</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
