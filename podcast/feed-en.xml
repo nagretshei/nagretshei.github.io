@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -3002,6 +3002,68 @@ Super Bit Mapping (Wikipedia): https://en.wikipedia.org/wiki/Super_Bit_Mapping]]
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:06:03</itunes:duration>
       <itunes:episode>103</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Why Do Garbage Trucks Play Für Elise? Sound Design of Garbage Trucks, Train Melodies and Store Chimes</title>
+      <description><![CDATA[In Taiwan trash never touches the ground: people wait for the truck, and music announces it. The two signature songs are Beethoven's Für Elise (written around 1810, published only in 1867) and A Maiden's Prayer by Polish composer Tekla Bądarzewska (published around 1856). Why these two? The origin is hard to trace, but clear, cheerful melodies heard every day become an agreement: an earcon. The truck's small horn speakers lose the bass but keep the 2,000 to 5,000 Hz range where our ears are most sensitive. In 1989 JR East replaced harsh platform bells with departure melodies at Shinjuku and Shibuya; the FamilyMart entrance tune began as a Panasonic doorbell melody written by Yasushi Inada in 1978. A good alert sound is short, recognizable, distinct from its surroundings, and not scary. Listening examples: Für Elise clean, through a horn speaker, and approaching from afar; an electric bell versus a gentle melody.
+
+References:
+Für Elise (Wikipedia): https://en.wikipedia.org/wiki/F%C3%BCr_Elise
+A Maiden's Prayer (Wikipedia): https://en.wikipedia.org/wiki/A_Maiden%27s_Prayer
+Waste management in Taiwan (Wikipedia): https://en.wikipedia.org/wiki/Waste_management_in_Taiwan
+Train melody (Wikipedia): https://en.wikipedia.org/wiki/Train_melody
+Blattner, Sumikawa & Greenberg (1989) Earcons and Icons: https://doi.org/10.1207/s15327051hci0401_1
+Equal-loudness contour (Wikipedia): https://en.wikipedia.org/wiki/Equal-loudness_contour]]></description>
+      <itunes:summary><![CDATA[In Taiwan trash never touches the ground: people wait for the truck, and music announces it. The two signature songs are Beethoven's Für Elise (written around 1810, published only in 1867) and A Maiden's Prayer by Polish composer Tekla Bądarzewska (published around 1856). Why these two? The origin is hard to trace, but clear, cheerful melodies heard every day become an agreement: an earcon. The truck's small horn speakers lose the bass but keep the 2,000 to 5,000 Hz range where our ears are most sensitive. In 1989 JR East replaced harsh platform bells with departure melodies at Shinjuku and Shibuya; the FamilyMart entrance tune began as a Panasonic doorbell melody written by Yasushi Inada in 1978. A good alert sound is short, recognizable, distinct from its surroundings, and not scary. Listening examples: Für Elise clean, through a horn speaker, and approaching from afar; an electric bell versus a gentle melody.
+
+References:
+Für Elise (Wikipedia): https://en.wikipedia.org/wiki/F%C3%BCr_Elise
+A Maiden's Prayer (Wikipedia): https://en.wikipedia.org/wiki/A_Maiden%27s_Prayer
+Waste management in Taiwan (Wikipedia): https://en.wikipedia.org/wiki/Waste_management_in_Taiwan
+Train melody (Wikipedia): https://en.wikipedia.org/wiki/Train_melody
+Blattner, Sumikawa & Greenberg (1989) Earcons and Icons: https://doi.org/10.1207/s15327051hci0401_1
+Equal-loudness contour (Wikipedia): https://en.wikipedia.org/wiki/Equal-loudness_contour]]></itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep104.mp3" length="4841682" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep104.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:03</itunes:duration>
+      <itunes:episode>104</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>White, Pink or Brown Noise: Which Helps You Sleep? The Colors of Noise and the Research</title>
+      <description><![CDATA[White noise has equal energy at every frequency and sounds bright; pink noise has equal energy per octave and sounds like rain; brown noise has even more bass, like a waterfall, and is named after botanist Robert Brown (Brownian motion, 1827), not the color. Noise helps sleep mainly through masking, making sudden sounds stand out less. Research: in 1990, 80% of 40 newborns fell asleep within five minutes with white noise versus 25% without; a 2017 study cut sleep onset by about 38% in a noisy setting; a 2013 study timed short pink noise bursts to deep-sleep brain waves and improved next-day memory. But a 2021 review of 38 studies rated the evidence low. A 2014 study of 14 infant sleep machines found all exceeded the 50 dB nursery limit at 30 cm at max volume, and three exceeded 85 dB: keep it quiet, far away, and on a timer. Listening examples: white, pink and brown noise, and a knock in a quiet room versus with pink noise.
+
+References:
+Colors of noise (Wikipedia): https://en.wikipedia.org/wiki/Colors_of_noise
+Spencer et al. (1990) White noise and sleep induction: https://doi.org/10.1136/adc.65.1.135
+Ngo et al. (2013) Neuron: https://doi.org/10.1016/j.neuron.2013.03.006
+Messineo et al. (2017) Frontiers in Neurology: https://doi.org/10.3389/fneur.2017.00718
+Riedy et al. (2021) Noise as a sleep aid: https://doi.org/10.1016/j.smrv.2020.101385
+Hugh et al. (2014) Infant sleep machines: https://doi.org/10.1542/peds.2013-3617]]></description>
+      <itunes:summary><![CDATA[White noise has equal energy at every frequency and sounds bright; pink noise has equal energy per octave and sounds like rain; brown noise has even more bass, like a waterfall, and is named after botanist Robert Brown (Brownian motion, 1827), not the color. Noise helps sleep mainly through masking, making sudden sounds stand out less. Research: in 1990, 80% of 40 newborns fell asleep within five minutes with white noise versus 25% without; a 2017 study cut sleep onset by about 38% in a noisy setting; a 2013 study timed short pink noise bursts to deep-sleep brain waves and improved next-day memory. But a 2021 review of 38 studies rated the evidence low. A 2014 study of 14 infant sleep machines found all exceeded the 50 dB nursery limit at 30 cm at max volume, and three exceeded 85 dB: keep it quiet, far away, and on a timer. Listening examples: white, pink and brown noise, and a knock in a quiet room versus with pink noise.
+
+References:
+Colors of noise (Wikipedia): https://en.wikipedia.org/wiki/Colors_of_noise
+Spencer et al. (1990) White noise and sleep induction: https://doi.org/10.1136/adc.65.1.135
+Ngo et al. (2013) Neuron: https://doi.org/10.1016/j.neuron.2013.03.006
+Messineo et al. (2017) Frontiers in Neurology: https://doi.org/10.3389/fneur.2017.00718
+Riedy et al. (2021) Noise as a sleep aid: https://doi.org/10.1016/j.smrv.2020.101385
+Hugh et al. (2014) Infant sleep machines: https://doi.org/10.1542/peds.2013-3617]]></itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep105.mp3" length="4993401" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep105.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:12</itunes:duration>
+      <itunes:episode>105</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

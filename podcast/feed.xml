@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -3002,6 +3002,68 @@ Super Bit Mapping（維基百科）：https://en.wikipedia.org/wiki/Super_Bit_Ma
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:06:23</itunes:duration>
       <itunes:episode>103</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>為什麼垃圾車要放〈給愛麗絲〉？垃圾車、發車旋律、超商叮咚的聲音設計</title>
+      <description><![CDATA[台灣垃圾不落地，垃圾車用音樂通知「我來了」。兩首招牌曲：貝多芬約 1810 年寫、1867 年才出版的〈給愛麗絲〉，以及波蘭女音樂家巴達傑芙斯卡 1856 年前後出版的〈少女的祈禱〉。為什麼選這兩首？起源眾說紛紜，但旋律清楚、輕快、天天聽就成了約定（聽覺圖示 earcon）。車上的號角小喇叭沒有低音，卻剛好留下耳朵最敏感的 2,000～5,000 赫茲。日本 JR 東日本 1989 年在新宿、澀谷把刺耳電鈴換成發車旋律；全家便利商店的入店音樂原本是松下門鈴，1978 年稻田康所寫。好的提示聲：短、好認、跟周圍不同、不嚇人。本集示範聲音：〈給愛麗絲〉乾淨版／小喇叭版／從遠處開過來，以及電鈴與小皮自編的輕柔旋律。
+
+參考資料：
+Für Elise（維基百科）：https://en.wikipedia.org/wiki/F%C3%BCr_Elise
+A Maiden's Prayer（維基百科）：https://en.wikipedia.org/wiki/A_Maiden%27s_Prayer
+Waste management in Taiwan（維基百科）：https://en.wikipedia.org/wiki/Waste_management_in_Taiwan
+Train melody（維基百科）：https://en.wikipedia.org/wiki/Train_melody
+Blattner, Sumikawa & Greenberg (1989) Earcons and Icons：https://doi.org/10.1207/s15327051hci0401_1
+Equal-loudness contour（維基百科）：https://en.wikipedia.org/wiki/Equal-loudness_contour]]></description>
+      <itunes:summary><![CDATA[台灣垃圾不落地，垃圾車用音樂通知「我來了」。兩首招牌曲：貝多芬約 1810 年寫、1867 年才出版的〈給愛麗絲〉，以及波蘭女音樂家巴達傑芙斯卡 1856 年前後出版的〈少女的祈禱〉。為什麼選這兩首？起源眾說紛紜，但旋律清楚、輕快、天天聽就成了約定（聽覺圖示 earcon）。車上的號角小喇叭沒有低音，卻剛好留下耳朵最敏感的 2,000～5,000 赫茲。日本 JR 東日本 1989 年在新宿、澀谷把刺耳電鈴換成發車旋律；全家便利商店的入店音樂原本是松下門鈴，1978 年稻田康所寫。好的提示聲：短、好認、跟周圍不同、不嚇人。本集示範聲音：〈給愛麗絲〉乾淨版／小喇叭版／從遠處開過來，以及電鈴與小皮自編的輕柔旋律。
+
+參考資料：
+Für Elise（維基百科）：https://en.wikipedia.org/wiki/F%C3%BCr_Elise
+A Maiden's Prayer（維基百科）：https://en.wikipedia.org/wiki/A_Maiden%27s_Prayer
+Waste management in Taiwan（維基百科）：https://en.wikipedia.org/wiki/Waste_management_in_Taiwan
+Train melody（維基百科）：https://en.wikipedia.org/wiki/Train_melody
+Blattner, Sumikawa & Greenberg (1989) Earcons and Icons：https://doi.org/10.1207/s15327051hci0401_1
+Equal-loudness contour（維基百科）：https://en.wikipedia.org/wiki/Equal-loudness_contour]]></itunes:summary>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep104.mp3" length="5001863" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep104.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:13</itunes:duration>
+      <itunes:episode>104</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>白噪音、粉紅噪音、棕噪音哪個好睡？噪音的顏色與助眠研究</title>
+      <description><![CDATA[噪音也有顏色：白噪音每個頻率能量一樣多，聽起來偏尖；粉紅噪音每個八度一樣多，像下雨；棕噪音低音更多，像瀑布，名字來自 1827 年觀察花粉顆粒亂動（布朗運動）的植物學家布朗，不是咖啡色。噪音助眠主要靠遮蔽：讓突然的聲音沒那麼明顯。研究：1990 年 40 位新生兒，白噪音下八成五分鐘內入睡（對照組兩成五）；2017 年吵雜環境中入睡時間縮短約 38%；2013 年對準深睡腦波播放短粉紅噪音，隔天記憶較好。但 2021 年回顧 38 篇研究，整體證據品質偏低。2014 年測 14 台嬰兒白噪音機，最大音量放 30 公分全部超過育嬰室建議的 50 分貝、3 台超過 85 分貝：音量小、放遠、設定時關閉。本集示範聲音：白／粉紅／棕噪音，以及安靜房間與粉紅噪音中的敲門聲。
+
+參考資料：
+Colors of noise（維基百科）：https://en.wikipedia.org/wiki/Colors_of_noise
+Spencer et al. (1990) White noise and sleep induction：https://doi.org/10.1136/adc.65.1.135
+Ngo et al. (2013) Neuron：https://doi.org/10.1016/j.neuron.2013.03.006
+Messineo et al. (2017) Frontiers in Neurology：https://doi.org/10.3389/fneur.2017.00718
+Riedy et al. (2021) Noise as a sleep aid：https://doi.org/10.1016/j.smrv.2020.101385
+Hugh et al. (2014) Infant sleep machines：https://doi.org/10.1542/peds.2013-3617]]></description>
+      <itunes:summary><![CDATA[噪音也有顏色：白噪音每個頻率能量一樣多，聽起來偏尖；粉紅噪音每個八度一樣多，像下雨；棕噪音低音更多，像瀑布，名字來自 1827 年觀察花粉顆粒亂動（布朗運動）的植物學家布朗，不是咖啡色。噪音助眠主要靠遮蔽：讓突然的聲音沒那麼明顯。研究：1990 年 40 位新生兒，白噪音下八成五分鐘內入睡（對照組兩成五）；2017 年吵雜環境中入睡時間縮短約 38%；2013 年對準深睡腦波播放短粉紅噪音，隔天記憶較好。但 2021 年回顧 38 篇研究，整體證據品質偏低。2014 年測 14 台嬰兒白噪音機，最大音量放 30 公分全部超過育嬰室建議的 50 分貝、3 台超過 85 分貝：音量小、放遠、設定時關閉。本集示範聲音：白／粉紅／棕噪音，以及安靜房間與粉紅噪音中的敲門聲。
+
+參考資料：
+Colors of noise（維基百科）：https://en.wikipedia.org/wiki/Colors_of_noise
+Spencer et al. (1990) White noise and sleep induction：https://doi.org/10.1136/adc.65.1.135
+Ngo et al. (2013) Neuron：https://doi.org/10.1016/j.neuron.2013.03.006
+Messineo et al. (2017) Frontiers in Neurology：https://doi.org/10.3389/fneur.2017.00718
+Riedy et al. (2021) Noise as a sleep aid：https://doi.org/10.1016/j.smrv.2020.101385
+Hugh et al. (2014) Infant sleep machines：https://doi.org/10.1542/peds.2013-3617]]></itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep105.mp3" length="5092560" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep105.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:18</itunes:duration>
+      <itunes:episode>105</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
