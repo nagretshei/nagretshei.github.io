@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -3064,6 +3064,35 @@ Hugh et al. (2014) Infant sleep machines: https://doi.org/10.1542/peds.2013-3617
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:12</itunes:duration>
       <itunes:episode>105</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>How Do Karaoke Lyrics Know Where You Are? Automatic Lyrics-to-Audio Alignment</title>
+      <description><![CDATA[Karaoke lyrics light up word by word and streaming apps scroll lyrics in time, but how does a computer know the second each word is sung? Lyric files store a timestamp for each line (or word), and for years these were mostly tapped in by hand. Alignment is not transcription: the lyrics are already known, we only need the timing. Singing is harder than speech: words stretch over beats, pitch leaps, and the band is often louder than the voice. LyricAlly (National University of Singapore, 2004) found vocals, beats and the chorus first, then placed lyrics line by line. Forced alignment finds the best path through a lyrics-by-time grid with dynamic programming (the same trick as beat tracking in episode 88); Mesaros and Virtanen adapted it to singing in 2008. In 2012 Mauch, Fujihara and Goto used chords from online guitar tabs as road signs. In 2019 Stoller, Durand and Ewert (Queen Mary University of London and Spotify) listened to the full mix end to end, with an average error of about 0.35 seconds. Training data: the DALI dataset (Paris, 2018) was built from lyrics annotated by karaoke game players, 5,358 songs in version one and 7,756 in version two. Chinese songs bring their own challenges: one character over many notes, tones covered by melody, and mixed languages.
+
+References:
+LyricAlly (Kan, Wang et al.): https://www.comp.nus.edu.sg/~kanmy/papers/04432643.pdf
+Mesaros & Virtanen (2008) DAFx: https://dafx.de/paper-archive/details/aD7v5_Mizc_ywgwekobNEA
+Mauch, Fujihara & Goto (2012) IEEE TASLP: https://staff.aist.go.jp/m.goto/PAPER/IEEETASLP201201mauch.pdf
+DALI (ISMIR 2018): https://ismir2018.ismir.net/doc/pdfs/35_Paper.pdf
+Stoller, Durand & Ewert (2019): https://arxiv.org/abs/1902.06797]]></description>
+      <itunes:summary><![CDATA[Karaoke lyrics light up word by word and streaming apps scroll lyrics in time, but how does a computer know the second each word is sung? Lyric files store a timestamp for each line (or word), and for years these were mostly tapped in by hand. Alignment is not transcription: the lyrics are already known, we only need the timing. Singing is harder than speech: words stretch over beats, pitch leaps, and the band is often louder than the voice. LyricAlly (National University of Singapore, 2004) found vocals, beats and the chorus first, then placed lyrics line by line. Forced alignment finds the best path through a lyrics-by-time grid with dynamic programming (the same trick as beat tracking in episode 88); Mesaros and Virtanen adapted it to singing in 2008. In 2012 Mauch, Fujihara and Goto used chords from online guitar tabs as road signs. In 2019 Stoller, Durand and Ewert (Queen Mary University of London and Spotify) listened to the full mix end to end, with an average error of about 0.35 seconds. Training data: the DALI dataset (Paris, 2018) was built from lyrics annotated by karaoke game players, 5,358 songs in version one and 7,756 in version two. Chinese songs bring their own challenges: one character over many notes, tones covered by melody, and mixed languages.
+
+References:
+LyricAlly (Kan, Wang et al.): https://www.comp.nus.edu.sg/~kanmy/papers/04432643.pdf
+Mesaros & Virtanen (2008) DAFx: https://dafx.de/paper-archive/details/aD7v5_Mizc_ywgwekobNEA
+Mauch, Fujihara & Goto (2012) IEEE TASLP: https://staff.aist.go.jp/m.goto/PAPER/IEEETASLP201201mauch.pdf
+DALI (ISMIR 2018): https://ismir2018.ismir.net/doc/pdfs/35_Paper.pdf
+Stoller, Durand & Ewert (2019): https://arxiv.org/abs/1902.06797]]></itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep106.mp3" length="6206736" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep106.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:06:28</itunes:duration>
+      <itunes:episode>106</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -3064,6 +3064,35 @@ Hugh et al. (2014) Infant sleep machines：https://doi.org/10.1542/peds.2013-361
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:18</itunes:duration>
       <itunes:episode>105</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>KTV 字幕怎麼知道你唱到哪？AI 歌詞自動對齊｜強制對齊、和弦幫忙、DALI 卡拉OK 資料集</title>
+      <description><![CDATA[KTV 歌詞一個字一個字變色、串流 App 歌詞跟著跑，電腦怎麼知道每個字在第幾秒？歌詞檔每句前面記著時間，過去多半靠人邊聽邊按鍵標出來。歌詞自動對齊不是聽寫：歌詞已經知道，只要找出每個字的時間。唱歌比說話難：一個字拉好幾拍、音高跳很大、伴奏常比人聲大聲。2004 年新加坡國立大學的 LyricAlly 先找人聲、拍子和副歌，再一句一句擺歌詞；強制對齊在「歌詞×時間」的格子裡找一條最像的路（跟第 88 集排拍子同一招動態規劃），2008 年芬蘭的 Mesaros 與 Virtanen 把它調成適合歌聲；2012 年 Mauch、藤原弘將、後藤真孝用網路吉他譜上的和弦當路標；2019 年倫敦瑪麗皇后大學與 Spotify 的 Stoller、Durand、Ewert 直接聽整首混好的歌，平均誤差約 0.35 秒。練習資料：2018 年巴黎團隊的 DALI 用卡拉OK遊戲玩家標的歌詞，第一版 5,358 首、第二版 7,756 首。中文歌的難處：一個字轉好幾個音、四聲被旋律蓋過、多語混唱。
+
+參考資料：
+LyricAlly（Kan, Wang et al.）：https://www.comp.nus.edu.sg/~kanmy/papers/04432643.pdf
+Mesaros & Virtanen (2008) DAFx：https://dafx.de/paper-archive/details/aD7v5_Mizc_ywgwekobNEA
+Mauch, Fujihara & Goto (2012) IEEE TASLP：https://staff.aist.go.jp/m.goto/PAPER/IEEETASLP201201mauch.pdf
+DALI (ISMIR 2018)：https://ismir2018.ismir.net/doc/pdfs/35_Paper.pdf
+Stoller, Durand & Ewert (2019)：https://arxiv.org/abs/1902.06797]]></description>
+      <itunes:summary><![CDATA[KTV 歌詞一個字一個字變色、串流 App 歌詞跟著跑，電腦怎麼知道每個字在第幾秒？歌詞檔每句前面記著時間，過去多半靠人邊聽邊按鍵標出來。歌詞自動對齊不是聽寫：歌詞已經知道，只要找出每個字的時間。唱歌比說話難：一個字拉好幾拍、音高跳很大、伴奏常比人聲大聲。2004 年新加坡國立大學的 LyricAlly 先找人聲、拍子和副歌，再一句一句擺歌詞；強制對齊在「歌詞×時間」的格子裡找一條最像的路（跟第 88 集排拍子同一招動態規劃），2008 年芬蘭的 Mesaros 與 Virtanen 把它調成適合歌聲；2012 年 Mauch、藤原弘將、後藤真孝用網路吉他譜上的和弦當路標；2019 年倫敦瑪麗皇后大學與 Spotify 的 Stoller、Durand、Ewert 直接聽整首混好的歌，平均誤差約 0.35 秒。練習資料：2018 年巴黎團隊的 DALI 用卡拉OK遊戲玩家標的歌詞，第一版 5,358 首、第二版 7,756 首。中文歌的難處：一個字轉好幾個音、四聲被旋律蓋過、多語混唱。
+
+參考資料：
+LyricAlly（Kan, Wang et al.）：https://www.comp.nus.edu.sg/~kanmy/papers/04432643.pdf
+Mesaros & Virtanen (2008) DAFx：https://dafx.de/paper-archive/details/aD7v5_Mizc_ywgwekobNEA
+Mauch, Fujihara & Goto (2012) IEEE TASLP：https://staff.aist.go.jp/m.goto/PAPER/IEEETASLP201201mauch.pdf
+DALI (ISMIR 2018)：https://ismir2018.ismir.net/doc/pdfs/35_Paper.pdf
+Stoller, Durand & Ewert (2019)：https://arxiv.org/abs/1902.06797]]></itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep106.mp3" length="6244038" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep106.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:06:30</itunes:duration>
+      <itunes:episode>106</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
