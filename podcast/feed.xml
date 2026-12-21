@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -3093,6 +3093,37 @@ Stoller, Durand & Ewert (2019)：https://arxiv.org/abs/1902.06797]]></itunes:sum
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:06:30</itunes:duration>
       <itunes:episode>106</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>聽一聲就知道是 La？絕對音感是天生的嗎｜說中文比較容易有？你其實也有一點</title>
+      <description><![CDATA[隨便按一個鋼琴鍵就能說出「這是 La」，這叫絕對音感。絕對音感是不用參考音直接叫出音名；相對音感是先給一個音再推算，合唱、合奏、聽和聲靠的都是它。一般人大約一萬人才一個，音樂系和職業音樂家高很多（不同研究從不到一成到三成左右）。兩個線索：越早學越容易（大多六歲以前，像學語言的關鍵期）；2006 年 Diana Deutsch 團隊比較北京中央音樂學院與美國伊士曼音樂學院一年級學生，四到五歲開始學的，北京約 60% 通過、美國只有 14%，她認為說靠四聲分辨字的語言，從小就在練音高（也有學者認為學琴年紀與教法也是原因）。1994 年 Levitin 請 46 人憑記憶唱熟悉的流行歌，約四成至少一次唱出原唱音高：很多人記得住音高，只是叫不出名字。在家實驗、榊原彩子（Ayako Sakakibara）讓三歲孩子每天認和弦一年半多、絕對音感的煩惱（440 與 415 赫茲、年紀大聽得偏高、2013 年芝加哥大學偷偷降音實驗）。有沒有絕對音感都很好，相對音感幾歲都能練。\n\n參考資料：\nDeutsch, Henthorn, Marvin & Xu (2006) Absolute pitch among American and Chinese conservatory students, JASA（UCSD 新聞稿）：https://acoustics.org/pressroom/httpdocs/148th/deutsch.html
+Diana Deutsch 絕對音感研究頁（UCSD）：https://deutsch.ucsd.edu/psychology/pages.php?i=215
+Levitin (1994) Absolute memory for musical pitch: evidence from the production of learned melodies：https://web-archive.southampton.ac.uk/cogprints.org/643/1/pitch.HTM
+Levitin effect（維基百科）：https://en.wikipedia.org/wiki/Levitin_effect
+Schellenberg & Trehub (2008) Is there an Asian advantage for pitch memory?：https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/SchellenbergTrehub2008.pdf
+榊原彩子 Sakakibara (1999) 絕對音感習得過程的縱貫研究（日本教育心理學研究）：https://www.jstage.jst.go.jp/article/jjep1953/47/1/47_19/_article/-char/en
+Athos et al. (2007) Dichotomy and perceptual distortions in absolute pitch ability, PNAS：https://pmc.ncbi.nlm.nih.gov/articles/PMC1959403
+Hedger, Heald & Nusbaum (2013) Absolute pitch may not be so absolute, Psychological Science：https://www.psychologicalscience.org/journals/psychological-science/0956797612473310/
+Absolute pitch（維基百科）：https://en.wikipedia.org/wiki/Absolute_pitch]]></description>
+      <itunes:summary><![CDATA[隨便按一個鋼琴鍵就能說出「這是 La」，這叫絕對音感。絕對音感是不用參考音直接叫出音名；相對音感是先給一個音再推算，合唱、合奏、聽和聲靠的都是它。一般人大約一萬人才一個，音樂系和職業音樂家高很多（不同研究從不到一成到三成左右）。兩個線索：越早學越容易（大多六歲以前，像學語言的關鍵期）；2006 年 Diana Deutsch 團隊比較北京中央音樂學院與美國伊士曼音樂學院一年級學生，四到五歲開始學的，北京約 60% 通過、美國只有 14%，她認為說靠四聲分辨字的語言，從小就在練音高（也有學者認為學琴年紀與教法也是原因）。1994 年 Levitin 請 46 人憑記憶唱熟悉的流行歌，約四成至少一次唱出原唱音高：很多人記得住音高，只是叫不出名字。在家實驗、榊原彩子（Ayako Sakakibara）讓三歲孩子每天認和弦一年半多、絕對音感的煩惱（440 與 415 赫茲、年紀大聽得偏高、2013 年芝加哥大學偷偷降音實驗）。有沒有絕對音感都很好，相對音感幾歲都能練。\n\n參考資料：\nDeutsch, Henthorn, Marvin & Xu (2006) Absolute pitch among American and Chinese conservatory students, JASA（UCSD 新聞稿）：https://acoustics.org/pressroom/httpdocs/148th/deutsch.html
+Diana Deutsch 絕對音感研究頁（UCSD）：https://deutsch.ucsd.edu/psychology/pages.php?i=215
+Levitin (1994) Absolute memory for musical pitch: evidence from the production of learned melodies：https://web-archive.southampton.ac.uk/cogprints.org/643/1/pitch.HTM
+Levitin effect（維基百科）：https://en.wikipedia.org/wiki/Levitin_effect
+Schellenberg & Trehub (2008) Is there an Asian advantage for pitch memory?：https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/SchellenbergTrehub2008.pdf
+榊原彩子 Sakakibara (1999) 絕對音感習得過程的縱貫研究（日本教育心理學研究）：https://www.jstage.jst.go.jp/article/jjep1953/47/1/47_19/_article/-char/en
+Athos et al. (2007) Dichotomy and perceptual distortions in absolute pitch ability, PNAS：https://pmc.ncbi.nlm.nih.gov/articles/PMC1959403
+Hedger, Heald & Nusbaum (2013) Absolute pitch may not be so absolute, Psychological Science：https://www.psychologicalscience.org/journals/psychological-science/0956797612473310/
+Absolute pitch（維基百科）：https://en.wikipedia.org/wiki/Absolute_pitch]]></itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep107.mp3" length="5788880" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep107.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:06:02</itunes:duration>
+      <itunes:episode>107</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

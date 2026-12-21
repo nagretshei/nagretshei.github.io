@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -3093,6 +3093,37 @@ Stoller, Durand & Ewert (2019): https://arxiv.org/abs/1902.06797]]></itunes:summ
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:06:28</itunes:duration>
       <itunes:episode>106</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Do You Hear an A Instantly? Is Absolute Pitch Inborn, and Do Chinese Speakers Have an Edge?</title>
+      <description><![CDATA[Press any piano key and some people instantly say "That's an A!" That's absolute pitch: naming a note with no reference. Relative pitch works from a given starting note, and it's what choirs, ensembles and harmony rely on. About one in ten thousand people has absolute pitch, far more among music students and professionals (under ten to around thirty percent across studies). Two clues: starting young (mostly before age six, a critical period like language learning), and language: in 2006 Diana Deutsch's team compared first-year students at Beijing's Central Conservatory and the Eastman School of Music; among those who started at four to five, about 60 percent in Beijing passed versus 14 percent in the US. Her idea is that tonal languages train pitch from early childhood, though others point to the age and way students are taught. In 1994 Daniel Levitin asked 46 people to sing familiar pop songs from memory; about 40 percent hit the original pitch at least once, so many people remember pitch but can't name it. Plus a try-at-home experiment, Ayako Sakakibara's training study with a three-year-old, and the troubles of absolute pitch (440 vs 415 Hz, hearing sharp with age, a 2013 University of Chicago detuning experiment). Either way is fine: relative pitch can be trained at any age.\n\nReferences:\nDeutsch, Henthorn, Marvin & Xu (2006) Absolute pitch among American and Chinese conservatory students, JASA (UCSD press release): https://acoustics.org/pressroom/httpdocs/148th/deutsch.html
+Diana Deutsch absolute pitch research page (UCSD): https://deutsch.ucsd.edu/psychology/pages.php?i=215
+Levitin (1994) Absolute memory for musical pitch: evidence from the production of learned melodies: https://web-archive.southampton.ac.uk/cogprints.org/643/1/pitch.HTM
+Levitin effect (Wikipedia): https://en.wikipedia.org/wiki/Levitin_effect
+Schellenberg & Trehub (2008) Is there an Asian advantage for pitch memory?: https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/SchellenbergTrehub2008.pdf
+Sakakibara (1999) longitudinal study of absolute pitch acquisition (Japanese Journal of Educational Psychology): https://www.jstage.jst.go.jp/article/jjep1953/47/1/47_19/_article/-char/en
+Athos et al. (2007) Dichotomy and perceptual distortions in absolute pitch ability, PNAS: https://pmc.ncbi.nlm.nih.gov/articles/PMC1959403
+Hedger, Heald & Nusbaum (2013) Absolute pitch may not be so absolute, Psychological Science: https://www.psychologicalscience.org/journals/psychological-science/0956797612473310/
+Absolute pitch (Wikipedia): https://en.wikipedia.org/wiki/Absolute_pitch]]></description>
+      <itunes:summary><![CDATA[Press any piano key and some people instantly say "That's an A!" That's absolute pitch: naming a note with no reference. Relative pitch works from a given starting note, and it's what choirs, ensembles and harmony rely on. About one in ten thousand people has absolute pitch, far more among music students and professionals (under ten to around thirty percent across studies). Two clues: starting young (mostly before age six, a critical period like language learning), and language: in 2006 Diana Deutsch's team compared first-year students at Beijing's Central Conservatory and the Eastman School of Music; among those who started at four to five, about 60 percent in Beijing passed versus 14 percent in the US. Her idea is that tonal languages train pitch from early childhood, though others point to the age and way students are taught. In 1994 Daniel Levitin asked 46 people to sing familiar pop songs from memory; about 40 percent hit the original pitch at least once, so many people remember pitch but can't name it. Plus a try-at-home experiment, Ayako Sakakibara's training study with a three-year-old, and the troubles of absolute pitch (440 vs 415 Hz, hearing sharp with age, a 2013 University of Chicago detuning experiment). Either way is fine: relative pitch can be trained at any age.\n\nReferences:\nDeutsch, Henthorn, Marvin & Xu (2006) Absolute pitch among American and Chinese conservatory students, JASA (UCSD press release): https://acoustics.org/pressroom/httpdocs/148th/deutsch.html
+Diana Deutsch absolute pitch research page (UCSD): https://deutsch.ucsd.edu/psychology/pages.php?i=215
+Levitin (1994) Absolute memory for musical pitch: evidence from the production of learned melodies: https://web-archive.southampton.ac.uk/cogprints.org/643/1/pitch.HTM
+Levitin effect (Wikipedia): https://en.wikipedia.org/wiki/Levitin_effect
+Schellenberg & Trehub (2008) Is there an Asian advantage for pitch memory?: https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/SchellenbergTrehub2008.pdf
+Sakakibara (1999) longitudinal study of absolute pitch acquisition (Japanese Journal of Educational Psychology): https://www.jstage.jst.go.jp/article/jjep1953/47/1/47_19/_article/-char/en
+Athos et al. (2007) Dichotomy and perceptual distortions in absolute pitch ability, PNAS: https://pmc.ncbi.nlm.nih.gov/articles/PMC1959403
+Hedger, Heald & Nusbaum (2013) Absolute pitch may not be so absolute, Psychological Science: https://www.psychologicalscience.org/journals/psychological-science/0956797612473310/
+Absolute pitch (Wikipedia): https://en.wikipedia.org/wiki/Absolute_pitch]]></itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep107.mp3" length="2069424" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep107.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:45</itunes:duration>
+      <itunes:episode>107</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
