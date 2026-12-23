@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -2887,14 +2887,20 @@ Proximity effect（維基百科，近接效應）：https://en.wikipedia.org/wik
     </item>
     <item>
       <title>AI 自動混音與母帶：一鍵讓歌變專業？音量平衡、EQ 讓位、壓太扁的代價</title>
-      <description><![CDATA[小皮第一百集！一首歌錄完還要經過混音和母帶：混音管每一軌（音量平衡、左右位置、用 EQ 讓位避免遮蔽、壓縮與殘響），母帶管整首歌（整體 EQ、壓縮、限幅器、對到串流響度，Spotify 預設約 −14 LUFS）。自動混音不是新東西：1974 年 Dan Dugan 發表自動麥克風混音器，誰講話就推大誰、總音量不變。AI 學混音分規則派與學習派；2020 年 Dolby 與龐培法布拉大學提出「可微分混音台」，AI 不直接變出聲音，而是轉音量、左右、EQ、壓縮旋鈕，人看得懂也能再改。工具：LANDR（2014，蒙特婁）、iZotope Ozone／Neutron 助手、Logic Pro 10.8 Mastering Assistant（2023）、開源 Matchering。AI 很會讓歌不出錯，但混音也是藝術選擇。本集兩段示範聲音（自製藍調爵士小曲）：①沒混過 → 自動對齊音量 → EQ 讓位；②混好 → 母帶後 → 壓太扁（同響度比較）。\n\n參考資料：\nAutomatic microphone mixer（維基百科，Dan Dugan 1974 年發表）：https://en.wikipedia.org/wiki/Automixer
+      <description><![CDATA[小皮第一百集！一首歌錄完還要經過混音和母帶：混音管每一軌（音量平衡、左右位置、用 EQ 讓位避免遮蔽、壓縮與殘響），母帶管整首歌（整體 EQ、壓縮、限幅器、對到串流響度，Spotify 預設約 −14 LUFS）。自動混音不是新東西：1974 年 Dan Dugan 發表自動麥克風混音器，誰講話就推大誰、總音量不變。AI 學混音分規則派與學習派；2020 年 Dolby 與龐培法布拉大學提出「可微分混音台」，AI 不直接變出聲音，而是轉音量、左右、EQ、壓縮旋鈕，人看得懂也能再改。工具：LANDR（2014，蒙特婁）、iZotope Ozone／Neutron 助手、Logic Pro 10.8 Mastering Assistant（2023）、開源 Matchering。AI 很會讓歌不出錯，但混音也是藝術選擇。本集兩段示範聲音（自製藍調爵士小曲）：①沒混過 → 自動對齊音量 → EQ 讓位；②混好 → 母帶後 → 壓太扁（同響度比較）。
+
+參考資料：
+Automatic microphone mixer（維基百科，Dan Dugan 1974 年發表）：https://en.wikipedia.org/wiki/Automixer
 Dan Dugan（維基百科）：https://en.wikipedia.org/wiki/Dan_Dugan_(audio_engineer)
 Steinmetz, Pons, Pascual & Serrà (2020) Automatic multitrack mixing with a differentiable mixing console of neural audio effects：https://arxiv.org/abs/2010.10291
 Diff-MST: Differentiable Mixing Style Transfer (2024)：https://arxiv.org/abs/2407.08889
 LANDR（維基百科）：https://en.wikipedia.org/wiki/LANDR
 Apple：Logic Pro 10.8 加入 Mastering Assistant（2023/11）：https://www.apple.com/newsroom/2023/11/apple-supercharges-logic-pro-for-mac-and-ipad/
 Matchering：開源參考曲母帶工具（GitHub）：https://github.com/sergree/matchering]]></description>
-      <itunes:summary><![CDATA[小皮第一百集！一首歌錄完還要經過混音和母帶：混音管每一軌（音量平衡、左右位置、用 EQ 讓位避免遮蔽、壓縮與殘響），母帶管整首歌（整體 EQ、壓縮、限幅器、對到串流響度，Spotify 預設約 −14 LUFS）。自動混音不是新東西：1974 年 Dan Dugan 發表自動麥克風混音器，誰講話就推大誰、總音量不變。AI 學混音分規則派與學習派；2020 年 Dolby 與龐培法布拉大學提出「可微分混音台」，AI 不直接變出聲音，而是轉音量、左右、EQ、壓縮旋鈕，人看得懂也能再改。工具：LANDR（2014，蒙特婁）、iZotope Ozone／Neutron 助手、Logic Pro 10.8 Mastering Assistant（2023）、開源 Matchering。AI 很會讓歌不出錯，但混音也是藝術選擇。本集兩段示範聲音（自製藍調爵士小曲）：①沒混過 → 自動對齊音量 → EQ 讓位；②混好 → 母帶後 → 壓太扁（同響度比較）。\n\n參考資料：\nAutomatic microphone mixer（維基百科，Dan Dugan 1974 年發表）：https://en.wikipedia.org/wiki/Automixer
+      <itunes:summary><![CDATA[小皮第一百集！一首歌錄完還要經過混音和母帶：混音管每一軌（音量平衡、左右位置、用 EQ 讓位避免遮蔽、壓縮與殘響），母帶管整首歌（整體 EQ、壓縮、限幅器、對到串流響度，Spotify 預設約 −14 LUFS）。自動混音不是新東西：1974 年 Dan Dugan 發表自動麥克風混音器，誰講話就推大誰、總音量不變。AI 學混音分規則派與學習派；2020 年 Dolby 與龐培法布拉大學提出「可微分混音台」，AI 不直接變出聲音，而是轉音量、左右、EQ、壓縮旋鈕，人看得懂也能再改。工具：LANDR（2014，蒙特婁）、iZotope Ozone／Neutron 助手、Logic Pro 10.8 Mastering Assistant（2023）、開源 Matchering。AI 很會讓歌不出錯，但混音也是藝術選擇。本集兩段示範聲音（自製藍調爵士小曲）：①沒混過 → 自動對齊音量 → EQ 讓位；②混好 → 母帶後 → 壓太扁（同響度比較）。
+
+參考資料：
+Automatic microphone mixer（維基百科，Dan Dugan 1974 年發表）：https://en.wikipedia.org/wiki/Automixer
 Dan Dugan（維基百科）：https://en.wikipedia.org/wiki/Dan_Dugan_(audio_engineer)
 Steinmetz, Pons, Pascual & Serrà (2020) Automatic multitrack mixing with a differentiable mixing console of neural audio effects：https://arxiv.org/abs/2010.10291
 Diff-MST: Differentiable Mixing Style Transfer (2024)：https://arxiv.org/abs/2407.08889
@@ -3100,7 +3106,10 @@ Stoller, Durand & Ewert (2019)：https://arxiv.org/abs/1902.06797]]></itunes:sum
     </item>
     <item>
       <title>聽一聲就知道是 La？絕對音感是天生的嗎｜說中文比較容易有？你其實也有一點</title>
-      <description><![CDATA[隨便按一個鋼琴鍵就能說出「這是 La」，這叫絕對音感。絕對音感是不用參考音直接叫出音名；相對音感是先給一個音再推算，合唱、合奏、聽和聲靠的都是它。一般人大約一萬人才一個，音樂系和職業音樂家高很多（不同研究從不到一成到三成左右）。兩個線索：越早學越容易（大多六歲以前，像學語言的關鍵期）；2006 年 Diana Deutsch 團隊比較北京中央音樂學院與美國伊士曼音樂學院一年級學生，四到五歲開始學的，北京約 60% 通過、美國只有 14%，她認為說靠四聲分辨字的語言，從小就在練音高（也有學者認為學琴年紀與教法也是原因）。1994 年 Levitin 請 46 人憑記憶唱熟悉的流行歌，約四成至少一次唱出原唱音高：很多人記得住音高，只是叫不出名字。在家實驗、榊原彩子（Ayako Sakakibara）讓三歲孩子每天認和弦一年半多、絕對音感的煩惱（440 與 415 赫茲、年紀大聽得偏高、2013 年芝加哥大學偷偷降音實驗）。有沒有絕對音感都很好，相對音感幾歲都能練。\n\n參考資料：\nDeutsch, Henthorn, Marvin & Xu (2006) Absolute pitch among American and Chinese conservatory students, JASA（UCSD 新聞稿）：https://acoustics.org/pressroom/httpdocs/148th/deutsch.html
+      <description><![CDATA[隨便按一個鋼琴鍵就能說出「這是 La」，這叫絕對音感。絕對音感是不用參考音直接叫出音名；相對音感是先給一個音再推算，合唱、合奏、聽和聲靠的都是它。一般人大約一萬人才一個，音樂系和職業音樂家高很多（不同研究從不到一成到三成左右）。兩個線索：越早學越容易（大多六歲以前，像學語言的關鍵期）；2006 年 Diana Deutsch 團隊比較北京中央音樂學院與美國伊士曼音樂學院一年級學生，四到五歲開始學的，北京約 60% 通過、美國只有 14%，她認為說靠四聲分辨字的語言，從小就在練音高（也有學者認為學琴年紀與教法也是原因）。1994 年 Levitin 請 46 人憑記憶唱熟悉的流行歌，約四成至少一次唱出原唱音高：很多人記得住音高，只是叫不出名字。在家實驗、榊原彩子（Ayako Sakakibara）讓三歲孩子每天認和弦一年半多、絕對音感的煩惱（440 與 415 赫茲、年紀大聽得偏高、2013 年芝加哥大學偷偷降音實驗）。有沒有絕對音感都很好，相對音感幾歲都能練。
+
+參考資料：
+Deutsch, Henthorn, Marvin & Xu (2006) Absolute pitch among American and Chinese conservatory students, JASA（UCSD 新聞稿）：https://acoustics.org/pressroom/httpdocs/148th/deutsch.html
 Diana Deutsch 絕對音感研究頁（UCSD）：https://deutsch.ucsd.edu/psychology/pages.php?i=215
 Levitin (1994) Absolute memory for musical pitch: evidence from the production of learned melodies：https://web-archive.southampton.ac.uk/cogprints.org/643/1/pitch.HTM
 Levitin effect（維基百科）：https://en.wikipedia.org/wiki/Levitin_effect
@@ -3109,7 +3118,10 @@ Schellenberg & Trehub (2008) Is there an Asian advantage for pitch memory?：htt
 Athos et al. (2007) Dichotomy and perceptual distortions in absolute pitch ability, PNAS：https://pmc.ncbi.nlm.nih.gov/articles/PMC1959403
 Hedger, Heald & Nusbaum (2013) Absolute pitch may not be so absolute, Psychological Science：https://www.psychologicalscience.org/journals/psychological-science/0956797612473310/
 Absolute pitch（維基百科）：https://en.wikipedia.org/wiki/Absolute_pitch]]></description>
-      <itunes:summary><![CDATA[隨便按一個鋼琴鍵就能說出「這是 La」，這叫絕對音感。絕對音感是不用參考音直接叫出音名；相對音感是先給一個音再推算，合唱、合奏、聽和聲靠的都是它。一般人大約一萬人才一個，音樂系和職業音樂家高很多（不同研究從不到一成到三成左右）。兩個線索：越早學越容易（大多六歲以前，像學語言的關鍵期）；2006 年 Diana Deutsch 團隊比較北京中央音樂學院與美國伊士曼音樂學院一年級學生，四到五歲開始學的，北京約 60% 通過、美國只有 14%，她認為說靠四聲分辨字的語言，從小就在練音高（也有學者認為學琴年紀與教法也是原因）。1994 年 Levitin 請 46 人憑記憶唱熟悉的流行歌，約四成至少一次唱出原唱音高：很多人記得住音高，只是叫不出名字。在家實驗、榊原彩子（Ayako Sakakibara）讓三歲孩子每天認和弦一年半多、絕對音感的煩惱（440 與 415 赫茲、年紀大聽得偏高、2013 年芝加哥大學偷偷降音實驗）。有沒有絕對音感都很好，相對音感幾歲都能練。\n\n參考資料：\nDeutsch, Henthorn, Marvin & Xu (2006) Absolute pitch among American and Chinese conservatory students, JASA（UCSD 新聞稿）：https://acoustics.org/pressroom/httpdocs/148th/deutsch.html
+      <itunes:summary><![CDATA[隨便按一個鋼琴鍵就能說出「這是 La」，這叫絕對音感。絕對音感是不用參考音直接叫出音名；相對音感是先給一個音再推算，合唱、合奏、聽和聲靠的都是它。一般人大約一萬人才一個，音樂系和職業音樂家高很多（不同研究從不到一成到三成左右）。兩個線索：越早學越容易（大多六歲以前，像學語言的關鍵期）；2006 年 Diana Deutsch 團隊比較北京中央音樂學院與美國伊士曼音樂學院一年級學生，四到五歲開始學的，北京約 60% 通過、美國只有 14%，她認為說靠四聲分辨字的語言，從小就在練音高（也有學者認為學琴年紀與教法也是原因）。1994 年 Levitin 請 46 人憑記憶唱熟悉的流行歌，約四成至少一次唱出原唱音高：很多人記得住音高，只是叫不出名字。在家實驗、榊原彩子（Ayako Sakakibara）讓三歲孩子每天認和弦一年半多、絕對音感的煩惱（440 與 415 赫茲、年紀大聽得偏高、2013 年芝加哥大學偷偷降音實驗）。有沒有絕對音感都很好，相對音感幾歲都能練。
+
+參考資料：
+Deutsch, Henthorn, Marvin & Xu (2006) Absolute pitch among American and Chinese conservatory students, JASA（UCSD 新聞稿）：https://acoustics.org/pressroom/httpdocs/148th/deutsch.html
 Diana Deutsch 絕對音感研究頁（UCSD）：https://deutsch.ucsd.edu/psychology/pages.php?i=215
 Levitin (1994) Absolute memory for musical pitch: evidence from the production of learned melodies：https://web-archive.southampton.ac.uk/cogprints.org/643/1/pitch.HTM
 Levitin effect（維基百科）：https://en.wikipedia.org/wiki/Levitin_effect
@@ -3124,6 +3136,43 @@ Absolute pitch（維基百科）：https://en.wikipedia.org/wiki/Absolute_pitch]
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:06:02</itunes:duration>
       <itunes:episode>107</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>為什麼有些歌一放，身體就想動？律動 Groove 的三個祕密｜切分音、搖擺、故意慢一點點</title>
+      <description><![CDATA[有些歌一放，頭就自己開始點，這種忍不住想動的感覺叫做律動（Groove）：聽了想跟著動，而且動起來很開心。本集用三組示範音拆開來聽。祕密一，切分音：故意把聲音放在兩個正拍之間；2014 年 Witek 等人的線上實驗請六十多人聽 50 段放克風格的鼓，切分音不多不少時最讓人想動。祕密二，搖擺（Swing）：兩個音一組、前長後短，鼓機設計師 Roger Linn 用百分比表示，50% 完全平均、66% 是三連音的搖擺，54% 聽不出搖擺卻比較放鬆。祕密三，時間差：不是越不準越有律動，隨便亂偏沒有用；2022 年德國團隊分析 456 段爵士獨奏，發現獨奏者的正拍平均比伴奏晚約 0.03 秒，正拍之間的音卻對得很準。另外介紹底特律嘻哈製作人 J Dilla，以及 Google Magenta 用 13.6 小時鼓手演奏訓練的 GrooVAE，看 AI 怎麼學會把律動還原回來。
+
+參考資料：
+Janata, Tomic & Haberman (2012) Sensorimotor coupling in music and the psychology of the groove：https://escholarship.org/content/qt06k2j4h8/qt06k2j4h8.pdf
+Witek et al. (2014) Syncopation, Body-Movement and Pleasure in Groove Music, PLoS ONE：https://doi.org/10.1371/journal.pone.0094446
+Attack Magazine：Roger Linn 談 swing、groove 與 MPC 的時間感：https://www.attackmagazine.com/features/interview/roger-linn-swing-groove-magic-mpc-timing/
+Senn et al. (2016) 微小時間差與律動感實驗, Frontiers in Psychology（文中也整理了 Frühauf 等人 2013 的結果）：https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01487
+Nelias, Sturm, Albrecht, Hagmayer & Geisel (2022) Downbeat delays are a key component of swing in jazz, Communications Physics：https://www.nature.com/articles/s42005-022-00995-z
+Rolling Stone：Dan Charnas《Dilla Time》書摘：https://www.rollingstone.com/music/music-features/charnas-dilla-time-1286599/
+Google Magenta：GrooVAE：https://magenta.tensorflow.org/groovae
+Groove MIDI Dataset：https://magenta.tensorflow.org/datasets/groove
+小皮第107集：絕對音感：https://youtu.be/ysKM6lzFG78]]></description>
+      <itunes:summary><![CDATA[有些歌一放，頭就自己開始點，這種忍不住想動的感覺叫做律動（Groove）：聽了想跟著動，而且動起來很開心。本集用三組示範音拆開來聽。祕密一，切分音：故意把聲音放在兩個正拍之間；2014 年 Witek 等人的線上實驗請六十多人聽 50 段放克風格的鼓，切分音不多不少時最讓人想動。祕密二，搖擺（Swing）：兩個音一組、前長後短，鼓機設計師 Roger Linn 用百分比表示，50% 完全平均、66% 是三連音的搖擺，54% 聽不出搖擺卻比較放鬆。祕密三，時間差：不是越不準越有律動，隨便亂偏沒有用；2022 年德國團隊分析 456 段爵士獨奏，發現獨奏者的正拍平均比伴奏晚約 0.03 秒，正拍之間的音卻對得很準。另外介紹底特律嘻哈製作人 J Dilla，以及 Google Magenta 用 13.6 小時鼓手演奏訓練的 GrooVAE，看 AI 怎麼學會把律動還原回來。
+
+參考資料：
+Janata, Tomic & Haberman (2012) Sensorimotor coupling in music and the psychology of the groove：https://escholarship.org/content/qt06k2j4h8/qt06k2j4h8.pdf
+Witek et al. (2014) Syncopation, Body-Movement and Pleasure in Groove Music, PLoS ONE：https://doi.org/10.1371/journal.pone.0094446
+Attack Magazine：Roger Linn 談 swing、groove 與 MPC 的時間感：https://www.attackmagazine.com/features/interview/roger-linn-swing-groove-magic-mpc-timing/
+Senn et al. (2016) 微小時間差與律動感實驗, Frontiers in Psychology（文中也整理了 Frühauf 等人 2013 的結果）：https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01487
+Nelias, Sturm, Albrecht, Hagmayer & Geisel (2022) Downbeat delays are a key component of swing in jazz, Communications Physics：https://www.nature.com/articles/s42005-022-00995-z
+Rolling Stone：Dan Charnas《Dilla Time》書摘：https://www.rollingstone.com/music/music-features/charnas-dilla-time-1286599/
+Google Magenta：GrooVAE：https://magenta.tensorflow.org/groovae
+Groove MIDI Dataset：https://magenta.tensorflow.org/datasets/groove
+小皮第107集：絕對音感：https://youtu.be/ysKM6lzFG78]]></itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep108.mp3" length="6366500" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep108.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:06:38</itunes:duration>
+      <itunes:episode>108</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
