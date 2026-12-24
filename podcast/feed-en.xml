@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -3173,6 +3173,43 @@ Little Pi Ep107: Absolute Pitch: https://youtu.be/ysKM6lzFG78]]></itunes:summary
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:06:31</itunes:duration>
       <itunes:episode>108</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Why Do You Know It's a Christmas Song in Three Seconds? Sleigh Bells, a Cozy Chord, and an AI Carol</title>
+      <description><![CDATA[Three seconds in, before a single word is sung, you already know it's a Christmas song. Why? This episode takes the sound apart with four sets of audio examples. Joe Bennett of Berklee College of Music analyzed 78 Christmas songs from the streaming charts of Christmas week 2016: 95% were in a major key, and about half had sleigh bells. Secret one, sleigh bells: originally the "car horn" of nineteenth century horse-drawn sleighs. Secret two, a cozy chord: slide one note down a half step, let it get darker for a moment, then come home. It appears in All I Want for Christmas Is You and White Christmas, but it's also common in jazz and old love songs, so it takes the bells and your yearly memories to make it Christmas. Secret three, the major key: turn Jingle Bells minor and it becomes a ghost story. Plus Jingle Bells in space, Sleigh Ride written during a heat wave, and Song From PI, the University of Toronto's 2016 AI that wrote a Christmas song.
+
+References:
+Berklee: What Makes a Song 'Christmas-y?' (Joe Bennett's analysis): https://www.berklee.edu/news/what-makes-song-christmas-y
+The Franklin Institute: Christmas song data: https://fi.edu/en/science-just-created-ultimate-christmas-song
+Discover Magazine: What Makes Christmas Music Sound Christmassy?: https://www.discovermagazine.com/mind/what-makes-christmas-music-sound-christmassy
+Slate (Adam Ragusea): All I Want for Christmas Is Diminished Chords: https://www.slate.com/articles/arts/music_box/2014/12/mariah_carey_s_all_i_want_for_christmas_is_you_a_musicological_explanation.html
+Classic FM: Does this secret chord turn every song into a Christmas song?: https://classicfm.com/discover-music/occasions/christmas/secret-christmas-chord
+Wikipedia: Jingle Bells: https://en.wikipedia.org/wiki/Jingle_Bells
+Smithsonian: the first Jingle Bells played in space: https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/
+PBS: Leroy Anderson and Sleigh Ride: https://www.pbs.org/sleighride/Biography/Bio.htm
+Song From PI (Chu, Urtasun & Fidler, University of Toronto): https://www.cs.toronto.edu/songfrompi/]]></description>
+      <itunes:summary><![CDATA[Three seconds in, before a single word is sung, you already know it's a Christmas song. Why? This episode takes the sound apart with four sets of audio examples. Joe Bennett of Berklee College of Music analyzed 78 Christmas songs from the streaming charts of Christmas week 2016: 95% were in a major key, and about half had sleigh bells. Secret one, sleigh bells: originally the "car horn" of nineteenth century horse-drawn sleighs. Secret two, a cozy chord: slide one note down a half step, let it get darker for a moment, then come home. It appears in All I Want for Christmas Is You and White Christmas, but it's also common in jazz and old love songs, so it takes the bells and your yearly memories to make it Christmas. Secret three, the major key: turn Jingle Bells minor and it becomes a ghost story. Plus Jingle Bells in space, Sleigh Ride written during a heat wave, and Song From PI, the University of Toronto's 2016 AI that wrote a Christmas song.
+
+References:
+Berklee: What Makes a Song 'Christmas-y?' (Joe Bennett's analysis): https://www.berklee.edu/news/what-makes-song-christmas-y
+The Franklin Institute: Christmas song data: https://fi.edu/en/science-just-created-ultimate-christmas-song
+Discover Magazine: What Makes Christmas Music Sound Christmassy?: https://www.discovermagazine.com/mind/what-makes-christmas-music-sound-christmassy
+Slate (Adam Ragusea): All I Want for Christmas Is Diminished Chords: https://www.slate.com/articles/arts/music_box/2014/12/mariah_carey_s_all_i_want_for_christmas_is_you_a_musicological_explanation.html
+Classic FM: Does this secret chord turn every song into a Christmas song?: https://classicfm.com/discover-music/occasions/christmas/secret-christmas-chord
+Wikipedia: Jingle Bells: https://en.wikipedia.org/wiki/Jingle_Bells
+Smithsonian: the first Jingle Bells played in space: https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/
+PBS: Leroy Anderson and Sleigh Ride: https://www.pbs.org/sleighride/Biography/Bio.htm
+Song From PI (Chu, Urtasun & Fidler, University of Toronto): https://www.cs.toronto.edu/songfrompi/]]></itunes:summary>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep109.mp3" length="6299941" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep109.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:06:34</itunes:duration>
+      <itunes:episode>109</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

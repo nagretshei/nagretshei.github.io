@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 24 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -3173,6 +3173,43 @@ Groove MIDI Dataset：https://magenta.tensorflow.org/datasets/groove
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:06:38</itunes:duration>
       <itunes:episode>108</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>為什麼一聽就知道是聖誕歌？雪橇鈴、溫馨和弦與 AI 寫的聖誕歌｜小皮聖誕特別篇</title>
+      <description><![CDATA[歌才播三秒、還沒唱歌詞，你就知道是聖誕歌，為什麼？本集用四組示範音拆開來聽。伯克利音樂學院的 Joe Bennett 分析 2016 年聖誕週串流熱門榜上的 78 首聖誕歌，九成五是大調，大約一半有雪橇鈴。祕密一，雪橇鈴：原本是十九世紀馬拉雪橇的「汽車喇叭」，提醒別人小心。祕密二，溫馨和弦：把和弦裡的一個音往下滑半步，忽然暗一點再回家，〈All I Want for Christmas Is You〉和〈White Christmas〉裡都有；不過爵士樂和老情歌也常用，要加上鈴聲和每年的回憶才會想到聖誕節。祕密三，大調：把 Jingle Bells 換成小調，馬上變成鬼故事。另外還有 Jingle Bells 上太空、Sleigh Ride 在熱浪裡動筆的故事，以及多倫多大學 2016 年會寫聖誕歌的 AI：Song From PI。
+
+參考資料：
+Berklee：What Makes a Song 'Christmas-y?'（Joe Bennett 的分析）：https://www.berklee.edu/news/what-makes-song-christmas-y
+The Franklin Institute：聖誕歌數據整理：https://fi.edu/en/science-just-created-ultimate-christmas-song
+Discover Magazine：What Makes Christmas Music Sound Christmassy?：https://www.discovermagazine.com/mind/what-makes-christmas-music-sound-christmassy
+Slate（Adam Ragusea）：All I Want for Christmas Is Diminished Chords：https://www.slate.com/articles/arts/music_box/2014/12/mariah_carey_s_all_i_want_for_christmas_is_you_a_musicological_explanation.html
+Classic FM：Does this secret chord turn every song into a Christmas song?：https://classicfm.com/discover-music/occasions/christmas/secret-christmas-chord
+Wikipedia：Jingle Bells：https://en.wikipedia.org/wiki/Jingle_Bells
+Smithsonian：第一次在太空演奏的 Jingle Bells：https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/
+PBS：Leroy Anderson 與 Sleigh Ride：https://www.pbs.org/sleighride/Biography/Bio.htm
+Song From PI（Chu, Urtasun & Fidler，多倫多大學）：https://www.cs.toronto.edu/songfrompi/]]></description>
+      <itunes:summary><![CDATA[歌才播三秒、還沒唱歌詞，你就知道是聖誕歌，為什麼？本集用四組示範音拆開來聽。伯克利音樂學院的 Joe Bennett 分析 2016 年聖誕週串流熱門榜上的 78 首聖誕歌，九成五是大調，大約一半有雪橇鈴。祕密一，雪橇鈴：原本是十九世紀馬拉雪橇的「汽車喇叭」，提醒別人小心。祕密二，溫馨和弦：把和弦裡的一個音往下滑半步，忽然暗一點再回家，〈All I Want for Christmas Is You〉和〈White Christmas〉裡都有；不過爵士樂和老情歌也常用，要加上鈴聲和每年的回憶才會想到聖誕節。祕密三，大調：把 Jingle Bells 換成小調，馬上變成鬼故事。另外還有 Jingle Bells 上太空、Sleigh Ride 在熱浪裡動筆的故事，以及多倫多大學 2016 年會寫聖誕歌的 AI：Song From PI。
+
+參考資料：
+Berklee：What Makes a Song 'Christmas-y?'（Joe Bennett 的分析）：https://www.berklee.edu/news/what-makes-song-christmas-y
+The Franklin Institute：聖誕歌數據整理：https://fi.edu/en/science-just-created-ultimate-christmas-song
+Discover Magazine：What Makes Christmas Music Sound Christmassy?：https://www.discovermagazine.com/mind/what-makes-christmas-music-sound-christmassy
+Slate（Adam Ragusea）：All I Want for Christmas Is Diminished Chords：https://www.slate.com/articles/arts/music_box/2014/12/mariah_carey_s_all_i_want_for_christmas_is_you_a_musicological_explanation.html
+Classic FM：Does this secret chord turn every song into a Christmas song?：https://classicfm.com/discover-music/occasions/christmas/secret-christmas-chord
+Wikipedia：Jingle Bells：https://en.wikipedia.org/wiki/Jingle_Bells
+Smithsonian：第一次在太空演奏的 Jingle Bells：https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/
+PBS：Leroy Anderson 與 Sleigh Ride：https://www.pbs.org/sleighride/Biography/Bio.htm
+Song From PI（Chu, Urtasun & Fidler，多倫多大學）：https://www.cs.toronto.edu/songfrompi/]]></itunes:summary>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep109.mp3" length="6533684" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep109.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:06:48</itunes:duration>
+      <itunes:episode>109</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
