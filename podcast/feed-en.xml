@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -3210,6 +3210,107 @@ Song From PI (Chu, Urtasun & Fidler, University of Toronto): https://www.cs.toro
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:06:34</itunes:duration>
       <itunes:episode>109</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Why Do Songs Get Stuck in Your Head? The Science of Earworms, and Three Ways to Chase Them Away</title>
+      <description><![CDATA[It sings in the shower, it sings during homework, and you can't turn it off. It's called an earworm, and more than 90% of people get one at least once a week. This episode catches the worm with three sets of audio examples. A team in England surveyed 3,000 people: the top three were Bad Romance, Can't Get You Out Of My Head, and Don't Stop Believin'. The recipe for a sticky melody is a fast tempo, an easy shape, and a little surprise. We silence one phrase of Twinkle Twinkle Little Star to see if your brain keeps singing; a 2005 brain imaging study found that hearing areas stay more active during gaps in familiar songs. Plus Mark Twain's 1876 earworm story, why instrumental versions at bedtime led to more earworms, and three tricks to try: finish the song, chew gum, or do something that's just difficult enough.
+
+References:
+Jakubowski et al. (2017) Dissecting an Earworm: https://durham-repository.worktribe.com/output/1371466
+CBS News: Why certain songs get stuck in your head: https://www.cbsnews.com/news/psychologists-identify-why-certain-songs-get-stuck-in-your-head
+Kraemer et al. (2005) Sound of silence activates auditory cortex, Nature: https://www.nature.com/articles/434158a
+Williamson et al. (2014) Sticky Tunes, PLoS ONE: https://eprints.whiterose.ac.uk/id/eprint/90251
+University of Reading: chewing gum and earworms: https://archive.reading.ac.uk/news-events/2015/April/pr631000.html
+BPS Research Digest: How to kill an earworm: https://bps.org.uk/research-digest/how-kill-earworm
+Scullin, Gao & Fillmore (2021) Bedtime Music, Involuntary Musical Imagery, and Sleep: https://pubmed.ncbi.nlm.nih.gov/34105416/
+Wikipedia: A Literary Nightmare (Mark Twain): https://en.wikipedia.org/wiki/A_Literary_Nightmare]]></description>
+      <itunes:summary><![CDATA[It sings in the shower, it sings during homework, and you can't turn it off. It's called an earworm, and more than 90% of people get one at least once a week. This episode catches the worm with three sets of audio examples. A team in England surveyed 3,000 people: the top three were Bad Romance, Can't Get You Out Of My Head, and Don't Stop Believin'. The recipe for a sticky melody is a fast tempo, an easy shape, and a little surprise. We silence one phrase of Twinkle Twinkle Little Star to see if your brain keeps singing; a 2005 brain imaging study found that hearing areas stay more active during gaps in familiar songs. Plus Mark Twain's 1876 earworm story, why instrumental versions at bedtime led to more earworms, and three tricks to try: finish the song, chew gum, or do something that's just difficult enough.
+
+References:
+Jakubowski et al. (2017) Dissecting an Earworm: https://durham-repository.worktribe.com/output/1371466
+CBS News: Why certain songs get stuck in your head: https://www.cbsnews.com/news/psychologists-identify-why-certain-songs-get-stuck-in-your-head
+Kraemer et al. (2005) Sound of silence activates auditory cortex, Nature: https://www.nature.com/articles/434158a
+Williamson et al. (2014) Sticky Tunes, PLoS ONE: https://eprints.whiterose.ac.uk/id/eprint/90251
+University of Reading: chewing gum and earworms: https://archive.reading.ac.uk/news-events/2015/April/pr631000.html
+BPS Research Digest: How to kill an earworm: https://bps.org.uk/research-digest/how-kill-earworm
+Scullin, Gao & Fillmore (2021) Bedtime Music, Involuntary Musical Imagery, and Sleep: https://pubmed.ncbi.nlm.nih.gov/34105416/
+Wikipedia: A Literary Nightmare (Mark Twain): https://en.wikipedia.org/wiki/A_Literary_Nightmare]]></itunes:summary>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep110.mp3" length="5342815" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep110.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:34</itunes:duration>
+      <itunes:episode>110</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Why Does Music Give You Goosebumps? Chills, Dopamine, and Three Musical Triggers</title>
+      <description><![CDATA[At one certain spot in a song, your arms suddenly tingle. The feeling is called frisson, and this episode uses three sets of audio examples to see which one gets you. Goosebumps were originally for keeping warm and scaring off enemies. A 2001 study found that stronger chills came with more activity in the brain's reward areas; a 2011 study found that an area linked to anticipation gets busy about 15 seconds before the best moment; and a 2019 drug experiment showed that dopamine really is involved. The three triggers: the leaning note (appoggiatura), the unexpected chord, and the sudden entrance of everything at once. We finish with David Huron's explanation of why a surprise can feel good, and why some people simply don't get much pleasure from music.
+
+References:
+Blood & Zatorre (2001) Intensely pleasurable responses to music, PNAS: https://pubmed.ncbi.nlm.nih.gov/11573015/
+Salimpoor et al. (2011) Dopamine release during anticipation and experience of peak emotion to music, Nature Neuroscience: https://www.doi.org/10.1038/NN.2726
+Ferreri et al. (2019) Dopamine modulates the reward experiences elicited by music, PNAS: https://pubmed.ncbi.nlm.nih.gov/30670642/
+Sloboda (1991) Music Structure and Emotional Response: https://doi.org/10.1177/0305735691192002
+Harrison & Loui (2014) Thrills, chills, frissons, and skin orgasms, Frontiers in Psychology: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00790/full
+Mas-Herrero et al. (2014) Dissociation between Musical and Monetary Reward Responses in Specific Musical Anhedonia: https://www.ub.edu/brainvitge/wp-content/uploads/2014/12/Mas_Current_Biology_2014.pdf
+Little Pi Ep92 (Chinese video): ASMR: https://youtu.be/k12DexQUd44]]></description>
+      <itunes:summary><![CDATA[At one certain spot in a song, your arms suddenly tingle. The feeling is called frisson, and this episode uses three sets of audio examples to see which one gets you. Goosebumps were originally for keeping warm and scaring off enemies. A 2001 study found that stronger chills came with more activity in the brain's reward areas; a 2011 study found that an area linked to anticipation gets busy about 15 seconds before the best moment; and a 2019 drug experiment showed that dopamine really is involved. The three triggers: the leaning note (appoggiatura), the unexpected chord, and the sudden entrance of everything at once. We finish with David Huron's explanation of why a surprise can feel good, and why some people simply don't get much pleasure from music.
+
+References:
+Blood & Zatorre (2001) Intensely pleasurable responses to music, PNAS: https://pubmed.ncbi.nlm.nih.gov/11573015/
+Salimpoor et al. (2011) Dopamine release during anticipation and experience of peak emotion to music, Nature Neuroscience: https://www.doi.org/10.1038/NN.2726
+Ferreri et al. (2019) Dopamine modulates the reward experiences elicited by music, PNAS: https://pubmed.ncbi.nlm.nih.gov/30670642/
+Sloboda (1991) Music Structure and Emotional Response: https://doi.org/10.1177/0305735691192002
+Harrison & Loui (2014) Thrills, chills, frissons, and skin orgasms, Frontiers in Psychology: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00790/full
+Mas-Herrero et al. (2014) Dissociation between Musical and Monetary Reward Responses in Specific Musical Anhedonia: https://www.ub.edu/brainvitge/wp-content/uploads/2014/12/Mas_Current_Biology_2014.pdf
+Little Pi Ep92 (Chinese video): ASMR: https://youtu.be/k12DexQUd44]]></itunes:summary>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep111.mp3" length="6696167" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep111.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:06:58</itunes:duration>
+      <itunes:episode>111</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>How Does a Computer Know What Note You're Singing? Pitch Detection from Autocorrelation and YIN to CREPE</title>
+      <description><![CDATA[Karaoke scoring, tuners, and pitch correction all start by finding the note you're singing. This episode uses real programs to show how a computer listens. Pitch is how wide one cycle of the wave is. Autocorrelation compares the wave with a shifted copy of itself, but two cycles match as well, which leads to the famous octave error. With the same noisy humming, the simplest method guesses wrong about 40% of the time, while pYIN does far better. Then we meet YIN (2002), named after yin and yang; pYIN (2014), which looks for the smoothest path; CREPE (2018), a neural network that learns by itself; and Google's SPICE (2019), which learns without correct answers by only judging how far apart two sounds are.
+
+References:
+de Cheveigné & Kawahara (2002) YIN, a fundamental frequency estimator for speech and music: https://cagnazzo.wp.imt.fr/files/2013/05/2002_JASA_YIN.pdf
+pYIN: https://code.soundsoftware.ac.uk/projects/pyin
+CREPE paper (Kim, Salamon, Li & Bello, 2018): https://arxiv.org/abs/1802.06182
+CREPE source code: https://github.com/marl/crepe
+Google Research: SPICE, self-supervised pitch estimation: https://research.google/blog/spice-self-supervised-pitch-estimation/
+librosa: https://librosa.org/doc/latest/generated/librosa.pyin.html
+Little Pi Ep57 (Chinese video): how Auto-Tune works: https://youtu.be/Hdkx3qgJYLo]]></description>
+      <itunes:summary><![CDATA[Karaoke scoring, tuners, and pitch correction all start by finding the note you're singing. This episode uses real programs to show how a computer listens. Pitch is how wide one cycle of the wave is. Autocorrelation compares the wave with a shifted copy of itself, but two cycles match as well, which leads to the famous octave error. With the same noisy humming, the simplest method guesses wrong about 40% of the time, while pYIN does far better. Then we meet YIN (2002), named after yin and yang; pYIN (2014), which looks for the smoothest path; CREPE (2018), a neural network that learns by itself; and Google's SPICE (2019), which learns without correct answers by only judging how far apart two sounds are.
+
+References:
+de Cheveigné & Kawahara (2002) YIN, a fundamental frequency estimator for speech and music: https://cagnazzo.wp.imt.fr/files/2013/05/2002_JASA_YIN.pdf
+pYIN: https://code.soundsoftware.ac.uk/projects/pyin
+CREPE paper (Kim, Salamon, Li & Bello, 2018): https://arxiv.org/abs/1802.06182
+CREPE source code: https://github.com/marl/crepe
+Google Research: SPICE, self-supervised pitch estimation: https://research.google/blog/spice-self-supervised-pitch-estimation/
+librosa: https://librosa.org/doc/latest/generated/librosa.pyin.html
+Little Pi Ep57 (Chinese video): how Auto-Tune works: https://youtu.be/Hdkx3qgJYLo]]></itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep112.mp3" length="5439363" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep112.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:40</itunes:duration>
+      <itunes:episode>112</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

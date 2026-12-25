@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -3210,6 +3210,107 @@ Song From PI（Chu, Urtasun & Fidler，多倫多大學）：https://www.cs.toron
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:06:48</itunes:duration>
       <itunes:episode>109</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>為什麼一首歌會卡在腦袋裡？耳蟲的科學，還有三招把它趕走｜洗腦歌的祕密</title>
+      <description><![CDATA[洗澡在唱、寫作業也在唱，關都關不掉的歌，叫做耳蟲（Earworm），超過九成的人每星期至少遇到一次。本集用三組示範音來抓蟲。英國團隊調查 3000 人，最常卡在腦中的前三名是 Bad Romance、Can't Get You Out Of My Head、Don't Stop Believin'；洗腦旋律的配方是速度快、形狀好記，再加一點意外。〈小星星〉中間挖空一句，你會不會自己接下去？2005 年的腦部掃描研究發現，熟悉的歌就算沒有聲音，聽覺區還是比較活躍。另外還有馬克·吐溫 1876 年的耳蟲故事、睡前聽純伴奏版反而更容易有耳蟲的實驗，以及趕走它的三招：把整首聽完、嚼口香糖、做一件剛剛好難的事。
+
+參考資料：
+Jakubowski et al. (2017) Dissecting an Earworm（洗腦歌的旋律特徵）：https://durham-repository.worktribe.com/output/1371466
+CBS News：Why certain songs get stuck in your head：https://www.cbsnews.com/news/psychologists-identify-why-certain-songs-get-stuck-in-your-head
+Kraemer et al. (2005) Sound of silence activates auditory cortex, Nature：https://www.nature.com/articles/434158a
+Williamson et al. (2014) Sticky Tunes（大家怎麼對付耳蟲）, PLoS ONE：https://eprints.whiterose.ac.uk/id/eprint/90251
+英國雷丁大學：嚼口香糖與耳蟲：https://archive.reading.ac.uk/news-events/2015/April/pr631000.html
+BPS Research Digest：How to kill an earworm（Hyman 等人的研究）：https://bps.org.uk/research-digest/how-kill-earworm
+Scullin, Gao & Fillmore (2021) Bedtime Music, Involuntary Musical Imagery, and Sleep：https://pubmed.ncbi.nlm.nih.gov/34105416/
+Wikipedia：馬克·吐溫 A Literary Nightmare：https://en.wikipedia.org/wiki/A_Literary_Nightmare]]></description>
+      <itunes:summary><![CDATA[洗澡在唱、寫作業也在唱，關都關不掉的歌，叫做耳蟲（Earworm），超過九成的人每星期至少遇到一次。本集用三組示範音來抓蟲。英國團隊調查 3000 人，最常卡在腦中的前三名是 Bad Romance、Can't Get You Out Of My Head、Don't Stop Believin'；洗腦旋律的配方是速度快、形狀好記，再加一點意外。〈小星星〉中間挖空一句，你會不會自己接下去？2005 年的腦部掃描研究發現，熟悉的歌就算沒有聲音，聽覺區還是比較活躍。另外還有馬克·吐溫 1876 年的耳蟲故事、睡前聽純伴奏版反而更容易有耳蟲的實驗，以及趕走它的三招：把整首聽完、嚼口香糖、做一件剛剛好難的事。
+
+參考資料：
+Jakubowski et al. (2017) Dissecting an Earworm（洗腦歌的旋律特徵）：https://durham-repository.worktribe.com/output/1371466
+CBS News：Why certain songs get stuck in your head：https://www.cbsnews.com/news/psychologists-identify-why-certain-songs-get-stuck-in-your-head
+Kraemer et al. (2005) Sound of silence activates auditory cortex, Nature：https://www.nature.com/articles/434158a
+Williamson et al. (2014) Sticky Tunes（大家怎麼對付耳蟲）, PLoS ONE：https://eprints.whiterose.ac.uk/id/eprint/90251
+英國雷丁大學：嚼口香糖與耳蟲：https://archive.reading.ac.uk/news-events/2015/April/pr631000.html
+BPS Research Digest：How to kill an earworm（Hyman 等人的研究）：https://bps.org.uk/research-digest/how-kill-earworm
+Scullin, Gao & Fillmore (2021) Bedtime Music, Involuntary Musical Imagery, and Sleep：https://pubmed.ncbi.nlm.nih.gov/34105416/
+Wikipedia：馬克·吐溫 A Literary Nightmare：https://en.wikipedia.org/wiki/A_Literary_Nightmare]]></itunes:summary>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep110.mp3" length="5742905" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep110.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:59</itunes:duration>
+      <itunes:episode>110</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>為什麼聽音樂會起雞皮疙瘩？大腦在期待什麼｜三組示範，看看哪一段讓你發麻</title>
+      <description><![CDATA[聽歌聽到某個地方，手臂忽然一陣麻，這種感覺叫 Frisson。本集用三組示範音，看看哪一段會讓你發麻。雞皮疙瘩本來是用來保暖和嚇敵人的；2001 年的研究發現，越發麻，大腦的獎勵區越活躍；2011 年的研究發現，最精彩的地方來之前約 15 秒，跟期待有關的區域就先動起來；2019 年用藥物實驗證實多巴胺真的有參與。音樂裡的三個機關：倚音（先靠在旁邊的音再回家）、意外的和弦、忽然全部進來。最後介紹 David Huron 對「嚇一跳為什麼會舒服」的解釋，以及為什麼有些人聽音樂就是沒有特別的感覺。
+
+參考資料：
+Blood & Zatorre (2001) Intensely pleasurable responses to music, PNAS：https://pubmed.ncbi.nlm.nih.gov/11573015/
+Salimpoor et al. (2011) Dopamine release during anticipation and experience of peak emotion to music, Nature Neuroscience：https://www.doi.org/10.1038/NN.2726
+Ferreri et al. (2019) Dopamine modulates the reward experiences elicited by music, PNAS：https://pubmed.ncbi.nlm.nih.gov/30670642/
+Sloboda (1991) Music Structure and Emotional Response：https://doi.org/10.1177/0305735691192002
+Harrison & Loui (2014) Thrills, chills, frissons, and skin orgasms, Frontiers in Psychology：https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00790/full
+Mas-Herrero et al. (2014) Dissociation between Musical and Monetary Reward Responses in Specific Musical Anhedonia：https://www.ub.edu/brainvitge/wp-content/uploads/2014/12/Mas_Current_Biology_2014.pdf
+小皮第92集：ASMR 為什麼讓頭皮發麻：https://youtu.be/k12DexQUd44]]></description>
+      <itunes:summary><![CDATA[聽歌聽到某個地方，手臂忽然一陣麻，這種感覺叫 Frisson。本集用三組示範音，看看哪一段會讓你發麻。雞皮疙瘩本來是用來保暖和嚇敵人的；2001 年的研究發現，越發麻，大腦的獎勵區越活躍；2011 年的研究發現，最精彩的地方來之前約 15 秒，跟期待有關的區域就先動起來；2019 年用藥物實驗證實多巴胺真的有參與。音樂裡的三個機關：倚音（先靠在旁邊的音再回家）、意外的和弦、忽然全部進來。最後介紹 David Huron 對「嚇一跳為什麼會舒服」的解釋，以及為什麼有些人聽音樂就是沒有特別的感覺。
+
+參考資料：
+Blood & Zatorre (2001) Intensely pleasurable responses to music, PNAS：https://pubmed.ncbi.nlm.nih.gov/11573015/
+Salimpoor et al. (2011) Dopamine release during anticipation and experience of peak emotion to music, Nature Neuroscience：https://www.doi.org/10.1038/NN.2726
+Ferreri et al. (2019) Dopamine modulates the reward experiences elicited by music, PNAS：https://pubmed.ncbi.nlm.nih.gov/30670642/
+Sloboda (1991) Music Structure and Emotional Response：https://doi.org/10.1177/0305735691192002
+Harrison & Loui (2014) Thrills, chills, frissons, and skin orgasms, Frontiers in Psychology：https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00790/full
+Mas-Herrero et al. (2014) Dissociation between Musical and Monetary Reward Responses in Specific Musical Anhedonia：https://www.ub.edu/brainvitge/wp-content/uploads/2014/12/Mas_Current_Biology_2014.pdf
+小皮第92集：ASMR 為什麼讓頭皮發麻：https://youtu.be/k12DexQUd44]]></itunes:summary>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep111.mp3" length="6960420" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep111.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:07:15</itunes:duration>
+      <itunes:episode>111</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>電腦怎麼聽出你唱的是哪個音？從自相關、YIN 到 AI 的 CREPE｜音高偵測 Pitch Detection</title>
+      <description><![CDATA[KTV 評分、調音器、修音軟體，第一步都是找出你唱的是哪個音。本集用真的程式示範電腦怎麼聽。音高就是波形的一圈有多寬；自相關是把波形複製一份、自己跟自己比，但推兩圈也會疊上，於是出現最有名的「八度錯誤」。示範裡同一段有雜訊的哼唱，最簡單的方法大約四成猜錯，換成 pYIN 就聰明多了。接著介紹名字來自陰陽的 YIN（2002）、會找最順的路的 pYIN（2014）、讓神經網路自己學的 CREPE（2018），以及 Google 不需要正確答案、只猜「差多少」的 SPICE（2019）。
+
+參考資料：
+de Cheveigné & Kawahara (2002) YIN, a fundamental frequency estimator for speech and music：https://cagnazzo.wp.imt.fr/files/2013/05/2002_JASA_YIN.pdf
+pYIN（Mauch & Dixon, 2014）：https://code.soundsoftware.ac.uk/projects/pyin
+CREPE（Kim, Salamon, Li & Bello, 2018）論文：https://arxiv.org/abs/1802.06182
+CREPE 開源程式：https://github.com/marl/crepe
+Google Research：SPICE 自監督音高偵測：https://research.google/blog/spice-self-supervised-pitch-estimation/
+librosa（示範音用的 pYIN 工具）：https://librosa.org/doc/latest/generated/librosa.pyin.html
+小皮第57集：Auto-Tune 修音怎麼運作：https://youtu.be/Hdkx3qgJYLo]]></description>
+      <itunes:summary><![CDATA[KTV 評分、調音器、修音軟體，第一步都是找出你唱的是哪個音。本集用真的程式示範電腦怎麼聽。音高就是波形的一圈有多寬；自相關是把波形複製一份、自己跟自己比，但推兩圈也會疊上，於是出現最有名的「八度錯誤」。示範裡同一段有雜訊的哼唱，最簡單的方法大約四成猜錯，換成 pYIN 就聰明多了。接著介紹名字來自陰陽的 YIN（2002）、會找最順的路的 pYIN（2014）、讓神經網路自己學的 CREPE（2018），以及 Google 不需要正確答案、只猜「差多少」的 SPICE（2019）。
+
+參考資料：
+de Cheveigné & Kawahara (2002) YIN, a fundamental frequency estimator for speech and music：https://cagnazzo.wp.imt.fr/files/2013/05/2002_JASA_YIN.pdf
+pYIN（Mauch & Dixon, 2014）：https://code.soundsoftware.ac.uk/projects/pyin
+CREPE（Kim, Salamon, Li & Bello, 2018）論文：https://arxiv.org/abs/1802.06182
+CREPE 開源程式：https://github.com/marl/crepe
+Google Research：SPICE 自監督音高偵測：https://research.google/blog/spice-self-supervised-pitch-estimation/
+librosa（示範音用的 pYIN 工具）：https://librosa.org/doc/latest/generated/librosa.pyin.html
+小皮第57集：Auto-Tune 修音怎麼運作：https://youtu.be/Hdkx3qgJYLo]]></itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep112.mp3" length="5437377" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep112.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:40</itunes:duration>
+      <itunes:episode>112</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
