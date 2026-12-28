@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -3311,6 +3311,37 @@ librosa（示範音用的 pYIN 工具）：https://librosa.org/doc/latest/genera
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:40</itunes:duration>
       <itunes:episode>112</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>為什麼主持人一開口，音樂就自動變小聲？｜Ducking 閃避與 Sidechain 側鏈</title>
+      <description><![CDATA[主持人一開口，背景音樂就自己變小聲，講完又自己回來，這招叫 Ducking（閃避）。本集用真的示範音比較：音樂不讓位和會讓位差多少、放太快為什麼會一直跳、舞曲怎麼故意讓和弦跟著大鼓「呼吸」，以及只挖開人聲那一塊的聰明做法。背後靠的是側鏈（Sidechain）：耳朵聽人聲，手轉音樂。這個點子從 1930 年代好萊塢處理刺耳的「嘶」聲開始，後來到了廣播 DJ 手上，再到法國浩室和 2004 年的〈Call on Me〉。最後聊聊手機的自動閃避，以及為什麼背景音樂別太大聲。
+
+參考資料：
+Ableton：Sidechain Compression Part 1 – Concepts and History：https://www.ableton.com/en/blog/sidechain-compression-part-1/
+Android Developers：Manage audio focus：https://developer.android.com/media/optimize/audio-focus
+VLV：Audibility of Speech on Television Project：https://ips.org.uk/2011/03/vlvs-audibility-of-speech-on-television-project/
+Wikipedia：Call on Me (Eric Prydz song)：https://en.wikipedia.org/wiki/Call_on_Me_(Eric_Prydz_song)
+小皮第30集：壓縮器：https://youtu.be/wxqEKAyVDOU
+小皮第83集：遮蔽效應：https://youtu.be/nqxZpud04ws]]></description>
+      <itunes:summary><![CDATA[主持人一開口，背景音樂就自己變小聲，講完又自己回來，這招叫 Ducking（閃避）。本集用真的示範音比較：音樂不讓位和會讓位差多少、放太快為什麼會一直跳、舞曲怎麼故意讓和弦跟著大鼓「呼吸」，以及只挖開人聲那一塊的聰明做法。背後靠的是側鏈（Sidechain）：耳朵聽人聲，手轉音樂。這個點子從 1930 年代好萊塢處理刺耳的「嘶」聲開始，後來到了廣播 DJ 手上，再到法國浩室和 2004 年的〈Call on Me〉。最後聊聊手機的自動閃避，以及為什麼背景音樂別太大聲。
+
+參考資料：
+Ableton：Sidechain Compression Part 1 – Concepts and History：https://www.ableton.com/en/blog/sidechain-compression-part-1/
+Android Developers：Manage audio focus：https://developer.android.com/media/optimize/audio-focus
+VLV：Audibility of Speech on Television Project：https://ips.org.uk/2011/03/vlvs-audibility-of-speech-on-television-project/
+Wikipedia：Call on Me (Eric Prydz song)：https://en.wikipedia.org/wiki/Call_on_Me_(Eric_Prydz_song)
+小皮第30集：壓縮器：https://youtu.be/wxqEKAyVDOU
+小皮第83集：遮蔽效應：https://youtu.be/nqxZpud04ws]]></itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep113.mp3" length="5105517" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep113.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:19</itunes:duration>
+      <itunes:episode>113</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

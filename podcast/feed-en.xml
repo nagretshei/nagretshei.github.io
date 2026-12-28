@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -3311,6 +3311,21 @@ Little Pi Ep57 (Chinese video): how Auto-Tune works: https://youtu.be/Hdkx3qgJYL
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:40</itunes:duration>
       <itunes:episode>112</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Why Does the Music Get Quieter When the Host Starts Talking? Ducking and Sidechain Compression</title>
+      <description><![CDATA[The host starts talking and the music politely steps back. That's ducking. With real audio examples, this episode compares music that makes room with music that doesn't, shows what goes wrong when it comes back too fast, how dance music makes chords breathe with the kick drum, and a smarter way that only carves out the part the voice needs. The secret is the sidechain: the ears listen to the voice, the hand turns the music. The idea started with harsh S sounds in 1930s Hollywood, moved on to radio DJs, and then to French house and Call on Me (2004). We finish with how your phone ducks, and why background music shouldn't be too loud. The spoken example is in Chinese.]]></description>
+      <itunes:summary><![CDATA[The host starts talking and the music politely steps back. That's ducking. With real audio examples, this episode compares music that makes room with music that doesn't, shows what goes wrong when it comes back too fast, how dance music makes chords breathe with the kick drum, and a smarter way that only carves out the part the voice needs. The secret is the sidechain: the ears listen to the voice, the hand turns the music. The idea started with harsh S sounds in 1930s Hollywood, moved on to radio DJs, and then to French house and Call on Me (2004). We finish with how your phone ducks, and why background music shouldn't be too loud. The spoken example is in Chinese.]]></itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep113.mp3" length="4358103" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep113.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:32</itunes:duration>
+      <itunes:episode>113</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
