@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -3342,6 +3342,39 @@ Wikipedia：Call on Me (Eric Prydz song)：https://en.wikipedia.org/wiki/Call_on
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:19</itunes:duration>
       <itunes:episode>113</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>影片開 1.5 倍速，聲音為什麼不會變花栗鼠？｜時間伸縮 Time Stretching</title>
+      <description><![CDATA[影片開到 1.5 倍速，講話變快了，聲音卻沒有變尖，這是怎麼做到的？本集用真的示範音比較：直接放快會把每一圈振動壓扁，所以變成花栗鼠；時間伸縮則是把聲音切成約 0.03 秒的小片，剪掉幾片再接起來，音高就不會變。難的是怎麼接：WSOLA 會先找形狀最像的地方再疊，Chrome 瀏覽器的程式碼裡就有它。還有 1958 年花栗鼠唱片的錄音祕密、1954 年用旋轉磁頭「剪磁帶」的機器、放慢時鼓聲為什麼會變糊、被拉成 24 小時的貝多芬第九號，以及 UCLA 研究開多快還聽得懂。
+
+參考資料：
+YouTube Blog：觀眾怎麼用播放速度：https://blog.youtube/inside-youtube/youtube-watch-video-playback-speeds-trends
+Chromium 原始碼：audio_renderer_algorithm（WSOLA）：https://chromium.googlesource.com/chromium/src/+/77.0.3865.120/media/filters/audio_renderer_algorithm.h
+UCLA：Learning while speed-watching class videos：https://newsroom.ucla.edu/releases/learning-while-speed-watching-class-videos
+Hearing Health Matters：Time-Compressed Speech（Fairbanks 1954）：https://hearinghealthmatters.org/pathways/2017/time-compressed-speech/
+Wikipedia：The Chipmunk Song：https://en.wikipedia.org/wiki/The_Chipmunk_Song_(Christmas_Don%27t_Be_Late)
+Wikipedia：9 Beet Stretch：https://en.wikipedia.org/wiki/9_Beet_Stretch
+小皮第97集：粒子合成：https://youtu.be/xTsS3279FjE]]></description>
+      <itunes:summary><![CDATA[影片開到 1.5 倍速，講話變快了，聲音卻沒有變尖，這是怎麼做到的？本集用真的示範音比較：直接放快會把每一圈振動壓扁，所以變成花栗鼠；時間伸縮則是把聲音切成約 0.03 秒的小片，剪掉幾片再接起來，音高就不會變。難的是怎麼接：WSOLA 會先找形狀最像的地方再疊，Chrome 瀏覽器的程式碼裡就有它。還有 1958 年花栗鼠唱片的錄音祕密、1954 年用旋轉磁頭「剪磁帶」的機器、放慢時鼓聲為什麼會變糊、被拉成 24 小時的貝多芬第九號，以及 UCLA 研究開多快還聽得懂。
+
+參考資料：
+YouTube Blog：觀眾怎麼用播放速度：https://blog.youtube/inside-youtube/youtube-watch-video-playback-speeds-trends
+Chromium 原始碼：audio_renderer_algorithm（WSOLA）：https://chromium.googlesource.com/chromium/src/+/77.0.3865.120/media/filters/audio_renderer_algorithm.h
+UCLA：Learning while speed-watching class videos：https://newsroom.ucla.edu/releases/learning-while-speed-watching-class-videos
+Hearing Health Matters：Time-Compressed Speech（Fairbanks 1954）：https://hearinghealthmatters.org/pathways/2017/time-compressed-speech/
+Wikipedia：The Chipmunk Song：https://en.wikipedia.org/wiki/The_Chipmunk_Song_(Christmas_Don%27t_Be_Late)
+Wikipedia：9 Beet Stretch：https://en.wikipedia.org/wiki/9_Beet_Stretch
+小皮第97集：粒子合成：https://youtu.be/xTsS3279FjE]]></itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep114.mp3" length="4685050" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep114.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:53</itunes:duration>
+      <itunes:episode>114</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
