@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -3341,6 +3341,21 @@ Little Pi Ep57 (Chinese video): how Auto-Tune works: https://youtu.be/Hdkx3qgJYL
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:20</itunes:duration>
       <itunes:episode>114</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Why Do the Neighbors Shout Happy New Year Before You? Sound Delay and Latency Explained</title>
+      <description><![CDATA[It's the New Year countdown, and the neighbors are already cheering while your TV is still at three. Why? Because sound can be late. With audio examples, this episode compares three homes following a clock, a TV and a live stream, a crowd spread over three hundred meters, playback with and without a buffer, and two people clapping together over a delayed connection. We also visit Big Ben, where an old analogue radio beats the real bell, and look at measurements from the 2026 Super Bowl, where online streams ran 48 to 62 seconds behind the stadium. Plus: how to count down on time tonight. The spoken examples are in Chinese.]]></description>
+      <itunes:summary><![CDATA[It's the New Year countdown, and the neighbors are already cheering while your TV is still at three. Why? Because sound can be late. With audio examples, this episode compares three homes following a clock, a TV and a live stream, a crowd spread over three hundred meters, playback with and without a buffer, and two people clapping together over a delayed connection. We also visit Big Ben, where an old analogue radio beats the real bell, and look at measurements from the 2026 Super Bowl, where online streams ran 48 to 62 seconds behind the stadium. Plus: how to count down on time tonight. The spoken examples are in Chinese.]]></itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep115.mp3" length="4175873" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep115.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:21</itunes:duration>
+      <itunes:episode>115</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -3375,6 +3375,37 @@ Wikipedia：9 Beet Stretch：https://en.wikipedia.org/wiki/9_Beet_Stretch
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:53</itunes:duration>
       <itunes:episode>114</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>跨年倒數，為什麼隔壁總是比你先喊？｜聲音的延遲 Latency</title>
+      <description><![CDATA[跨年倒數，為什麼隔壁總是比你先喊？因為聲音會遲到。本集用示範音帶你聽：三戶人家看時鐘、電視、網路直播，倒數差多少；幾萬人散在三百公尺裡，為什麼怎麼喊都不齊；播放器為什麼要先存一點再播（緩衝）；還有兩個人隔著網路拍手，為什麼會越拍越慢。也聊聊站在倫敦大笨鐘下，老式收音機竟然比真正的鐘聲先響，以及 2026 年美國超級盃實測：網路串流比現場慢了 48 到 62 秒。最後教你今晚怎麼準時喊新年快樂。
+
+參考資料：
+The Spectator：Why does Big Ben bong on the radio before it does in real life?：https://spectator.com/article/why-does-big-ben-bong-on-the-radio-before-it-does-in-real-life/
+Wikipedia：Greenwich Time Signal（數位廣播的延遲）：https://en.wikipedia.org/wiki/Greenwich_Time_Signal
+TV Technology：2026 超級盃各平台延遲（Stats Perform）：https://www.tvtechnology.com/platform/study-ota-broadcasts-offered-lowest-latency-of-super-bowl-lx-feeds
+YouTube 說明：瞭解直播延遲：https://support.google.com/youtube/answer/7444635
+Chafe & Gurevich 2004：網路延遲與合奏速度（AES）：https://ccrma.stanford.edu/~cc/vox/aesFinal.pdf
+小皮第77集：演唱會 vs 耳機：https://youtu.be/O93HPL4dZsg]]></description>
+      <itunes:summary><![CDATA[跨年倒數，為什麼隔壁總是比你先喊？因為聲音會遲到。本集用示範音帶你聽：三戶人家看時鐘、電視、網路直播，倒數差多少；幾萬人散在三百公尺裡，為什麼怎麼喊都不齊；播放器為什麼要先存一點再播（緩衝）；還有兩個人隔著網路拍手，為什麼會越拍越慢。也聊聊站在倫敦大笨鐘下，老式收音機竟然比真正的鐘聲先響，以及 2026 年美國超級盃實測：網路串流比現場慢了 48 到 62 秒。最後教你今晚怎麼準時喊新年快樂。
+
+參考資料：
+The Spectator：Why does Big Ben bong on the radio before it does in real life?：https://spectator.com/article/why-does-big-ben-bong-on-the-radio-before-it-does-in-real-life/
+Wikipedia：Greenwich Time Signal（數位廣播的延遲）：https://en.wikipedia.org/wiki/Greenwich_Time_Signal
+TV Technology：2026 超級盃各平台延遲（Stats Perform）：https://www.tvtechnology.com/platform/study-ota-broadcasts-offered-lowest-latency-of-super-bowl-lx-feeds
+YouTube 說明：瞭解直播延遲：https://support.google.com/youtube/answer/7444635
+Chafe & Gurevich 2004：網路延遲與合奏速度（AES）：https://ccrma.stanford.edu/~cc/vox/aesFinal.pdf
+小皮第77集：演唱會 vs 耳機：https://youtu.be/O93HPL4dZsg]]></itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep115.mp3" length="4532495" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep115.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:43</itunes:duration>
+      <itunes:episode>115</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
