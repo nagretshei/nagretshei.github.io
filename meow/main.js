@@ -27,15 +27,16 @@ const toy = { x: 700, y: 420, vx: 0, vy: 0, speed: 0, still: 0, kind: 'wand', ac
 let pet = 0, purrRate = 0, notes = [], floats = [], ticks = [], hearts = [], camOn = false, handLost = 9, held = null, heldN = 0, handPts = null, lastPitch = 0, cutoff = 14000, panV = 0, lastMew = 0;
 
 // ───────── 版面 ─────────
+const tall = () => innerWidth < innerHeight * 0.8; // 手機直拿：貓放大，畫框和鏡子上下排
 function resize() {
   const d = Math.min(2, devicePixelRatio || 1), vw = innerWidth, vh = innerHeight; cv.width = vw * d; cv.height = vh * d;
-  W = Math.max(860, Math.min(1500, 720 * vw / vh)); scale = vw / W; H = vh / scale;
-  const cardH = ($('card').offsetHeight || 120) / scale; topY = ($('top').offsetHeight + 24) / scale; floorY = Math.max(H * 0.5, H - cardH - 62 / Math.min(1, scale) * 0.75); cv._d = d;
+  W = tall() ? 640 : Math.max(860, Math.min(1500, 720 * vw / vh)); scale = vw / W; H = vh / scale;
+  const cardH = (vh - 14 - $('card').getBoundingClientRect().top) / scale; topY = ($('top').offsetHeight + 24) / scale; floorY = Math.max(H * 0.5, H - cardH - 62 / Math.min(1, scale) * 0.75); cv._d = d;
 }
 addEventListener('resize', resize);
 addEventListener('pointermove', e => { if (e.target !== cv && ptr.src !== 'mouse') return; ptr.src = 'mouse'; ptr.x = e.clientX / scale; ptr.y = e.clientY / scale; ptr.seen = true; });
 cv.addEventListener('pointerdown', e => { ptr.src = 'mouse'; ptr.x = e.clientX / scale; ptr.y = e.clientY / scale; ptr.seen = true; });
-const padX = i => { const m = 130, w = (W - 2 * m) / 8; return m + w * (i + 0.5); };
+const padX = i => { const m = tall() ? 40 : 130, w = (W - 2 * m) / 8; return m + w * (i + 0.5); };
 
 function setRoom(r) {
   room = r; stats = freshStats(); won = false; pads = Array(8).fill(0); pet = 0; notes = []; floats = []; cat.x = W / 2; cat.y = 0; cat.vx = 0; cat.go('sit');
@@ -170,7 +171,7 @@ function drawRoom() {
   for (let i = 1; i < 6; i++) { const y = ft + i * i * 11; c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); }
   if (room.id !== 'beat') { c.fillStyle = '#C99A35'; c.beginPath(); c.ellipse(W / 2, floorY + 8, Math.min(W * 0.4, 520), 44, 0, 0, 7); c.fill(); c.strokeStyle = '#E9C979'; c.lineWidth = 5; c.beginPath(); c.ellipse(W / 2, floorY + 8, Math.min(W * 0.4, 520) - 24, 34, 0, 0, 7); c.stroke(); }
 }
-const FR = () => { const w = Math.min(500, W * 0.47), h = Math.min(188, floorY - topY - 190); return { x: W * 0.5 - w * 0.62, y: topY, w, h: Math.max(110, h) }; };
+const FR = () => { if (tall()) return { x: 34, y: topY, w: W - 68, h: Math.max(110, Math.min(200, (floorY - topY) * 0.3)) }; const w = Math.min(500, W * 0.47), h = Math.min(188, floorY - topY - 190); return { x: W * 0.5 - w * 0.62, y: topY, w, h: Math.max(110, h) }; };
 function drawFrame() {
   const f = FR(); c.fillStyle = '#A9713A'; rr(f.x - 14, f.y - 14, f.w + 28, f.h + 28, 8); c.fill(); c.fillStyle = '#7F4F26'; rr(f.x - 5, f.y - 5, f.w + 10, f.h + 10, 4); c.fill(); c.fillStyle = '#10232A'; c.fillRect(f.x, f.y, f.w, f.h);
   c.save(); c.beginPath(); c.rect(f.x, f.y, f.w, f.h); c.clip(); const id = room.id, mid = f.y + f.h * 0.56, pad = 16, hi = '#F2C84B', lo = '#7FC4B4'; let cap = '現在的聲音';
@@ -192,14 +193,14 @@ function drawFrame() {
 }
 drawFrame.ph = 0;
 function drawMirror() { // 鏡子 = 鏡頭；沒開鏡頭就是夜晚的窗
-  const f = FR(), r = Math.min(92, f.h / 2 + 6), x = Math.min(W - r - 40, f.x + f.w + 70 + r), y = f.y + f.h / 2; c.fillStyle = '#D9A441'; c.beginPath(); c.arc(x, y, r + 10, 0, 7); c.fill(); c.save(); c.beginPath(); c.arc(x, y, r, 0, 7); c.clip();
+  const f = FR(), t = tall(), r = t ? Math.min(104, (floorY - f.y - f.h) * 0.24) : Math.min(92, f.h / 2 + 6), x = t ? W - r - 44 : Math.min(W - r - 40, f.x + f.w + 70 + r), y = t ? f.y + f.h + r + 44 : f.y + f.h / 2; c.fillStyle = '#D9A441'; c.beginPath(); c.arc(x, y, r + 10, 0, 7); c.fill(); c.save(); c.beginPath(); c.arc(x, y, r, 0, 7); c.clip();
   if (camOn && video.videoWidth) {
     const h = r * 2, w = h * video.videoWidth / video.videoHeight; c.save(); c.translate(x, y); c.scale(-1, 1); c.drawImage(video, -w / 2, -h / 2, w, h); if (handPts) { c.fillStyle = '#F2C84B'; for (const p of handPts) { c.beginPath(); c.arc((p.x - 0.5) * w, (p.y - 0.5) * h, 3, 0, 7); c.fill(); } } c.restore();
     if (!handPts) { c.fillStyle = 'rgba(18,41,47,.75)'; c.fillRect(x - r, y + r * 0.3, r * 2, 34); txt('找不到手', x, y + r * 0.3 + 23, 17, '#FBF1DD', 'center'); }
   } else { c.fillStyle = '#152A4A'; c.fillRect(x - r, y - r, r * 2, r * 2); c.fillStyle = '#F7E7B0'; c.beginPath(); c.arc(x + 28, y - 28, 20, 0, 7); c.fill(); c.fillStyle = '#152A4A'; c.beginPath(); c.arc(x + 19, y - 33, 18, 0, 7); c.fill(); c.fillStyle = '#0C1A30'; [[-90, 40, 40], [-46, 66, 32], [-10, 30, 38], [32, 54, 30], [64, 36, 40]].forEach(([a, h, w]) => c.fillRect(x + a, y + r - h, w, h)); c.fillStyle = '#F2C84B'; [[-34, 50], [-24, 34], [42, 40], [-76, 22], [74, 20]].forEach(([a, h]) => c.fillRect(x + a, y + r - h, 6, 8)); }
   c.restore();
 }
-function drawPads() { if (room.id !== 'beat') return; const w = (W - 260) / 8; for (let i = 0; i < 8; i++) { const p = PADS[pads[i]], x = padX(i), on = i === playPad; c.fillStyle = p ? p.col : '#8A6A58'; c.beginPath(); c.ellipse(x, floorY + 8, w * 0.45, on ? 27 : 23, 0, 0, 7); c.fill(); if (on) { c.strokeStyle = '#FBF1DD'; c.lineWidth = 5; c.stroke(); } txt(p ? p.n : i + 1, x, floorY + 16, 22, p ? '#2B1D22' : '#D9C4B2', 'center'); } }
+function drawPads() { if (room.id !== 'beat') return; const w = padX(1) - padX(0); for (let i = 0; i < 8; i++) { const p = PADS[pads[i]], x = padX(i), on = i === playPad; c.fillStyle = p ? p.col : '#8A6A58'; c.beginPath(); c.ellipse(x, floorY + 8, w * 0.45, on ? 27 : 23, 0, 0, 7); c.fill(); if (on) { c.strokeStyle = '#FBF1DD'; c.lineWidth = 5; c.stroke(); } txt(p ? p.n : i + 1, x, floorY + 16, 22, p ? '#2B1D22' : '#D9C4B2', 'center'); } }
 function drawToy() {
   if (!toy.active) return; const x = toy.x, y = toy.y;
   if (tool === 'wand') {
