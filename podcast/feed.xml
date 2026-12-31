@@ -7,7 +7,7 @@
     <link>https://zoelin.me/podcast.html</link>
     <atom:link href="https://zoelin.me/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>zh-tw</language>
-    <copyright>&#169; 2026 Zoe (Yi-Cheng) Lin</copyright>
+    <copyright>&#169; 2027 Zoe (Yi-Cheng) Lin</copyright>
     <description><![CDATA[讓 AI 吉祥物「小皮」帶你快速認識電聲音樂的世界！
 
 從作曲家、作品與聲音工具，到音樂科技、研討會與最新趨勢，小皮每集用約 2～3 分鐘的中文口白，帶你掌握一個值得知道的主題。
@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -3406,6 +3406,39 @@ Chafe & Gurevich 2004：網路延遲與合奏速度（AES）：https://ccrma.sta
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:43</itunes:duration>
       <itunes:episode>115</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>沒有人指揮，掌聲為什麼會自己變整齊？｜維也納新年音樂會與同步 Synchronization</title>
+      <description><![CDATA[維也納新年音樂會的最後，全場會跟著〈拉德茨基進行曲〉一起拍手。可是表演結束後沒有人指揮，掌聲有時也會自己變整齊，為什麼？本集用示範音帶你聽 70 個模擬觀眾，怎麼從亂變整齊、再散掉。2000 年登上《Nature》的研究發現，大家要先放慢一半，才對得齊；可是一整齊，平均反而變小聲，觀眾想更大聲就加快，結果又亂了。也聊聊放在會晃動板子上的節拍器、惠更斯 1665 年發現的兩個時鐘、東南亞一起閃的螢火蟲，以及鼓掌為什麼會傳染。
+
+參考資料：
+Néda 等人 2000：The sound of many hands clapping（Nature）：https://www.nature.com/articles/35002660
+Néda 等人 2000：Physics of the rhythmic applause（錄音與實驗細節）：https://arxiv.org/abs/cond-mat/0006423
+Mann 等人 2013：The dynamics of audience applause：https://pmc.ncbi.nlm.nih.gov/articles/PMC4043176/
+Pantaleone 2002：Synchronization of metronomes：https://doi.org/10.1119/1.1501118
+Physics World：The secret of the synchronized pendulums（惠更斯的時鐘）：https://physicsworld.com/a/the-secret-of-the-synchronized-pendulums/
+Wikipedia：Vienna New Year's Concert：https://en.wikipedia.org/wiki/Vienna_New_Year's_Concert
+小皮第108集：律動 Groove：https://youtu.be/UD8JbcicHAo]]></description>
+      <itunes:summary><![CDATA[維也納新年音樂會的最後，全場會跟著〈拉德茨基進行曲〉一起拍手。可是表演結束後沒有人指揮，掌聲有時也會自己變整齊，為什麼？本集用示範音帶你聽 70 個模擬觀眾，怎麼從亂變整齊、再散掉。2000 年登上《Nature》的研究發現，大家要先放慢一半，才對得齊；可是一整齊，平均反而變小聲，觀眾想更大聲就加快，結果又亂了。也聊聊放在會晃動板子上的節拍器、惠更斯 1665 年發現的兩個時鐘、東南亞一起閃的螢火蟲，以及鼓掌為什麼會傳染。
+
+參考資料：
+Néda 等人 2000：The sound of many hands clapping（Nature）：https://www.nature.com/articles/35002660
+Néda 等人 2000：Physics of the rhythmic applause（錄音與實驗細節）：https://arxiv.org/abs/cond-mat/0006423
+Mann 等人 2013：The dynamics of audience applause：https://pmc.ncbi.nlm.nih.gov/articles/PMC4043176/
+Pantaleone 2002：Synchronization of metronomes：https://doi.org/10.1119/1.1501118
+Physics World：The secret of the synchronized pendulums（惠更斯的時鐘）：https://physicsworld.com/a/the-secret-of-the-synchronized-pendulums/
+Wikipedia：Vienna New Year's Concert：https://en.wikipedia.org/wiki/Vienna_New_Year's_Concert
+小皮第108集：律動 Groove：https://youtu.be/UD8JbcicHAo]]></itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep116.mp3" length="4988906" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep116.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:05:12</itunes:duration>
+      <itunes:episode>116</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

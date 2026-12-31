@@ -7,7 +7,7 @@
     <link>https://zoelin.me/podcast.html</link>
     <atom:link href="https://zoelin.me/podcast/feed-en.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <copyright>&#169; 2026 Zoe (Yi-Cheng) Lin</copyright>
+    <copyright>&#169; 2027 Zoe (Yi-Cheng) Lin</copyright>
     <description><![CDATA[Let AI mascot Little Pi give you a fast introduction to the world of electroacoustic music!
 
 From composers, works, and sound tools to music technology, conferences, and the latest trends, Little Pi delivers one topic worth knowing in about 2-3 minutes of English narration per episode.
@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -3356,6 +3356,39 @@ Little Pi Ep57 (Chinese video): how Auto-Tune works: https://youtu.be/Hdkx3qgJYL
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:21</itunes:duration>
       <itunes:episode>115</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Why Does Applause Fall into Step with No Conductor? The Vienna New Year's Concert and Synchronization</title>
+      <description><![CDATA[At the end of the Vienna New Year's Concert, the whole hall claps along to the Radetzky March. But after a show, with nobody conducting, applause sometimes falls into step all by itself. Why? With audio examples, this episode lets you hear seventy simulated listeners go from messy to together and back again. A study published in Nature in 2000 found that people first have to slow down to about half the speed. But once they are together, the hall gets quieter on average, so they speed up to get louder, and it all falls apart. We also meet metronomes on a moving board, the two clocks Huygens noticed in 1665, fireflies that flash together in Southeast Asia, and an experiment showing that clapping is contagious.
+
+References:
+Néda 等人 2000：The sound of many hands clapping（Nature）: https://www.nature.com/articles/35002660
+Néda 等人 2000：Physics of the rhythmic applause（錄音與實驗細節）: https://arxiv.org/abs/cond-mat/0006423
+Mann 等人 2013：The dynamics of audience applause: https://pmc.ncbi.nlm.nih.gov/articles/PMC4043176/
+Pantaleone 2002：Synchronization of metronomes: https://doi.org/10.1119/1.1501118
+Physics World：The secret of the synchronized pendulums（惠更斯的時鐘）: https://physicsworld.com/a/the-secret-of-the-synchronized-pendulums/
+Wikipedia：Vienna New Year's Concert: https://en.wikipedia.org/wiki/Vienna_New_Year's_Concert
+小皮第108集：律動 Groove: https://youtu.be/UD8JbcicHAo]]></description>
+      <itunes:summary><![CDATA[At the end of the Vienna New Year's Concert, the whole hall claps along to the Radetzky March. But after a show, with nobody conducting, applause sometimes falls into step all by itself. Why? With audio examples, this episode lets you hear seventy simulated listeners go from messy to together and back again. A study published in Nature in 2000 found that people first have to slow down to about half the speed. But once they are together, the hall gets quieter on average, so they speed up to get louder, and it all falls apart. We also meet metronomes on a moving board, the two clocks Huygens noticed in 1665, fireflies that flash together in Southeast Asia, and an experiment showing that clapping is contagious.
+
+References:
+Néda 等人 2000：The sound of many hands clapping（Nature）: https://www.nature.com/articles/35002660
+Néda 等人 2000：Physics of the rhythmic applause（錄音與實驗細節）: https://arxiv.org/abs/cond-mat/0006423
+Mann 等人 2013：The dynamics of audience applause: https://pmc.ncbi.nlm.nih.gov/articles/PMC4043176/
+Pantaleone 2002：Synchronization of metronomes: https://doi.org/10.1119/1.1501118
+Physics World：The secret of the synchronized pendulums（惠更斯的時鐘）: https://physicsworld.com/a/the-secret-of-the-synchronized-pendulums/
+Wikipedia：Vienna New Year's Concert: https://en.wikipedia.org/wiki/Vienna_New_Year's_Concert
+小皮第108集：律動 Groove: https://youtu.be/UD8JbcicHAo]]></itunes:summary>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep116.mp3" length="4487252" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep116.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:40</itunes:duration>
+      <itunes:episode>116</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
