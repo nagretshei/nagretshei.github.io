@@ -135,10 +135,10 @@ function openShelf(){const wrap=el("div");const draw=()=>{wrap.innerHTML="";if(!
 
 // ===== 進入關卡 =====
 function enter(lv){endParty();stop();fails=0;if(ac)hush();sky=[];flies=[];L=lv;D=draft(lv);if(L.train)D.cars=D.cars.filter(findItem);persist();page=0;len=2;metro=!!lv.beat;$("#mapview").hidden=true;$("#play-view").hidden=false;$("#title").textContent=lv.title;$("#name").value=D.name;
-  const show=(id,v)=>$(id).hidden=!v;show("#lens",lv.lens);show("#scale",!lv.train&&lv.scales.length>1);show("#tap",lv.tap);show("#clap",lv.tap);show("#compare",lv.compare);show("#source",lv.need);show("#borrow",lv.lock);show("#copy",lv.copy);show("#keep",lv.save);show("#beat",!lv.poly);show("#grid",!lv.train);show("#notes",!lv.train);show("#train",lv.train);show("#blocks",lv.lane);
+  const show=(id,v)=>$(id).hidden=!v;show("#lens",lv.lens);show("#scale",!lv.train&&lv.scales.length>1);show("#tap",lv.tap);show("#clap",lv.tap);show("#compare",lv.compare);show("#source",lv.need);show("#borrow",lv.lock);show("#copy",lv.copy);show("#keep",lv.save);show("#beat",!lv.poly);show("#auto",lv.train);show("#grid",!lv.train);show("#notes",!lv.train);show("#train",lv.train);show("#blocks",lv.lane);
   $("#hint").textContent=lv.train?"點下面的作品，把它放進車廂":lv.poly?"同一格可以疊好幾隻精靈":lv.lane?"把和弦積木拖到旋律下面":"點格子放進音符精靈";
   segs();refresh();scrollTo(0,0);if(!S.done[lv.id])intro();if(innerHeight<480&&innerWidth>innerHeight)toast("把手機轉成直的，比較好玩")}
-function refresh(){if(L.train)drawTrain();else{fillSource();build()}goals();$("#beat").setAttribute("aria-pressed",metro)}
+function refresh(){if(L.train)drawTrain();else{fillSource();build()}goals();$("#beat").setAttribute("aria-pressed",metro);$("#auto").setAttribute("aria-pressed",S.auto!==false)}
 function seg(id,items,get,set){const box=$(id);box.innerHTML="";for(const[k,h,lab]of items){const b=el("button");b.innerHTML=h;b.dataset.k=k;if(lab){b.title=lab;b.setAttribute("aria-label",lab)}b.setAttribute("aria-pressed",String(get())===String(k));b.onclick=()=>{set(k);segs()};box.append(b)}}
 function segs(){seg("#timbre",Object.entries(TIMBRES),()=>S.timbre,k=>{S.timbre=k;persist();if(!run)hear(64)});seg("#speed",Object.entries(SPEEDS).map(([k,v])=>[k,v[0]]),()=>S.speed,k=>{S.speed=k;persist()});
   if(L.lens){seg("#lens",L.lens.map(l=>[l,noteIcon(l),LEN_NAME[l]]),()=>len,k=>{len=+k});$("#grid").classList.toggle("half",len===1)}else $("#grid").classList.remove("half");
@@ -237,7 +237,7 @@ function voice(ctx,out,t,m,timbre,beats=1,d=.58){const f=freq(m),k=Math.max(.55,
   if(timbre==="wood"){const hit=(t,g)=>{tone(ctx,out,t,f,.75*g,.45);tone(ctx,out,t,f*3.98,.2*g,.12);tone(ctx,out,t,f*9.1,.07*g,.04)};hit(t,1);if(beats>1)for(let x=.12;x<beats*d-.1;x+=.095)hit(t+x,.42)}
   else if(timbre==="bubble"){const o=tone(ctx,out,t,f,.7,.5*k*(beats>1?1.6:1),"sine",.012);o.frequency.setValueAtTime(f*.55,t);o.frequency.exponentialRampToValueAtTime(f,t+.07);tone(ctx,out,t+.06,f*2,.12,.25*k)}
   else{tone(ctx,out,t,f,.5,1.5*k);tone(ctx,out,t,f*2,.28,1.1*k);tone(ctx,out,t,f*4,.13,.6);tone(ctx,out,t,f*6.27,.05,.18)}}
-function pad(ctx,out,t,m,dur,g=1){tone(ctx,out,t,freq(m),(m<54?.34:.13)*g,dur,"triangle",.012);if(m<54)tone(ctx,out,t,freq(m+12),.1*g,dur*.7)}
+function pad(ctx,out,t,m,dur,g=1){tone(ctx,out,t,freq(m),(m<54?.6:.27)*g,dur,"triangle",.012);if(m<54)tone(ctx,out,t,freq(m+12),.2*g,dur*.7)}
 function click(ctx,out,t,strong){if(strong){const o=tone(ctx,out,t,170,.75,.2);o.frequency.exponentialRampToValueAtTime(62,t+.1);tone(ctx,out,t,1050,.16,.05)}else tone(ctx,out,t,780,.2,.05,"triangle")}
 function audio(){if(!ac){try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}ac=new(window.AudioContext||window.webkitAudioContext)();bus=chain(ac)}if(ac.state!=="running")ac.resume();return ac}
 for(const t of["pointerup","touchend","click"])addEventListener(t,()=>{if(ac&&ac.state!=="running")ac.resume()},true);
@@ -251,7 +251,11 @@ function sound(ctx,out,t,at,d,timbre,drum){const{s,k}=at,m=s.meter,notes=s.notes
 // ===== 播放 =====
 let run=null,queue=[],timer=0,tapping=null;
 const beatDur=()=>60/SPEEDS[S.speed][1]*(L&&L.slow||1);
-const curParts=()=>L.train?D.cars.map(id=>findItem(id).song):[song()];
+const hasChords=s=>s.chords.some(x=>x!==null);
+// 只有旋律的段落，自動挑每小節最合的和弦（最後用 V7 回家）；不會改到寶盒裡的作品
+function autoChords(s){const B=s.meter*2,out=[];for(let b=0;b<s.bars;b++){const ns=s.notes.filter(n=>n.s>=b*B&&n.s<(b+1)*B),end=b===s.bars-1,pre=b===s.bars-2;let best=0,top=-1;
+    for(const i of pre?[3,1,0]:[0,1,2]){const c=chordOf(s,i),pcs=[c.b,...c.v].map(m=>m%12);let v=(b===0||end)&&i===0?3:0;if(pre&&i===3)v+=2;for(const n of ns)if(pcs.includes(SCALES[s.scale][n.r]%12))v+=n.l+(n.s%B===0?2:0);if(v>top){top=v;best=i}}out.push(best,"-")}return{...s,chords:out}}
+const curParts=()=>L.train?D.cars.map(id=>findItem(id).song).map(s=>S.auto===false||hasChords(s)||s.meter!==4?s:autoChords(s)):[song()];
 function start(o={}){audio();hush();run={g:0,t:ac.currentTime+.14,parts:o.parts,quiet:o.quiet,once:o.once,passes:0};queue=[];sky=[];
   if(o.count)for(let i=0;i<o.count;i++){click(ac,bus,run.t,i===0);queue.push({t:run.t,count:o.count-i});run.t+=beatDur()}
   if(!o.quiet){$("#play").textContent="■ 停止";$("#play").classList.add("on");$("#hint").style.opacity=0;$("#toast").classList.remove("show")}timer=setInterval(tick,25);tick()}
@@ -319,6 +323,7 @@ $("#clap").onclick=async()=>{if(!canTap())return;stop();audio();const tok=micTok
 
 // ===== 其他按鈕 =====
 $("#home").onclick=showMap;$("#help").onclick=()=>{stop();intro()};$("#name").oninput=e=>{D.name=e.target.value;persist()};
+$("#auto").onclick=()=>{S.auto=S.auto===false;persist();$("#auto").setAttribute("aria-pressed",S.auto);toast(S.auto?"只有旋律的段落會自動配上和弦":"照原本存的樣子播放")};
 $("#beat").onclick=()=>{metro=!metro;$("#beat").setAttribute("aria-pressed",metro)};
 $("#hang").onclick=()=>{stop();strum(3);event("hang")};$("#solve").onclick=()=>{stop();strum(3);strum(0,.9);setTimeout(()=>L&&L.compare&&event("solve"),900)};
 $("#clear").onclick=()=>{if(isEmpty())return;const lv=L,old=clone(D);stop();if(L.train)D.cars=[];else{D.notes=D.notes.filter(n=>L.lock&&n.s<L.lock*8);D.chords=D.chords.map(()=>null)}changed();refresh();toast("清空了",()=>{S.drafts[lv.id]=old;persist();if(L===lv){D=old;refresh()}})};
