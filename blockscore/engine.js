@@ -76,7 +76,10 @@ const CELL=32,stepDur=s=>60/s.bpm/4;
 const BY=new WeakMap();const byStep=ns=>{let m=BY.get(ns);if(!m){m=Array.from({length:64},()=>[]);ns.forEach(n=>m[n.s]&&m[n.s].push(n));BY.set(ns,m)}return m};
 const audible=(s,t)=>{const m=s.mix[t],solo=TRACKS.some(x=>s.mix[x.id].s);return!m.m&&(!solo||m.s)};
 /* roll＝鋼琴捲簾試聽時，某一軌換成正在編輯的音符 */
-function fire(r,s,g,t,see,roll){const sd=stepDur(s),c=Math.floor(g/CELL),ph=g%64;
+/* s.segs＝整首歌由好幾個段落接起來：[{c0 從第幾格開始, n 幾格, s 段落}]，速度和混音全曲共用 */
+function segAt(s,g){const c=Math.floor(g/CELL);return s.segs.find(q=>q.c0<=c&&c<q.c0+q.n)}
+function fire(r,s,g,t,see,roll){if(s.segs){const q=segAt(s,g);if(q)fire(r,{...q.s,bpm:s.bpm,mix:s.mix},g-q.c0*CELL,t,see,roll);return}
+ const sd=stepDur(s),c=Math.floor(g/CELL),ph=g%64;
  for(const T of TRACKS){const id=T.id;let ns,ins,kit,end;
   if(roll){if(id===roll.t){ns=roll.notes;ins=roll.ins;kit=roll.kit;end=1e9}else if(!roll.band)continue}
   if(!ns){const k=s.clips.find(x=>x.t===id&&x.c<=c&&c<x.c+x.n);if(!k)continue;const l=getLoop(k.loop);if(!l)continue;
@@ -84,9 +87,14 @@ function fire(r,s,g,t,see,roll){const sd=stepDur(s),c=Math.floor(g/CELL),ph=g%64
    ns=render(l,s.prog);ins=l.ins;kit=l.kit||!!l.k;end=(k.c+k.n)*CELL-g}
   for(const n of byStep(ns)[ph]){const v=n.v||1;if(kit)hit(r,t,n.p,v);else note(r,t,id,ins,n.p,Math.min(n.l,end)*sd,v);if(see&&audible(s,id))see({t,k:id,p:n.p,v,len:n.l*sd})}}}
 let getLoop=id=>LOOP[id];
-const songEnd=s=>s.clips.reduce((a,k)=>Math.max(a,k.c+k.n),0);
+const songEnd=s=>s.segs?s.segs.reduce((a,q)=>a+q.n,0):s.clips.reduce((a,k)=>Math.max(a,k.c+k.n),0);
 
-async function renderWav(s){await ENG.load;const sr=44100,sd=stepDur(s),tot=songEnd(s)*CELL,O=window.OfflineAudioContext||window.webkitOfflineAudioContext,ctx=new O(2,Math.ceil(sr*(tot*sd+3)),sr),r=makeRig(ctx,s.mix);for(let g=0;g<tot;g++)fire(r,s,g,.02+g*sd);return ctx.startRendering()}
+/* 每 8 格算一塊再疊起來，很長的歌也不會把平板的記憶體用光 */
+async function renderWav(s,prog){await ENG.load;const sr=44100,sd=stepDur(s),cells=songEnd(s),N=Math.ceil(sr*(cells*CELL*sd+3)),L=new Float32Array(N),R=new Float32Array(N),O=window.OfflineAudioContext||window.webkitOfflineAudioContext,K=8;
+ const fxTail=c=>{const q=s.segs?segAt(s,c*CELL):{c0:0,s};return q?q.s.clips.filter(k=>k.t==="fx"&&k.c===c-q.c0).reduce((a,k)=>Math.max(a,k.n*CELL*sd),0):0};
+ for(let a=0;a<cells;a+=K){const b=Math.min(cells,a+K),len=(b-a)*CELL*sd;let tail=3;for(let c=a;c<b;c++)tail=Math.max(tail,(c-a)*CELL*sd+fxTail(c)-len+3);const ctx=new O(2,Math.ceil(sr*(len+tail)),sr),r=makeRig(ctx,s.mix);for(let g=a*CELL;g<b*CELL;g++)fire(r,s,g,.02+(g-a*CELL)*sd);const buf=await ctx.startRendering(),o=Math.round(a*CELL*sd*sr);
+  [L,R].forEach((D,i)=>{const x=buf.getChannelData(i),n=Math.min(x.length,N-o);for(let j=0;j<n;j++)D[o+j]=Math.max(-.98,Math.min(.98,D[o+j]+x[j]))});if(prog)prog(b/cells)}
+ return{length:N,sampleRate:sr,duration:N/sr,getChannelData:i=>i?R:L}}
 function wavBlob(buf){const n=buf.length,v=new DataView(new ArrayBuffer(44+n*4)),w=(o,s)=>[...s].forEach((c,i)=>v.setUint8(o+i,c.charCodeAt(0)));w(0,"RIFF");v.setUint32(4,36+n*4,true);w(8,"WAVEfmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,2,true);v.setUint32(24,buf.sampleRate,true);v.setUint32(28,buf.sampleRate*4,true);v.setUint16(32,4,true);v.setUint16(34,16,true);w(36,"data");v.setUint32(40,n*4,true);
  const A=buf.getChannelData(0),B=buf.getChannelData(1);let pk=0;for(let i=0;i<n;i++)pk=Math.max(pk,Math.abs(A[i]),Math.abs(B[i]));const g=pk?.89/pk:1;for(let i=0,o=44;i<n;i++,o+=4){v.setInt16(o,A[i]*g*32767,true);v.setInt16(o+2,B[i]*g*32767,true)}return new Blob([v],{type:"audio/wav"})}
 
@@ -94,9 +102,9 @@ function wavBlob(buf){const n=buf.length,v=new DataView(new ArrayBuffer(44+n*4))
 const GM={str:48,trm:44,spic:48,pizz:45,tpt:56,hn:60,brsS:61,brsL:57,fl:73,hrp:46,glk:9,pno:0,timp:47,sqr:80,tri:38,acid:38,sub:39,gtr:30,gtrL:30,choir:52,pad:89,pluck:81,saw:81};
 const INS_EN={str:"Strings",trm:"Tremolo Strings",spic:"Spiccato Strings",pizz:"Pizzicato",tpt:"Trumpet",hn:"French Horn",brsS:"Brass Stabs",brsL:"Low Brass",fl:"Flute",hrp:"Harp",glk:"Glockenspiel",pno:"Piano",timp:"Timpani",sqr:"8-bit Square",tri:"8-bit Bass",acid:"Synth Bass",sub:"Sub Bass",gtr:"Distortion Guitar",gtrL:"Lead Guitar",choir:"Choir",pad:"Space Pad",pluck:"Synth Arp",saw:"Synth Lead"};
 function midiBytes(s){const PPQ=480,TK=PPQ/4,vl=n=>{const o=[n&127];while(n>>=7)o.unshift(n&127|128);return o},str=x=>[...new TextEncoder().encode(x)],u32=n=>[n>>>24&255,n>>>16&255,n>>>8&255,n&255],chunk=(ev)=>{ev.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);const d=[];let last=0;for(const[t,,b]of ev){d.push(...vl(t-last),...b);last=t}d.push(0,255,47,0);return[77,84,114,107,...u32(d.length),...d]};
- const us=Math.round(6e7/s.bpm),tempo=[[0,0,[255,3,...vl(10),...str("BlockScore")]],[0,0,[255,81,3,us>>16&255,us>>8&255,us&255]],[0,0,[255,88,4,4,2,24,8]]];for(const m of s.marks||[]){const b=str(m.n);tempo.push([m.c*CELL*TK,0,[255,6,...vl(b.length),...b]])}
- const groups=new Map(),end=songEnd(s)*CELL;
- for(const k of s.clips){const l=getLoop(k.loop);if(!l||l.fx)continue;const drum=l.kit||!!l.k,key=k.t+(drum?"":l.ins),G=groups.get(key)||{drum,ins:l.ins,t:k.t,ns:[]};groups.set(key,G);const st=byStep(render(l,s.prog)),e=(k.c+k.n)*CELL;for(let g=k.c*CELL;g<e;g++)for(const n of st[g%64])G.ns.push([g,drum?1:Math.min(n.l,e-g),drum?KIT[n.p][1]:n.p,Math.round(50+60*(n.v||1))])}
+ const us=Math.round(6e7/s.bpm),tempo=[[0,0,[255,3,...vl(10),...str("BlockScore")]],[0,0,[255,81,3,us>>16&255,us>>8&255,us&255]],[0,0,[255,88,4,4,2,24,8]]];const segs=s.segs||[{c0:0,s}];for(const q of segs)for(const m of[...(s.segs?[{c:0,n:q.s.sn}]:[]),...(q.s.marks||[]).filter(m=>!s.segs||m.c<q.n)]){const b=str(m.n);tempo.push([(q.c0+m.c)*CELL*TK,0,[255,6,...vl(b.length),...b]])}
+ const groups=new Map();
+ for(const q of segs)for(const k of q.s.clips){const l=getLoop(k.loop),o=q.c0*CELL;if(!l||l.fx)continue;const drum=l.kit||!!l.k,key=k.t+(drum?"":l.ins),G=groups.get(key)||{drum,ins:l.ins,t:k.t,ns:[]};groups.set(key,G);const st=byStep(render(l,q.s.prog)),e=(k.c+k.n)*CELL;for(let g=k.c*CELL;g<e;g++)for(const n of st[g%64])G.ns.push([g+o,drum?1:Math.min(n.l,e-g),drum?KIT[n.p][1]:n.p,Math.round(50+60*(n.v||1))])}
  const chunks=[chunk(tempo)];let ch=0;const ord=TRACKS.map(t=>t.id);
  for(const G of[...groups.values()].sort((a,b)=>ord.indexOf(a.t)-ord.indexOf(b.t))){let c=9;if(!G.drum){c=ch%15;if(c>=9)c++;ch++}const nm=str(TR[G.t].en+(G.drum?"":" - "+INS_EN[G.ins])),ev=[[0,0,[255,3,...vl(nm.length),...nm]]];if(!G.drum)ev.push([0,0,[192|c,GM[G.ins]]]);
   const seen=new Set();for(const[g,l,p,v]of G.ns){const q=g+","+p;if(seen.has(q))continue;seen.add(q);ev.push([g*TK,2,[144|c,p,v]],[(g+l)*TK-(l*TK>20?10:1),1,[128|c,p,0]])}chunks.push(chunk(ev))}

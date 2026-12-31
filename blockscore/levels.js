@@ -60,5 +60,5 @@ const LEVELS=[
  {id:"final",w:3,n:"最終任務：你的影片配樂",sc:"battle",cells:8,tr:["drum","bass","harm","pulse","lead","fx"],
   say:["最後一關沒有標準答案。選場景、選和弦，做一首真的可以放進影片的配樂。","做好按「⬇ 下載」：WAV 可以直接放進剪輯軟體，MIDI 可以用 GarageBand 或 Logic 繼續編。"],daw:"MIDI 檔裡是音符，不是聲音。換上別的音色，就是另一首曲子。",
   goals:[{t:"6 格以上（12 小節）",f:x=>x.end>=6},{t:"用到 4 種以上的軌道",f:x=>new Set(x.s.clips.map(k=>k.t)).size>=4},{t:"有安靜的地方，也有熱鬧的地方（差 2 層以上）",f:x=>{const a=x.lay.slice(0,x.end);return a.length>0&&max(a)-Math.min(...a)>=2}},{t:"用到自己寫或改過的積木",f:x=>x.anyOwn},{t:"下載你的作品",f:x=>x.ev.wav||x.ev.midi}]}];
-const STUDIO={id:"studio",w:-1,n:"自由創作",sc:"battle",cells:8,studio:true,tr:["drum","bass","harm","pulse","lead","fx"],say:["沒有任務，想做什麼就做什麼。最長可以到 24 格（48 小節）。","不知道怎麼開始？選一個場景，按「聽示範」。"],daw:"",goals:[]};
+const STUDIO={id:"studio",w:-1,n:"自由創作",sc:"battle",cells:8,studio:true,tr:["drum","bass","harm","pulse","lead","fx"],say:["沒有任務，想做什麼就做什麼。按「＋8 小節」可以一直加長。","想做很長的音樂？先做好幾個段落，再按「🧩 排整首歌」接起來。","不知道怎麼開始？選一個場景，按「聽示範」。"],daw:"",goals:[]};
 const RANKS=["見習生","節奏戰士","低音騎士","和弦法師","編曲隊長","場景獵人","結構指揮官","旋律鍛造師","混音大師","傳說製作人"];

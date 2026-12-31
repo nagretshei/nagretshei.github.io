@@ -14,10 +14,25 @@ const mk=(L,c,n)=>({t:getLoop(L).t,loop:L,c,n});
 let L=null,D=null,sel=null,pick=null,tab="drum",undo=[],redo=[];
 function songOf(lv){if(!S.songs[lv.id]){const sc=SCENES[lv.sc];S.songs[lv.id]={cells:lv.cells,bpm:lv.bpm||sc.bpm,prog:sc.prog,scene:lv.sc,clips:(lv.seed||[]).map(a=>mk(...a)),mix:newMix(),marks:clone(lv.marks||[]),ev:{},name:lv.studio?"我的配樂":lv.n}}return S.songs[lv.id]}
 
+/* 自由創作：S.secs＝所有段落（在 S.songs 裡的名字），S.order＝整首歌的順序，可重複 */
+const MAXC=64;
+function secs(){const s=songOf(STUDIO);s.sn||(s.sn="段落 A");S.secs=(S.secs||["studio"]).filter(k=>S.songs[k]);S.order=(S.order||["studio"]).filter(k=>S.songs[k]);if(!S.songs[S.cur])S.cur=S.secs[0];return S.secs}
+function share(){if(L&&L.studio)for(const k of S.secs)if(S.songs[k]!==D){S.songs[k].bpm=D.bpm;S.songs[k].mix=clone(D.mix)}}
+function whole(){let c0=0;const segs=[];for(const k of S.order){const s=S.songs[k],n=s?songEnd(s):0;if(n){segs.push({c0,n,s,k,i:segs.length});c0+=n}}return{segs,bpm:D.bpm,mix:D.mix,name:S.songs.studio.name,clips:segs.flatMap(q=>q.s.clips)}}
+const secLen=s=>songEnd(s)*CELL*stepDur(D),mmss=x=>`${Math.floor(x/60)}:${String(Math.floor(x%60)).padStart(2,"0")}`;
+const tm=x=>{const d=Math.round(x*10);return`${Math.floor(d/600)}:${String(Math.floor(d/10)%60).padStart(2,"0")}.${d%10}`}; // 分:秒.十分之一
+const base=()=>run&&run.kind==="song"?run.c0||0:secOff(); // 現在這段從整首歌的第幾格開始
+const timeAt=c=>tm((base()+c)*CELL*stepDur(D));
+function times(){const c=$("#ruler").querySelectorAll(".cell small"),b=base(),k=CELL*stepDur(D);c.forEach((e,i)=>e.textContent=tm((b+i)*k));$("#tot").textContent=" / "+tm((L.studio?songEnd(whole()):songEnd(D))*k);const r=$("#clipbar .rng");if(r&&sel)r.textContent=`${timeAt(sel.c)} – ${timeAt(sel.c+sel.n)}`}
+const secOff=()=>{if(!L||!L.studio||S.secs.length<2)return 0;const q=whole().segs.find(q=>q.s===D);return q?q.c0:0};
+function addSec(from,name){let i=2;while(S.songs["sec"+i])i++;const k="sec"+i,base=clone(from||{cells:8,clips:[],marks:[],prog:D.prog,scene:D.scene}),used=S.secs.map(x=>S.songs[x].sn);let j=0;while(used.includes("段落 "+String.fromCharCode(65+j)))j++;
+ S.songs[k]={...base,bpm:S.songs.studio.bpm,mix:clone(S.songs.studio.mix),ev:{},sn:name||"段落 "+String.fromCharCode(65+j)};S.secs.push(k);S.order.push(k);persist();return k}
+function openSec(k,keep){if(!keep)halt();S.cur=k;D=S.songs[k];sel=null;undo=[];redo=[];if(!keep)cur=0;persist();transport();drawTime();drawLib()}
+
 // ===== 對話框、提示 =====
 const dlg=$("#dlg");
 function dialog(title,body,btns,cls){dlg.className=cls||"";dlg.innerHTML="";dlg.append(el("h2","",title));body.forEach(b=>dlg.append(b instanceof Node?b:el("p","",b)));if(btns){const r=el("div","row");btns.forEach(([t,f,c])=>r.append(btn(c||"",t,()=>{dlg.close();f&&f()})));dlg.append(r)}if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
-dlg.addEventListener("click",e=>{if(e.target===dlg&&dlg.className!=="roll")dlg.close()});dlg.addEventListener("close",()=>{if(run&&run.kind!=="main")halt();roll=null});
+dlg.addEventListener("click",e=>{if(e.target===dlg&&dlg.className!=="roll")dlg.close()});dlg.addEventListener("close",()=>{if(run&&!live())halt();roll=null});
 let toastT;function toast(m,ms=2400){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("show"),ms)}
 
 // ===== 播放 =====
@@ -26,16 +41,18 @@ function audio(){if(!ac){try{if(navigator.audioSession)navigator.audioSession.ty
 for(const t of["pointerup","touchend","click"])addEventListener(t,()=>{if(ac&&ac.state!=="running")ac.resume()},true);
 /* o: kind, song, from, end(), loop, roll */
 async function go(o){halt();audio();const tk=go.tk=(go.tk||0)+1;if(!ENG.ready){toast("樂團正在就位…",9000);await ENG.load;$("#toast").classList.remove("show");if(tk!==go.tk)return}
- run={...o,g:o.from||0,from:o.from||0,t:ac.currentTime+.12,rig:makeRig(ac,o.roll?{...newMix()}:o.song().mix)};if(!ENG.rigA)ENG.rigA=1;const an=ac.createAnalyser();an.fftSize=256;run.rig.lim.connect(an);run.an=an;queue=[];ST.playing=true;ST.bpm=o.song().bpm;if(o.kind==="main"){vidSync(run.g,true)}paintPlay();timer=setInterval(tick,25);tick()}
+ run={...o,g:o.from||0,from:o.from||0,t:ac.currentTime+.12,rig:makeRig(ac,o.roll?{...newMix()}:o.song().mix)};if(!ENG.rigA)ENG.rigA=1;const an=ac.createAnalyser();an.fftSize=256;run.rig.lim.connect(an);run.an=an;queue=[];ST.playing=true;ST.bpm=o.song().bpm;if(live())vidSync(run.g,true);paintPlay();timer=setInterval(tick,25);tick()}
 function tick(){if(!run)return;if(ac.state!=="running"){run.t=Math.max(run.t,ac.currentTime+.1);return}
  if(run.t<ac.currentTime-.3)run.t=ac.currentTime+.05;
  while(run&&!run.done&&run.t<ac.currentTime+.16){const s=run.song(),end=run.end();if(run.g>=end){queue.push({t:run.t,pass:true,full:run.from===0});if(run.loop&&end>0){run.g=run.base||0;run.from=run.g}else{run.done=true;break}}
   ST.bpm=s.bpm;queue.push({t:run.t,g:run.g});fire(run.rig,s,run.g,run.t,e=>queue.push(e),run.roll&&run.roll());run.t+=stepDur(s);run.g++}}
-function halt(){go.tk=(go.tk||0)+1;clearInterval(timer);if(!run)return;run.rig.kill();run=null;queue=[];ST.playing=false;ST.charge=0;if(!video.paused)video.pause();paintPlay();head(-1)}
+function halt(){go.tk=(go.tk||0)+1;clearInterval(timer);if(!run)return;const sg=run.kind==="song";run.rig.kill();run=null;if(sg&&L&&D)times();queue=[];ST.playing=false;ST.charge=0;if(!video.paused)video.pause();paintPlay();head(-1)}
 let cur=0; // 播放游標（十六分音符）
-function play(){if(run&&run.kind==="main"){halt();return}if(!D.clips.length)return toast("先拖一塊積木上來");if(cur>=songEnd(D)*CELL)cur=0;go({kind:"main",song:()=>D,from:cur,end:()=>songEnd(D)*CELL,loop:$("#loop").getAttribute("aria-pressed")==="true"})}
-function audition(id){const l=getLoop(id);if(run&&run.kind==="pv"&&run.id===id)return halt();if(run&&run.kind==="main")return;const s={bpm:D.bpm,prog:D.prog,mix:newMix(),clips:[{t:l.t,loop:id,c:0,n:l.fx?1:2}]};go({kind:"pv",id,song:()=>s,end:()=>l.fx?CELL+8:CELL*2,loop:false})}
-function paintPlay(){const on=run&&run.kind==="main";$("#play").textContent=on?"■":"▶";$("#play").classList.toggle("on",!!on);$("#play").setAttribute("aria-label",on?"停止":"播放");document.querySelectorAll("#lib .blk").forEach(b=>b.classList.toggle("pv",!!run&&run.kind==="pv"&&run.id===b.dataset.id))}
+const live=()=>!!run&&(run.kind==="main"||run.kind==="song");
+function play(){if(live()){halt();return}if(!D.clips.length)return toast("先拖一塊積木上來");if(cur>=songEnd(D)*CELL)cur=0;go({kind:"main",song:()=>D,from:cur,end:()=>songEnd(D)*CELL,loop:$("#loop").getAttribute("aria-pressed")==="true"})}
+function playAll(from=0){if(run&&run.kind==="song"){halt();return}const w=whole();if(!w.segs.length)return toast("先在段落裡放幾塊積木");go({kind:"song",song:whole,from:from*CELL,end:()=>songEnd(whole())*CELL,loop:false})}
+function audition(id){const l=getLoop(id);if(run&&run.kind==="pv"&&run.id===id)return halt();if(live())return;const s={bpm:D.bpm,prog:D.prog,mix:newMix(),clips:[{t:l.t,loop:id,c:0,n:l.fx?1:2}]};go({kind:"pv",id,song:()=>s,end:()=>l.fx?CELL+8:CELL*2,loop:false})}
+function paintPlay(){const on=live();$("#play").textContent=on?"■":"▶";$("#play").classList.toggle("on",!!on);$("#play").setAttribute("aria-label",on?"停止":"播放");document.querySelectorAll("#lib .blk").forEach(b=>b.classList.toggle("pv",!!run&&run.kind==="pv"&&run.id===b.dataset.id))}
 document.addEventListener("visibilitychange",()=>{if(document.hidden)halt()});
 
 // ===== 判斷過關 =====
@@ -56,8 +73,8 @@ function ev(k,v=true){if(D.ev[k]!==v){D.ev[k]=v;persist()}goals()}
 function heardProg(){const a=D.ev.pset||(D.ev.pset=[]);if(a.includes(D.prog)||!D.clips.some(k=>k.t==="harm"))return;a.push(D.prog);persist();goals()}
 function tried(t,id){const a=((D.ev.tried||={})[t]||=[]);if(!a.includes(id)){a.push(id);persist();goals()}}
 function snap(){undo.push(JSON.stringify([D.clips,D.bpm,D.prog,D.scene,D.cells,D.mix,D.marks]));if(undo.length>60)undo.shift();redo=[]}
-function back(a,b){if(!a.length)return toast(a===undo?"沒有可以復原的了":"沒有可以重做的了");b.push(JSON.stringify([D.clips,D.bpm,D.prog,D.scene,D.cells,D.mix,D.marks]));[D.clips,D.bpm,D.prog,D.scene,D.cells,D.mix,D.marks]=JSON.parse(a.pop());sel=null;if(run&&run.kind==="main")run.rig.setMix(D.mix);changed();transport();drawTime();drawLib()}
-function changed(){for(const k of["played","wav","midi"])delete D.ev[k];if(run)run.from=run.kind==="main"?-1:run.from;persist();goals()}
+function back(a,b){if(!a.length)return toast(a===undo?"沒有可以復原的了":"沒有可以重做的了");b.push(JSON.stringify([D.clips,D.bpm,D.prog,D.scene,D.cells,D.mix,D.marks]));[D.clips,D.bpm,D.prog,D.scene,D.cells,D.mix,D.marks]=JSON.parse(a.pop());sel=null;if(live())run.rig.setMix(D.mix);changed();transport();drawTime();drawLib()}
+function changed(){share();for(const k of["played","wav","midi"])delete D.ev[k];if(run)run.from=run.kind==="main"?-1:run.from;persist();goals()}
 
 // ===== 積木縮圖 =====
 const TH=new Map();
@@ -76,7 +93,7 @@ function drawLib(){const T=$("#tabs"),B=$("#lib");T.innerHTML="";B.innerHTML="";
   if(S.custom[l.id]){const w=el("div","cust");w.append(b,btn("x","✕",()=>dropCustom(l.id),"刪掉這塊自己的積木"));B.append(w)}else B.append(b)}
  if(tab!=="fx"){const b=btn("blk new","",()=>openRoll(null,tab));b.style.setProperty("--c",TR[tab].c);b.append(el("b","","＋ 自己寫"),el("small","",tab==="drum"?"鼓的格子":"鋼琴捲簾"));B.append(b)}paintPlay()}
 function dropCustom(id){dialog("刪掉「"+S.custom[id].n+"」？",["用到這塊積木的地方也會一起消失。"],[["不要刪",null,"big"],["刪掉",()=>{halt();delete S.custom[id];for(const k in S.songs)S.songs[k].clips=S.songs[k].clips.filter(c=>c.loop!==id);undo=[];redo=[];sel=pick=null;changed();drawLib();drawTime()}]])}
-function tapBlock(id){const l=getLoop(id);const same=pick===id;pick=same&&!(run&&run.kind==="main")?pick:id;tried(l.t,id);document.querySelectorAll("#lib .blk").forEach(b=>b.classList.toggle("sel",b.dataset.id===pick));$("#lane").dataset.want=l.t;document.querySelectorAll(".trk").forEach(r=>r.classList.toggle("want",r.dataset.t===l.t));if(run&&run.kind==="main")toast("點軌道上的格子，就會放進去");else audition(id)}
+function tapBlock(id){const l=getLoop(id);const same=pick===id;pick=same&&!live()?pick:id;tried(l.t,id);document.querySelectorAll("#lib .blk").forEach(b=>b.classList.toggle("sel",b.dataset.id===pick));$("#lane").dataset.want=l.t;document.querySelectorAll(".trk").forEach(r=>r.classList.toggle("want",r.dataset.t===l.t));if(live())toast("點軌道上的格子，就會放進去");else audition(id)}
 
 // ===== 拖拉（滑鼠、手指、觸控筆都一樣） =====
 let cd=null;
@@ -99,25 +116,41 @@ let d_quiet=false;
 
 // ===== 時間軸 =====
 let cw=70;
-function drawTime(){const S_=$("#scroll"),W=S_.clientWidth,hw=innerWidth<620?46:136;cw=Math.max(innerWidth<620?46:52,Math.floor((W-hw-2)/D.cells));S_.style.setProperty("--hw",hw+"px");S_.style.setProperty("--cw",cw+"px");
+function drawTime(){if(L.studio)secs();const S_=$("#scroll"),W=S_.clientWidth,hw=innerWidth<620?46:136;cw=Math.max(innerWidth<620?46:52,Math.floor((W-hw-2)/D.cells));S_.style.setProperty("--hw",hw+"px");S_.style.setProperty("--cw",cw+"px");
  const R=$("#ruler"),A=$("#lane"),H=$("#heads");R.innerHTML=A.innerHTML=H.innerHTML="";R.style.width=A.style.width=cw*D.cells+"px";
- for(let c=0;c<D.cells;c++){const b=btn("cell",String(c*2+1),()=>seek(c),`從第 ${c*2+1} 小節開始`);b.append(el("i"));R.append(b)}
+ for(let c=0;c<D.cells;c++){const b=btn("cell",String(c*2+1),()=>seek(c),`從第 ${c*2+1} 小節開始`);b.append(el("small"),el("i"));R.append(b)}
+ drawSecs();$("#addbar").hidden=!L.studio;if(L.studio){$("#growbar").onclick=()=>grow(4);$("#cutbar").onclick=()=>grow(-4);$("#barn").textContent=`這段 ${D.cells*2} 小節`}
  for(const m of D.marks||[]){if(m.c>=D.cells)continue;const f=el("div","flag",m.n);f.style.left=m.c*cw+"px";R.append(f)}
  for(const id of L.tr){const t=TR[id],h=el("div","hd");h.style.setProperty("--c",t.c);const n=btn("nm","",()=>{tab=id;pick=null;drawLib()},`${t.n}：${t.d}`);n.append(el("i","",t.i),el("b","",t.n));h.append(n);const m=D.mix[id];
    const bM=btn("ms"+(m.m?" on":""),"M",()=>setMix(id,"m",!m.m),"靜音這一軌"),bS=btn("ms s"+(m.s?" on":""),"S",()=>setMix(id,"s",!m.s),"只聽這一軌");bM.setAttribute("aria-pressed",m.m);bS.setAttribute("aria-pressed",m.s);h.append(bM,bS);H.append(h);
   const r=el("div","trk"+(audible(D,id)?"":" off"));r.dataset.t=id;r.style.setProperty("--c",t.c);r.onclick=e=>{if(e.target!==r)return;const c=clamp(Math.floor((e.clientX-r.getBoundingClientRect().left)/cw),0,D.cells-1);if(pick&&getLoop(pick)&&getLoop(pick).t===id){snap();put(pick,c,Math.min(getLoop(pick).fx?1:2,D.cells-c))}else{sel=null;tab=id;pick=null;drawTime();drawLib();toast("點一塊積木，再點這裡；或直接拖上來")}};
   for(const k of D.clips.filter(k=>k.t===id&&k.c<D.cells)){const l=getLoop(k.loop);if(!l)continue;const n=Math.min(k.n,D.cells-k.c),b=el("div","clip"+(k===sel?" sel":""));b.tabIndex=0;b.setAttribute("role","button");b.setAttribute("aria-label",`${l.n}，第 ${k.c*2+1} 小節，長 ${n*2} 小節`);b.style.left=k.c*cw+"px";b.style.width=n*cw-3+"px";b.innerHTML=l.fx?thumb(l,D.prog,1):thumb2(l,k);b.append(el("b","",l.n));const g=el("span","edge");b.append(g);
    b.onpointerdown=e=>grab(e,k.loop,k,e.target===g||e.clientX>b.getBoundingClientRect().right-12);b.ondblclick=()=>{if(!l.fx)openRoll(k)};b.onkeydown=e=>{if(e.key==="Enter"){sel=k;drawTime()}};r.append(b)}A.append(r)}
- A.append(el("div","ph"));clipbar();goals();head(run?undefined:-1)}
+ A.append(el("div","ph"));clipbar();times();goals();head(run?undefined:-1)}
+function grow(d){const n=D.cells+d;if(n>MAXC)return toast(`一段最長 ${MAXC*2} 小節，再長可以開新段落`);if(n<2)return toast("已經最短了");snap();D.cells=n;const lost=D.clips.some(k=>k.c+k.n>n);D.clips=D.clips.filter(k=>k.c<n).map(k=>({...k,n:Math.min(k.n,n-k.c)}));if(sel)sel=null;changed();drawTime();if(d>0)$("#scroll").scrollLeft=1e6;else if(lost)toast("超出的積木拿掉了，可以按 ↶ 復原")}
+// ---- 段落 ----
+function drawSecs(){const b=$("#secs");b.hidden=!L.studio;if(!L.studio)return;b.innerHTML="";const w=whole();b.append(btn("big",run&&run.kind==="song"?"■ 停止":"▶ 播整首",()=>playAll()));
+ for(const k of S.secs){const s=S.songs[k],c=btn("sec"+(s===D?" on":""),"",()=>s===D?secMenu(k):openSec(k));c.style.setProperty("--g",SCENES[s.scene].grid);c.setAttribute("aria-pressed",s===D);c.append(el("b","",s.sn),el("small","",(s===D?"⋯ ":"")+(w.segs.filter(q=>q.k===k).map(q=>mmss(q.c0*CELL*stepDur(D))).slice(0,3).join("、")||"沒排入")));b.append(c)}
+ b.append(btn("","＋ 新段落",newSec),btn("","🧩 排整首歌",arrange),el("span","tip",w.segs.length?`整首 ${mmss(songEnd(w)*CELL*stepDur(w))}`:""))}
+function newSec(){const w=el("div","menu"),add=(h,s,f)=>{const b=btn("",h,()=>{dlg.close();halt();openSec(f())});b.append(el("small","",s));w.append(b)};add("空白段落","從零開始",()=>addSec());if(D.clips.length)add("複製「"+D.sn+"」","改一點點，就是變化段",()=>addSec(D));
+ for(const lv of LEVELS){const s=S.songs[lv.id];if(s&&s.clips.length)add("關卡作品："+lv.n,`${SCENES[s.scene].n}・${songEnd(s)*2} 小節`,()=>addSec(s,lv.n.slice(0,8)))}dialog("新段落",["做好的段落會自動存起來，也會排到整首歌的最後面。",w],[["取消",null]])}
+function secMenu(k){const s=S.songs[k],i=el("input");i.type="text";i.maxLength=8;i.value=s.sn;i.setAttribute("aria-label","段落名字");const save=()=>{s.sn=i.value.trim()||s.sn;persist();drawSecs()};
+ const nm=el("div","row");for(const n of["開場","探索","戰鬥","魔王","勝利","收尾"])nm.append(btn("",n,()=>{i.value=n}));
+ dialog("段落",[i,nm],[["完成",save,"big"],["複製一段",()=>{save();halt();openSec(addSec(s))}],...(k!=="studio"?[["刪掉這段",()=>dialog(`刪掉「${s.sn}」？`,["整首歌裡用到它的地方也會一起拿掉。"],[["不要刪",null,"big"],["刪掉",()=>{halt();delete S.songs[k];secs();openSec(S.secs[0])}]])]]:[])])}
+function markRow(i){document.querySelectorAll("#dlg .ord").forEach(r=>r.classList.toggle("now",+r.dataset.i===i));drawSecs()}
+function arrange(){const box=el("div"),draw=()=>{box.innerHTML="";let t=0,seg=0;const ol=el("div","ords");S.order.forEach((k,i)=>{const s=S.songs[k],n=songEnd(s),r=el("div","ord"+(n?"":" none"));if(n)r.dataset.i=seg++;r.style.setProperty("--g",SCENES[s.scene].grid);const mv=d=>{const j=i+d;if(j<0||j>=S.order.length)return;halt();[S.order[i],S.order[j]]=[S.order[j],S.order[i]];persist();draw();times()};
+   r.append(el("b","",s.sn),el("small","",n?`${tm(t)} – ${tm(t+secLen(s))}`:"還是空的，會跳過"),btn("","▲",()=>mv(-1),"往前移"),btn("","▼",()=>mv(1),"往後移"),btn("","✕",()=>{halt();S.order.splice(i,1);persist();draw();times()},"從整首歌拿掉"));t+=secLen(s);ol.append(r)});if(!S.order.length)ol.append(el("p","tip","按下面的段落加進來"));
+  const p=el("div","row");p.append(el("span","lb","加到最後："));for(const k of S.secs)p.append(btn("",`＋ ${S.songs[k].sn}`,()=>{if(S.order.length>=40)return toast("最多 40 段");halt();S.order.push(k);persist();draw();times();ol.scrollTop=1e6}));box.append(ol,p,el("p","",`整首 ${mmss(t)}`));drawSecs()};draw();
+ dialog("排整首歌",["同一段可以用很多次。最常見的排法：開場 → 戰鬥 → 探索 → 戰鬥 → 收尾。",box],[["▶ 播整首",null,"big"],["⬇ WAV",()=>save("wav",true)],["🎼 MIDI",()=>save("midi",true)],["完成",null]]);dlg.querySelector(":scope > .row:last-child button").onclick=()=>playAll()}
 function thumb2(l,k){return thumb(l,D.prog,k.n+k.c%2).replace(/viewBox="0 0 (\d+) 24"/,(_,w)=>`viewBox="${(k.c%2)*32} 0 ${w-(k.c%2)*32} 24"`)}
-function meter(x){const c=$("#ruler").children;for(let i=0;i<D.cells;i++)if(c[i])c[i].firstElementChild.style.height=x.lay[i]/5*100+"%"}
+function meter(x){const c=$("#ruler").children;for(let i=0;i<D.cells;i++)if(c[i])c[i].querySelector("i").style.height=x.lay[i]/5*100+"%"}
 function clipbar(){const b=$("#clipbar");b.innerHTML="";if(sel&&!D.clips.includes(sel))sel=null;if(!sel){b.append(el("span","tip",D.clips.length?"點一下軌道上的積木，可以複製、拉長或打開來改":"把下面的積木拖到軌道上"));return}
- const l=getLoop(sel.loop),k=sel;b.append(el("span","nm",l.n));if(!l.fx)b.append(btn("hot","✏️ 打開",()=>openRoll(k)));
+ const l=getLoop(sel.loop),k=sel;b.append(el("span","nm",l.n),el("span","rng"));if(!l.fx)b.append(btn("hot","✏️ 打開",()=>openRoll(k)));
  b.append(btn("","⧉ 複製",()=>{const c=k.c+k.n;if(c>=D.cells)return toast("右邊沒有空位了");snap();d_quiet=true;put(k.loop,c,Math.min(k.n,D.cells-c));d_quiet=false}),btn("","− 縮短",()=>size(k,-1)),btn("","＋ 拉長",()=>size(k,1)),btn("","🗑",()=>{snap();D.clips=D.clips.filter(x=>x!==k);sel=null;changed();drawTime()},"刪除積木"))}
 function size(k,d){const n=clamp(k.n+d,1,D.cells-k.c);if(n===k.n)return;snap();D.clips=D.clips.filter(x=>x!==k);d_quiet=true;put(k.loop,k.c,n);d_quiet=false}
-function seek(c){cur=c*CELL;if(run&&run.kind==="main"){halt();play()}else{head(cur);if(D.clips.length)vidSync(cur,false)}}
-function head(g){if(g===undefined)return;const p=$("#lane .ph");if(g<0){g=cur}if(p){p.style.transform=`translateX(${g/CELL*cw}px)`}const s=g*stepDur(D||{bpm:120});$("#pos").textContent=`${Math.floor(g/16)+1}.${Math.floor(g/4)%4+1}`;$("#sec").textContent=`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,"0")}`}
-function setMix(id,k,v){snap();D.mix[id][k]=v;if(k==="s"&&v)D.ev.solo=true;if(run&&run.kind==="main")run.rig.setMix(D.mix);changed();drawTime()}
+function seek(c){cur=c*CELL;if(live()){halt();play()}else{head(cur);if(D.clips.length)vidSync(cur,false)}}
+function head(g){if(g===undefined)return;const p=$("#lane .ph");if(g<0){g=cur}if(p){p.style.transform=`translateX(${g/CELL*cw}px)`}const s=(g+(D&&L?base()*CELL:0))*stepDur(D||{bpm:120});$("#pos").textContent=`${Math.floor(g/16)+1}.${Math.floor(g/4)%4+1}`;$("#sec").textContent=tm(s)}
+function setMix(id,k,v){snap();D.mix[id][k]=v;if(k==="s"&&v)D.ev.solo=true;if(live())run.rig.setMix(D.mix);changed();drawTime()}
 function mixer(){const w=el("div","mix");for(const id of L.tr){const t=TR[id],m=D.mix[id],r=el("div","ch");r.style.setProperty("--c",t.c);const i=el("input");i.type="range";i.min=0;i.max=1;i.step=.01;i.value=m.v;i.setAttribute("aria-label",t.n+"音量");let first=true;i.oninput=()=>{if(first){snap();first=false}m.v=+i.value;if(run)run.rig.setMix(D.mix);out.textContent=Math.round(m.v*100)};i.onchange=()=>{first=true;changed()};const out=el("output","",Math.round(m.v*100));
    const mb=btn("ms"+(m.m?" on":""),"M",()=>{setMix(id,"m",!D.mix[id].m);mb.classList.toggle("on",D.mix[id].m)},"靜音"),sb=btn("ms s"+(m.s?" on":""),"S",()=>{setMix(id,"s",!D.mix[id].s);sb.classList.toggle("on",D.mix[id].s)},"單獨聽");r.append(el("i","",t.i),el("b","",t.n),i,out,mb,sb);w.append(r)}
  dialog("混音台",["S 只聽這一軌，M 關掉這一軌。",w],[["▶ 播放／停止",()=>{}],["完成",null,"big"]],"");dlg.querySelector(".row button").onclick=()=>play()}
@@ -125,8 +158,8 @@ function mixer(){const w=el("div","mix");for(const id of L.tr){const t=TR[id],m=
 // ===== 控制列 =====
 function transport(){$("#bpm").value=D.bpm;$("#bpmv").textContent=D.bpm;$("#prog").value=D.prog;$("#scene").textContent=SCENES[D.scene].i+" "+SCENES[D.scene].n;ST.sc=SCENES[D.scene];document.body.style.setProperty("--grid",ST.sc.grid)}
 for(const k in PROGS){const o=el("option","",`${PROGS[k].n}　${PROGS[k].ch.join(" ").replace("Bb","B♭")}`);o.value=k;$("#prog").append(o)}
-$("#prog").onchange=e=>{snap();D.prog=e.target.value;if(!(run&&run.kind==="main")&&D.clips.length)toast(PROGS[D.prog].d+"。按 ▶ 聽聽看差別");changed();drawTime();drawLib()};
-let bpmS=false;$("#bpm").oninput=e=>{if(!bpmS){snap();bpmS=true}D.bpm=+e.target.value;$("#bpmv").textContent=D.bpm;head(run?undefined:-1)};$("#bpm").onchange=()=>{bpmS=false;changed()};
+$("#prog").onchange=e=>{snap();D.prog=e.target.value;if(!live()&&D.clips.length)toast(PROGS[D.prog].d+"。按 ▶ 聽聽看差別");changed();drawTime();drawLib()};
+let bpmS=false;$("#bpm").oninput=e=>{if(!bpmS){snap();bpmS=true}D.bpm=+e.target.value;$("#bpmv").textContent=D.bpm;times();head(run?undefined:-1)};$("#bpm").onchange=()=>{bpmS=false;changed();drawSecs();times()};
 $("#play").onclick=play;$("#rew").onclick=()=>seek(0);$("#loop").onclick=e=>{const b=e.currentTarget,v=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",v);if(run&&run.kind==="main")run.loop=v};
 $("#undo").onclick=()=>back(undo,redo);$("#redo").onclick=()=>back(redo,undo);$("#mixb").onclick=mixer;
 $("#map").onclick=()=>showMap();$("#info").onclick=()=>intro();$("#next").onclick=()=>nextLevel();
@@ -142,10 +175,10 @@ $("#more").onclick=()=>{const w=el("div","menu"),add=(h,s,f)=>{const b=btn("",h,
  add("⬇ 下載 WAV","聲音檔，直接放進剪輯軟體",()=>save("wav"));add("🎼 下載 MIDI","音符檔，給 GarageBand、Logic 等 DAW",()=>save("midi"));
  add("🎬 放進我的影片","邊看遊戲畫面邊編曲，影片不會上傳",()=>$("#file").click());if(video.src)add("✖ 收起影片","回到戰鬥畫面",closeVideo);
  add("🚩 在這裡插旗子","記住影片裡發生事情的時間",addFlag);add("📦 帶入作品","把其他關卡做的拿來接著用",bring);
- if(L.studio){add("＋ 加長 4 格",`現在 ${D.cells} 格（${D.cells*2} 小節），最長 24 格`,()=>{if(D.cells>=24)return toast("最長 24 格");snap();D.cells+=4;changed();drawTime()});if(D.cells>4)add("− 縮短 4 格","最後 4 格的積木會拿掉",()=>{snap();D.cells-=4;D.clips=D.clips.filter(k=>k.c<D.cells).map(k=>({...k,n:Math.min(k.n,D.cells-k.c)}));changed();drawTime()})}
+ if(!L.studio&&D.clips.length)add("🧩 存成段落","放進自由創作，跟其他段落接成一整首",()=>{const lv=L;secs();addSec(D,lv.n.slice(0,8));toast("存好了！在「自由創作」裡可以接成一整首",3500)});
  add("🧹 清空重來","可以按 ↶ 復原",()=>{halt();snap();D.clips=[];sel=null;cur=0;changed();drawTime()});dialog("更多",[w],[["關閉",null]])};
-$("#dl").onclick=()=>dialog("下載作品",["WAV 是聲音，直接拖進剪輯軟體就能當配樂。","MIDI 是音符，用 GarageBand、Logic、Cubase 打開可以繼續編。"],[["⬇ WAV",()=>save("wav"),"big"],["🎼 MIDI",()=>save("midi"),"big"],["取消",null]]);
-async function save(k){if(!D.clips.length)return toast("先放幾塊積木再下載");const lv=L,s=clone(D);halt();let blob;if(k==="wav"){toast("正在混音…",60000);try{blob=wavBlob(await renderWav(s))}catch(e){console.error(e);return toast("這次沒有成功，再按一次試試")}}else blob=new Blob([midiBytes(s)],{type:"audio/midi"});
+$("#dl").onclick=()=>L.studio&&whole().segs.length>1?dialog("下載作品",[`整首 ${mmss(songEnd(whole())*CELL*stepDur(D))}，或只要「${D.sn}」這一段。`,"WAV 是聲音，MIDI 是音符，可以用 DAW 繼續編。"],[["⬇ 整首 WAV",()=>save("wav",true),"big"],["🎼 整首 MIDI",()=>save("midi",true),"big"],["⬇ 這段 WAV",()=>save("wav")],["🎼 這段 MIDI",()=>save("midi")],["取消",null]]):dialog("下載作品",["WAV 是聲音，直接拖進剪輯軟體就能當配樂。","MIDI 是音符，用 GarageBand、Logic、Cubase 打開可以繼續編。"],[["⬇ WAV",()=>save("wav"),"big"],["🎼 MIDI",()=>save("midi"),"big"],["取消",null]]);
+async function save(k,all){const lv=L,s=clone(all?whole():D);if(!s.clips.length)return toast("先放幾塊積木再下載");if(k==="wav"&&songEnd(s)*CELL*stepDur(s)>900)return toast("超過 15 分鐘了，WAV 請分段下載；MIDI 可以整首下載",5000);if(!all&&lv.studio&&S.secs.length>1)s.name=(S.songs.studio.name||"我的配樂")+" "+D.sn;halt();let blob;if(k==="wav"){toast("正在混音…",60000);try{blob=wavBlob(await renderWav(s,p=>toast(`正在混音… ${Math.round(p*100)}%`,60000)))}catch(e){console.error(e);return toast("這次沒有成功，再按一次試試")}}else blob=new Blob([midiBytes(s)],{type:"audio/midi"});
  const a=el("a"),u=URL.createObjectURL(blob);a.href=u;a.download=`${(s.name||"我的配樂").replace(/[\\/:*?"<>|]/g,"")}.${k==="wav"?"wav":"mid"}`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);toast(k==="wav"?"下載好了，放進影片試試！":"MIDI 下載好了，用 DAW 打開看看！");if(L===lv)ev(k)}
 function bring(){const w=el("div","menu");let n=0;for(const lv of[...LEVELS,STUDIO]){const s=S.songs[lv.id];if(lv===L||!s||!s.clips.length)continue;n++;const b=btn("",(lv.studio?"":`${LEVELS.indexOf(lv)+1} `)+lv.n,()=>{dlg.close();halt();snap();D.clips=clone(s.clips).filter(k=>L.tr.includes(k.t)&&k.c<D.cells).map(k=>({...k,n:Math.min(k.n,D.cells-k.c)}));Object.assign(D,{bpm:s.bpm,prog:s.prog,scene:s.scene});sel=null;changed();transport();drawTime();drawLib();toast("帶進來了，接著改吧")});b.append(el("small","",`${SCENES[s.scene].n}・${s.clips.length} 塊積木`));w.append(b)}dialog("帶入作品",[n?"會換掉現在軌道上的積木（可以按 ↶ 復原）。":"還沒有其他作品。",w],[["取消",null]])}
 
@@ -153,8 +186,8 @@ function bring(){const w=el("div","menu");let n=0;for(const lv of[...LEVELS,STUD
 const video=$("#vid");
 $("#file").onchange=e=>{const f=e.target.files[0];e.target.value="";if(!f)return;closeVideo();video.src=URL.createObjectURL(f);video.hidden=false;ST.video=true;video.volume=.25;video.onerror=()=>{closeVideo();toast("這個影片格式打不開，轉成 MP4 再試試",4000)};video.onloadedmetadata=()=>{const n=Math.ceil(video.duration/(stepDur(D)*CELL));toast(`影片 ${Math.round(video.duration)} 秒，在這個速度大約是 ${n} 格`,5000);vidSync(cur,false)}};
 function closeVideo(){if(video.src){video.pause();URL.revokeObjectURL(video.src);video.removeAttribute("src");video.load()}video.onerror=null;video.hidden=true;ST.video=false}
-function vidSync(g,p){if(!video.src)return;const t=g*stepDur(D);if(t<(video.duration||0)){if(Math.abs(video.currentTime-t)>.12)video.currentTime=t;if(p&&video.paused)video.play().catch(()=>{})}else video.pause()}
-function addFlag(){const c=clamp(Math.floor(cur/CELL),0,D.cells-1),i=el("input");i.type="text";i.maxLength=10;i.placeholder="例如：打到魔王";i.setAttribute("aria-label","旗子名稱");const old=(D.marks||[]).find(m=>m.c===c);if(old)i.value=old.n;dialog(`第 ${c*2+1} 小節的旗子`,["先點軌道最上面的小節數字，可以換位置。",i],[["插旗",()=>{snap();D.marks=(D.marks||[]).filter(m=>m.c!==c);D.marks.push({c,n:i.value.trim()||"重點"});changed();drawTime()},"big"],...(old?[["拿掉旗子",()=>{snap();D.marks=D.marks.filter(m=>m.c!==c);changed();drawTime()}]]:[]),["取消",null]])}
+function vidSync(g,p){if(!video.src)return;const t=(g+(run&&run.kind==="song"?0:secOff()*CELL))*stepDur(D);if(t<(video.duration||0)){if(Math.abs(video.currentTime-t)>.12)video.currentTime=t;if(p&&video.paused)video.play().catch(()=>{})}else video.pause()}
+function addFlag(){const c=clamp(Math.floor(cur/CELL),0,D.cells-1),i=el("input");i.type="text";i.maxLength=10;i.placeholder="例如：打到魔王";i.setAttribute("aria-label","旗子名稱");const old=(D.marks||[]).find(m=>m.c===c);if(old)i.value=old.n;dialog(`旗子：第 ${c*2+1} 小節`,[`時間 ${timeAt(c)}。先點軌道最上面的時間，可以換位置。`,i],[["插旗",()=>{snap();D.marks=(D.marks||[]).filter(m=>m.c!==c);D.marks.push({c,n:i.value.trim()||"重點"});changed();drawTime()},"big"],...(old?[["拿掉旗子",()=>{snap();D.marks=D.marks.filter(m=>m.c!==c);changed();drawTime()}]]:[]),["取消",null]])}
 
 // ===== 鋼琴捲簾／鼓格 =====
 let roll=null;
@@ -217,7 +250,7 @@ function endWin(){$("#win").hidden=true;$("#win").innerHTML=""}
 function showMap(){halt();endWin();closeVideo();L=D=null;clearTimeout(winT);$("#game").hidden=true;const m=$("#mapv");m.hidden=false;m.innerHTML="";const h=el("header"),n=xp();h.append(el("h1","","方塊戰歌"),el("p","sub","BLOCKSCORE　幫你的遊戲影片做配樂"));const x=el("div","xp"),i=el("i");i.style.width=n/LEVELS.length*100+"%";x.append(i);h.append(x,el("p","rk",`${rank(n)}　${n}/${LEVELS.length}`));m.append(h);
  const st=btn("studio","",()=>enter(STUDIO));st.append(el("b","","🎛️ 自由創作"),el("span","","不闖關，直接做自己的配樂"));m.append(st);
  WORLDS.forEach((w,wi)=>{const s=el("section","world");s.append(el("h2","",`${w.i} ${w.n}`),el("p","",w.d));const g=el("div","lv");LEVELS.forEach((l,k)=>{if(l.w!==wi)return;const b=btn("node"+(S.done[l.id]?" done":""),"",()=>enter(l));b.style.setProperty("--g",SCENES[l.sc].grid);b.style.setProperty("--a",SCENES[l.sc].sky[1]);b.append(el("i","",String(k+1)),el("b","",l.n),el("small","",S.done[l.id]?"★ 完成":SCENES[l.sc].i+" "+SCENES[l.sc].n));g.append(b)});s.append(g);m.append(s)});m.append(el("p","foot","每一關都可以直接玩，不用照順序。管弦樂取樣：VSCO 2 Community Edition（CC0 公有領域）。"));scrollTo(0,0)}
-function enter(lv){halt();endWin();if(dlg.open)dlg.close();closeVideo();clearTimeout(winT);L=lv;D=songOf(lv);sel=pick=null;undo=[];redo=[];cur=0;tab=lv.tr.at(-1)==="fx"?"drum":lv.tr.find(t=>!D.clips.some(k=>k.t===t))||lv.tr[0];goals.last=undefined;Object.assign(ST,{dead:0,hpv:1,P:[],R:[],L:[],charge:0});
+function enter(lv){halt();endWin();if(dlg.open)dlg.close();closeVideo();clearTimeout(winT);L=lv;if(lv.studio){secs();D=S.songs[S.cur]}else D=songOf(lv);sel=pick=null;undo=[];redo=[];cur=0;tab=lv.tr.at(-1)==="fx"?"drum":lv.tr.find(t=>!D.clips.some(k=>k.t===t))||lv.tr[0];goals.last=undefined;Object.assign(ST,{dead:0,hpv:1,P:[],R:[],L:[],charge:0});
  $("#mapv").hidden=true;$("#game").hidden=false;$("#title").textContent=(lv.studio?"":`${LEVELS.indexOf(lv)+1} `)+lv.n;transport();stageSize();drawLib();drawTime();scrollTo(0,0);if(!D.ev.seen){D.ev.seen=true;persist();intro()}if(innerHeight<480&&innerWidth>innerHeight)toast("手機直著拿，比較好操作",3500)}
 function intro(){const u=el("ul","mis");L.goals.forEach(g=>u.append(el("li","",g.t)));const d=el("p","daw",L.daw);dialog((L.studio?"":`任務 ${LEVELS.indexOf(L)+1}　`)+L.n,[...L.say,...(L.goals.length?[u]:[]),...(L.daw?[d]:[])],[["開始！",null,"big"],...(L.studio?[["選場景",scenes]]:[])])}
 
@@ -225,10 +258,10 @@ function intro(){const u=el("ul","mis");L.goals.forEach(g=>u.append(el("li","",g
 let last=performance.now();
 function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;
  if(run&&ac){const T=ac.currentTime-(ac.outputLatency||0);while(run&&queue.length){let bi=-1;for(let i=0;i<queue.length;i++)if(queue[i].t<=T&&(bi<0||queue[i].t<queue[bi].t))bi=i;if(bi<0)break;const e=queue.splice(bi,1)[0];
-   if(e.g!==undefined){run.at=e;if(run.kind==="roll"){if(roll){roll.pos=e.g%64;rdraw()}}else if(run.kind==="main"){cur=e.g;if(e.g%16===0)vidSync(e.g,true);if(e.g%4===0)heardProg()}}
-   else if(e.pass){if(run.kind==="main"){if(e.full&&!D.ev.played)ev("played");if(!run.loop){halt();cur=0;head(0)}}else if(run.kind!=="roll"&&run.done){const k=run.kind;halt();if(k==="demo")dlg.querySelectorAll(".lis").forEach(x=>x.textContent="▶ 聽示範")}}
+   if(e.g!==undefined){run.at=e;if(run.kind==="roll"){if(roll){roll.pos=e.g%64;rdraw()}}else if(run.kind==="main"){cur=e.g;if(e.g%16===0)vidSync(e.g,true);if(e.g%4===0)heardProg()}else if(run.kind==="song"){const w=whole(),q=segAt(w,e.g);if(q){if(run.c0!==q.c0){run.c0=q.c0;if(q.s!==D)openSec(q.k,true);else times()}if(run.row!==q.i){run.row=q.i;markRow(q.i)}cur=e.g-q.c0*CELL;if(e.g%16===0)vidSync(e.g,true)}}}
+   else if(e.pass){if(run.kind==="main"){if(e.full&&!D.ev.played)ev("played");if(!run.loop){halt();cur=0;head(0)}}else if(run.kind==="song"){halt();cur=0;head(0);markRow(-1)}else if(run.kind!=="roll"&&run.done){const k=run.kind;halt();if(k==="demo")dlg.querySelectorAll(".lis").forEach(x=>x.textContent="▶ 聽示範")}}
    else stageHit(e)}
-  if(run&&run.kind==="main"&&run.at){head(run.at.g+Math.min(1,(T-run.at.t)/stepDur(D)));follow()}}
+  if(live()&&run.at){head((run.kind==="song"?cur:run.at.g)+Math.min(1,(T-run.at.t)/stepDur(D)));follow()}}
  if(L){stageDraw(dt,now)}
  if(bits.length||fx.dirty){if(fx.width!==innerWidth||fx.height!==innerHeight){fx.width=innerWidth;fx.height=innerHeight}fg.clearRect(0,0,fx.width,fx.height);fx.dirty=bits.length>0;for(const p of bits){p.vy+=700*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.r+=p.w*dt;p.t-=dt*.7;fg.save();fg.translate(p.x,p.y);fg.rotate(p.r);fg.globalAlpha=clamp(p.t*2,0,1);fg.fillStyle=p.c;fg.fillRect(-p.s/2,-p.s/2,p.s,p.s);fg.fillStyle="#0003";fg.fillRect(-p.s/2,p.s*.15,p.s,p.s*.35);fg.restore()}bits=bits.filter(p=>p.t>0)}
  requestAnimationFrame(frame)}
