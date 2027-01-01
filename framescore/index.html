@@ -48,6 +48,7 @@ dialog{background:var(--p);color:var(--tx);border:1px solid var(--ln);border-rad
 @media(min-width:861px) and (min-height:600px){#work{height:100dvh;display:flex;flex-direction:column;padding-bottom:10px}#work>*{flex:none}#top{height:clamp(170px,34vh,420px)}#screen{max-height:none;height:100%;aspect-ratio:auto}#side{overflow:auto}#work #panel{flex:1 1 0;min-height:0;overflow:auto}#tabs{margin-top:8px}#trans,#bar{padding:7px 0}
  #work.many #top{height:clamp(150px,23vh,360px)}#work.many .ln.film .bd{height:36px}#work.many .ln.cue .bd{height:36px}#work.many .ln.tr .bd{height:26px}#work.many .ln.fx .bd{height:27px}#work.many .ln.orig .bd{height:30px}#work.many .cue_ small{display:none}#work.many .cue_{line-height:27px}#work.many .fx_{line-height:19px}#work.many .cl{line-height:13px;font-size:11px}#work.many .cl svg{height:10px}#work.many #say{font-size:14px}#work.many #goals li{padding-top:1px;padding-bottom:1px;font-size:14px}#work.many #goals li:before{top:5px}}
 @media(max-width:860px){#top{grid-template-columns:1fr}:root{--hw:84px}.syn{grid-template-columns:1fr}#orig{margin-left:0}}
+.dice{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}.die{display:grid;justify-items:center;gap:6px;padding:10px 4px;height:auto}.die small{color:var(--mu)}.pips{display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);width:54px;height:54px;padding:8px;background:#f2f0ea;border-radius:9px;gap:2px}.pips i{width:9px;height:9px;border-radius:50%;background:#1c1d22;place-self:center}.spin .pips{animation:spin .35s ease-out}@keyframes spin{from{transform:rotate(-200deg) scale(.6)}}.dpic{height:76px;background:#0005;border-radius:6px;padding:8px}.dpic svg{width:100%;height:100%;fill:#7fb4d8}@media(max-width:480px){.pips{width:44px;height:44px;padding:6px}.pips i{width:7px;height:7px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <main id="home"></main>
@@ -61,5 +62,6 @@ dialog{background:var(--p);color:var(--tx);border:1px solid var(--ln);border-rad
  <div id="tabs"></div><div id="panel"></div>
 </main>
 <input id="file" type="file" accept="video/*,.mkv" hidden><input id="afile" type="file" accept="audio/*" hidden><div id="toast" role="status"></div><dialog id="dlg"></dialog>
-<script src="samples.js"></script><script src="music.js"></script><script src="engine.js"></script><script src="levels.js"></script><script src="roll.js"></script><script src="app.js"></script>
+<script src="samples.js?v=aab6aa779c"></script><script src="music.js?v=b03947a893"></script><script src="engine.js?v=9ddd82c363"></script><script src="levels.js?v=6150111586"></script><script src="roll.js?v=f188602b95"></script><script src="dice.js?v=e47bfc7e7d"></script><script src="app.js?v=dfb278259a"></script>
 </body></html>
+<!-- 20270101165926 -->
