@@ -13,7 +13,7 @@ const voyage=leads=>[["warm",0,["h9","b2"]],["walk",10,["b6","d6","h9"]],["chase
 const themeMix=()=>{const m=newMix();m.lead.v=.95;m.harm.v=.62;m.pulse.v=.55;m.drum.v=.62;m.bass.v=.7;m.orig.v=.6;return m};
 const LEVELS=[
  {id:"mood",film:"star",wk:1,n:"選情緒",sub:"同一段畫面，不同音樂",ready:true,lanes:["cue","orig"],tabs:["mood"],
-  say:"音樂會改變觀眾怎麼看同一個畫面。點時間軸上的段落，再從下面選一種情緒，會立刻播放那一段。",note:"每張卡片都有兩種配法，再點一次同一張卡片就會換。",
+  say:"音樂會改變觀眾怎麼看同一個畫面。點時間軸上的段落，再從下面選一種情緒，會立刻播放那一段。",note:"每種情緒都有兩種配法，按卡片上的按鈕切換，聽聽看哪一種更適合。",
   seed:()=>({cues:[0,5,8,12,16,19].map(t=>cue(t))}),
   ex:[{n:"依畫面換情緒",d:"每一段的音樂都跟著角色的心情走。",f:()=>({cues:[cue(0,"walk"),cue(5,"wonder"),cue(8,"play"),cue(12,"sad"),cue(16,"wonder",1),cue(19,"joy")]})},{n:"全片只用「追逐」",d:"畫面完全一樣，故事卻變了。",f:()=>({cues:[cue(0,"chase")]})}],
   goals:[{t:"把影片分成 2 段以上",f:x=>x.d.cues.length>=2,mine:true},{t:"每一段都選好情緒",c:x=>[x.d.cues.filter(q=>q.mood).length,x.d.cues.length],f:x=>x.d.cues.every(q=>q.mood)},{t:"在同一段比較 2 種以上的情緒",f:x=>x.ev.tried2},{t:"播放時按「對照」，比較有配樂和沒有配樂",f:x=>x.ev.ab},heard]},
