@@ -36,7 +36,7 @@
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 04 Jan 2027 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed.py</generator>
     <item>
       <title>【小皮快報】聲音也能用打字做出來？！電聲音樂百年秘史大公開</title>
@@ -3439,6 +3439,107 @@ Wikipedia：Vienna New Year's Concert：https://en.wikipedia.org/wiki/Vienna_New
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:05:12</itunes:duration>
       <itunes:episode>116</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>救護車經過，聲音為什麼會突然變低？｜都卜勒效應 Doppler Effect</title>
+      <description><![CDATA[救護車經過你的那一秒，警笛聲為什麼會忽然變低？司機其實什麼都沒按。本集用小皮模擬的示範音，帶你聽都卜勒效應：時速 60 公里的車，開過來大約高半音、開走大約低半音；車子越快，掉得越多。也聊聊 1845 年荷蘭科學家請小號手坐上火車吹同一個音的實驗、為什麼「越靠近越高」其實是耳朵的錯覺、會旋轉的 Leslie 喇叭，還有會自己把叫聲放低的蹄鼻蝠，以及測速、氣象雷達、超音波和天文學怎麼用同一個原理。
+
+參考資料：
+Physics Today：The fall and rise of the Doppler effect（1845 年火車實驗）：https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect
+荷蘭氣象局 KNMI：Doppler experiment Buys Ballot：https://www.knmi.nl/over-het-knmi/nieuws/doppler-experiment-buys-ballot-160-jaar-geleden
+Neuhoff & McBeath：The Doppler Illusion（美國聲學學會）：https://acoustics.org/pressroom/httpdocs/133rd/4pppa3.html
+Wikipedia：Leslie speaker：https://en.wikipedia.org/wiki/Leslie_speaker
+Wikipedia：Doppler shift compensation（蝙蝠）：https://en.wikipedia.org/wiki/Doppler_shift_compensation
+Wikipedia：Doppler effect：https://en.wikipedia.org/wiki/Doppler_effect
+小皮第115集：聲音的延遲：https://youtu.be/FFCgeozJKIg]]></description>
+      <itunes:summary><![CDATA[救護車經過你的那一秒，警笛聲為什麼會忽然變低？司機其實什麼都沒按。本集用小皮模擬的示範音，帶你聽都卜勒效應：時速 60 公里的車，開過來大約高半音、開走大約低半音；車子越快，掉得越多。也聊聊 1845 年荷蘭科學家請小號手坐上火車吹同一個音的實驗、為什麼「越靠近越高」其實是耳朵的錯覺、會旋轉的 Leslie 喇叭，還有會自己把叫聲放低的蹄鼻蝠，以及測速、氣象雷達、超音波和天文學怎麼用同一個原理。
+
+參考資料：
+Physics Today：The fall and rise of the Doppler effect（1845 年火車實驗）：https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect
+荷蘭氣象局 KNMI：Doppler experiment Buys Ballot：https://www.knmi.nl/over-het-knmi/nieuws/doppler-experiment-buys-ballot-160-jaar-geleden
+Neuhoff & McBeath：The Doppler Illusion（美國聲學學會）：https://acoustics.org/pressroom/httpdocs/133rd/4pppa3.html
+Wikipedia：Leslie speaker：https://en.wikipedia.org/wiki/Leslie_speaker
+Wikipedia：Doppler shift compensation（蝙蝠）：https://en.wikipedia.org/wiki/Doppler_shift_compensation
+Wikipedia：Doppler effect：https://en.wikipedia.org/wiki/Doppler_effect
+小皮第115集：聲音的延遲：https://youtu.be/FFCgeozJKIg]]></itunes:summary>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep117.mp3" length="4626118" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep117.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:49</itunes:duration>
+      <itunes:episode>117</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>只聽兩秒就知道是誰！Netflix、Windows 95 開機聲怎麼做的？｜聲音商標</title>
+      <description><![CDATA[只聽兩秒，你就知道要開始追劇了。這種聲音怎麼做出來的？Netflix 開場的兩聲，是聲音設計師用結婚戒指敲臥室的櫃子，再疊上放慢的鐵砧和倒著放的吉他，而且當初差一點選了山羊叫。Windows 95 的開機聲，是 Brian Eno 寫了 84 個小曲子選出來的，還是在 Mac 上寫的。也聊聊美國電台 NBC 的三聲鐘響、THX 從亂到合的 Deep Note，以及好記的三個秘訣。本集示範音都是小皮自己做的，沒有使用品牌原聲。
+
+參考資料：
+Twenty Thousand Hertz：Netflix 的聲音（製作人訪談）：https://www.20k.org/episodes/netflix
+Microsoft 開發者部落格：Brian Eno 談 Windows 95 開機聲：https://devblogs.microsoft.com/oldnewthing/20030908-00/?p=42623
+The Register：Windows 95 開機聲進入美國國會圖書館：https://www.theregister.com/2025/04/11/windows_95_library_of_congress/
+Wikipedia：Deep Note（THX）：https://en.wikipedia.org/wiki/Deep_Note
+Wikipedia：NBC chimes：https://en.wikipedia.org/wiki/NBC_chimes
+哈佛大學：Sounds as Trademarks：https://cyber.harvard.edu/IPCoop/sounds.html
+關鍵評論網：台灣的聲音商標：https://www.thenewslens.com/article/166089
+小皮第104集：垃圾車音樂與聲音設計：https://youtu.be/We83NTeBZXo]]></description>
+      <itunes:summary><![CDATA[只聽兩秒，你就知道要開始追劇了。這種聲音怎麼做出來的？Netflix 開場的兩聲，是聲音設計師用結婚戒指敲臥室的櫃子，再疊上放慢的鐵砧和倒著放的吉他，而且當初差一點選了山羊叫。Windows 95 的開機聲，是 Brian Eno 寫了 84 個小曲子選出來的，還是在 Mac 上寫的。也聊聊美國電台 NBC 的三聲鐘響、THX 從亂到合的 Deep Note，以及好記的三個秘訣。本集示範音都是小皮自己做的，沒有使用品牌原聲。
+
+參考資料：
+Twenty Thousand Hertz：Netflix 的聲音（製作人訪談）：https://www.20k.org/episodes/netflix
+Microsoft 開發者部落格：Brian Eno 談 Windows 95 開機聲：https://devblogs.microsoft.com/oldnewthing/20030908-00/?p=42623
+The Register：Windows 95 開機聲進入美國國會圖書館：https://www.theregister.com/2025/04/11/windows_95_library_of_congress/
+Wikipedia：Deep Note（THX）：https://en.wikipedia.org/wiki/Deep_Note
+Wikipedia：NBC chimes：https://en.wikipedia.org/wiki/NBC_chimes
+哈佛大學：Sounds as Trademarks：https://cyber.harvard.edu/IPCoop/sounds.html
+關鍵評論網：台灣的聲音商標：https://www.thenewslens.com/article/166089
+小皮第104集：垃圾車音樂與聲音設計：https://youtu.be/We83NTeBZXo]]></itunes:summary>
+      <pubDate>Sun, 03 Jan 2027 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep118.mp3" length="4386209" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep118.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:34</itunes:duration>
+      <itunes:episode>118</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork.jpg"/>
+    </item>
+    <item>
+      <title>拍一下手，就能把整座教堂帶回家？｜摺積殘響 Convolution Reverb</title>
+      <description><![CDATA[拍一下手、錄起來，就能把整座教堂的聲音帶回家？本集用示範音帶你認識摺積殘響：房間的「指紋」叫做脈衝響應，把聲音的每一個點都拖上一條教堂的尾巴，全部疊起來，就是摺積。你會聽到同一段音樂放進浴室和大教堂，甚至裝進大鐘和小鐵罐。也聊聊史丹佛大學的學者在聖索菲亞戳破四顆氣球，讓合唱團在美國唱出古蹟的殘響、1999 年 Sony 第一台即時運算的機器，以及蘇格蘭地下油槽長達 75 秒的世界最久殘響。
+
+參考資料：
+史丹佛大學 Icons of Sound：聖索菲亞的聲音重現：https://ccrma.stanford.edu/groups/iconsofsound/auralizations/
+NPR：在虛擬的聖索菲亞裡唱歌：https://www.npr.org/transcripts/808404928
+Smithsonian：You Can Hear Hagia Sophia's Sublime Acoustics：https://www.smithsonianmag.com/smart-news/you-can-hear-hagia-sophias-sublime-acoustics-without-trip-istanbul-180961563/
+Sound On Sound：Sony DRE-S777（1999）：https://www.soundonsound.com/reviews/sony-dre-s777
+Cox & Kilpatrick：世界最久的殘響（Inchindown 油槽）：https://salford-repository.worktribe.com/output/1417370/a-record-longest-echo-within-the-inchindown-oil-despository
+Wikipedia：Convolution reverb：https://en.wikipedia.org/wiki/Convolution_reverb
+小皮第26集：殘響 Reverb：https://youtu.be/rLNU7ZFummg]]></description>
+      <itunes:summary><![CDATA[拍一下手、錄起來，就能把整座教堂的聲音帶回家？本集用示範音帶你認識摺積殘響：房間的「指紋」叫做脈衝響應，把聲音的每一個點都拖上一條教堂的尾巴，全部疊起來，就是摺積。你會聽到同一段音樂放進浴室和大教堂，甚至裝進大鐘和小鐵罐。也聊聊史丹佛大學的學者在聖索菲亞戳破四顆氣球，讓合唱團在美國唱出古蹟的殘響、1999 年 Sony 第一台即時運算的機器，以及蘇格蘭地下油槽長達 75 秒的世界最久殘響。
+
+參考資料：
+史丹佛大學 Icons of Sound：聖索菲亞的聲音重現：https://ccrma.stanford.edu/groups/iconsofsound/auralizations/
+NPR：在虛擬的聖索菲亞裡唱歌：https://www.npr.org/transcripts/808404928
+Smithsonian：You Can Hear Hagia Sophia's Sublime Acoustics：https://www.smithsonianmag.com/smart-news/you-can-hear-hagia-sophias-sublime-acoustics-without-trip-istanbul-180961563/
+Sound On Sound：Sony DRE-S777（1999）：https://www.soundonsound.com/reviews/sony-dre-s777
+Cox & Kilpatrick：世界最久的殘響（Inchindown 油槽）：https://salford-repository.worktribe.com/output/1417370/a-record-longest-echo-within-the-inchindown-oil-despository
+Wikipedia：Convolution reverb：https://en.wikipedia.org/wiki/Convolution_reverb
+小皮第26集：殘響 Reverb：https://youtu.be/rLNU7ZFummg]]></itunes:summary>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/ep119.mp3" length="4562588" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/ep119.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:45</itunes:duration>
+      <itunes:episode>119</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>

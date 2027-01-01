@@ -36,7 +36,7 @@ Electroacoustic music runs deep, Little Pi makes it simple.]]></itunes:summary>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 04 Jan 2027 12:00:00 +0800</lastBuildDate>
     <generator>generate_podcast_feed_en.py</generator>
     <item>
       <title>Sound Made From Typing?! A Hundred Years of Electroacoustic Music</title>
@@ -3389,6 +3389,107 @@ Wikipedia：Vienna New Year's Concert: https://en.wikipedia.org/wiki/Vienna_New_
       <link>https://zoelin.me/podcast.html</link>
       <itunes:duration>00:04:40</itunes:duration>
       <itunes:episode>116</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Why Does an Ambulance Siren Drop as It Passes You? The Doppler Effect</title>
+      <description><![CDATA[The second an ambulance passes you, its siren suddenly drops. But the driver didn't press anything. With simulated audio examples, this episode lets you hear the Doppler effect: at 60 km/h, a siren sounds about a half step higher coming toward you and about a half step lower driving away, and the faster the car, the bigger the drop. We also visit the 1845 experiment in the Netherlands that put horn players on a train, find out why a sound that seems to rise as it approaches is fooling your ears, listen to a spinning Leslie speaker, and meet horseshoe bats that lower their own calls, plus speed guns, weather radar, ultrasound and astronomy.
+
+References:
+Physics Today：The fall and rise of the Doppler effect（1845 年火車實驗）: https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect
+荷蘭氣象局 KNMI：Doppler experiment Buys Ballot: https://www.knmi.nl/over-het-knmi/nieuws/doppler-experiment-buys-ballot-160-jaar-geleden
+Neuhoff & McBeath：The Doppler Illusion（美國聲學學會）: https://acoustics.org/pressroom/httpdocs/133rd/4pppa3.html
+Wikipedia：Leslie speaker: https://en.wikipedia.org/wiki/Leslie_speaker
+Wikipedia：Doppler shift compensation（蝙蝠）: https://en.wikipedia.org/wiki/Doppler_shift_compensation
+Wikipedia：Doppler effect: https://en.wikipedia.org/wiki/Doppler_effect
+小皮第115集：聲音的延遲: https://youtu.be/FFCgeozJKIg]]></description>
+      <itunes:summary><![CDATA[The second an ambulance passes you, its siren suddenly drops. But the driver didn't press anything. With simulated audio examples, this episode lets you hear the Doppler effect: at 60 km/h, a siren sounds about a half step higher coming toward you and about a half step lower driving away, and the faster the car, the bigger the drop. We also visit the 1845 experiment in the Netherlands that put horn players on a train, find out why a sound that seems to rise as it approaches is fooling your ears, listen to a spinning Leslie speaker, and meet horseshoe bats that lower their own calls, plus speed guns, weather radar, ultrasound and astronomy.
+
+References:
+Physics Today：The fall and rise of the Doppler effect（1845 年火車實驗）: https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect
+荷蘭氣象局 KNMI：Doppler experiment Buys Ballot: https://www.knmi.nl/over-het-knmi/nieuws/doppler-experiment-buys-ballot-160-jaar-geleden
+Neuhoff & McBeath：The Doppler Illusion（美國聲學學會）: https://acoustics.org/pressroom/httpdocs/133rd/4pppa3.html
+Wikipedia：Leslie speaker: https://en.wikipedia.org/wiki/Leslie_speaker
+Wikipedia：Doppler shift compensation（蝙蝠）: https://en.wikipedia.org/wiki/Doppler_shift_compensation
+Wikipedia：Doppler effect: https://en.wikipedia.org/wiki/Doppler_effect
+小皮第115集：聲音的延遲: https://youtu.be/FFCgeozJKIg]]></itunes:summary>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep117.mp3" length="4150795" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep117.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:19</itunes:duration>
+      <itunes:episode>117</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Two Seconds and You Know Who It Is! How the Netflix and Windows 95 Sounds Were Made</title>
+      <description><![CDATA[Two seconds of sound, and you know it's time to binge your favorite show. How are sounds like that made? The two knocks of Netflix came from a wedding ring on a bedroom cabinet, layered with a slowed-down anvil and a backwards guitar, and the company almost went with a goat. The Windows 95 startup sound was chosen from 84 tiny pieces by Brian Eno, who wrote it on a Mac. We also meet the three chimes of NBC, the THX Deep Note, and three secrets of a sound you can't forget. All audio examples were made by Little Pi; no original brand sounds are used.
+
+References:
+Twenty Thousand Hertz：Netflix 的聲音（製作人訪談）: https://www.20k.org/episodes/netflix
+Microsoft 開發者部落格：Brian Eno 談 Windows 95 開機聲: https://devblogs.microsoft.com/oldnewthing/20030908-00/?p=42623
+The Register：Windows 95 開機聲進入美國國會圖書館: https://www.theregister.com/2025/04/11/windows_95_library_of_congress/
+Wikipedia：Deep Note（THX）: https://en.wikipedia.org/wiki/Deep_Note
+Wikipedia：NBC chimes: https://en.wikipedia.org/wiki/NBC_chimes
+哈佛大學：Sounds as Trademarks: https://cyber.harvard.edu/IPCoop/sounds.html
+關鍵評論網：台灣的聲音商標: https://www.thenewslens.com/article/166089
+小皮第104集：垃圾車音樂與聲音設計: https://youtu.be/We83NTeBZXo]]></description>
+      <itunes:summary><![CDATA[Two seconds of sound, and you know it's time to binge your favorite show. How are sounds like that made? The two knocks of Netflix came from a wedding ring on a bedroom cabinet, layered with a slowed-down anvil and a backwards guitar, and the company almost went with a goat. The Windows 95 startup sound was chosen from 84 tiny pieces by Brian Eno, who wrote it on a Mac. We also meet the three chimes of NBC, the THX Deep Note, and three secrets of a sound you can't forget. All audio examples were made by Little Pi; no original brand sounds are used.
+
+References:
+Twenty Thousand Hertz：Netflix 的聲音（製作人訪談）: https://www.20k.org/episodes/netflix
+Microsoft 開發者部落格：Brian Eno 談 Windows 95 開機聲: https://devblogs.microsoft.com/oldnewthing/20030908-00/?p=42623
+The Register：Windows 95 開機聲進入美國國會圖書館: https://www.theregister.com/2025/04/11/windows_95_library_of_congress/
+Wikipedia：Deep Note（THX）: https://en.wikipedia.org/wiki/Deep_Note
+Wikipedia：NBC chimes: https://en.wikipedia.org/wiki/NBC_chimes
+哈佛大學：Sounds as Trademarks: https://cyber.harvard.edu/IPCoop/sounds.html
+關鍵評論網：台灣的聲音商標: https://www.thenewslens.com/article/166089
+小皮第104集：垃圾車音樂與聲音設計: https://youtu.be/We83NTeBZXo]]></itunes:summary>
+      <pubDate>Sun, 03 Jan 2027 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep118.mp3" length="3765019" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep118.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:03:55</itunes:duration>
+      <itunes:episode>118</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://zoelin.me/podcast/artwork-en.jpg"/>
+    </item>
+    <item>
+      <title>Clap Once and Take a Whole Cathedral Home? Convolution Reverb</title>
+      <description><![CDATA[Clap once, record it, and take a whole cathedral home? With audio examples, this episode explains convolution reverb. A room's fingerprint is called its impulse response. Give every dot of sound its own cathedral tail, add them all up, and that's convolution. Hear the same music in a bathroom and a cathedral, and even inside a bell and a tin can. We also visit Hagia Sophia, where Stanford scholars popped four balloons so that a choir in America could sing in its sound, Sony's first real-time machine from 1999, and a Scottish oil tank where sound lasted 75 seconds.
+
+References:
+史丹佛大學 Icons of Sound：聖索菲亞的聲音重現: https://ccrma.stanford.edu/groups/iconsofsound/auralizations/
+NPR：在虛擬的聖索菲亞裡唱歌: https://www.npr.org/transcripts/808404928
+Smithsonian：You Can Hear Hagia Sophia's Sublime Acoustics: https://www.smithsonianmag.com/smart-news/you-can-hear-hagia-sophias-sublime-acoustics-without-trip-istanbul-180961563/
+Sound On Sound：Sony DRE-S777（1999）: https://www.soundonsound.com/reviews/sony-dre-s777
+Cox & Kilpatrick：世界最久的殘響（Inchindown 油槽）: https://salford-repository.worktribe.com/output/1417370/a-record-longest-echo-within-the-inchindown-oil-despository
+Wikipedia：Convolution reverb: https://en.wikipedia.org/wiki/Convolution_reverb
+小皮第26集：殘響 Reverb: https://youtu.be/rLNU7ZFummg]]></description>
+      <itunes:summary><![CDATA[Clap once, record it, and take a whole cathedral home? With audio examples, this episode explains convolution reverb. A room's fingerprint is called its impulse response. Give every dot of sound its own cathedral tail, add them all up, and that's convolution. Hear the same music in a bathroom and a cathedral, and even inside a bell and a tin can. We also visit Hagia Sophia, where Stanford scholars popped four balloons so that a choir in America could sing in its sound, Sony's first real-time machine from 1999, and a Scottish oil tank where sound lasted 75 seconds.
+
+References:
+史丹佛大學 Icons of Sound：聖索菲亞的聲音重現: https://ccrma.stanford.edu/groups/iconsofsound/auralizations/
+NPR：在虛擬的聖索菲亞裡唱歌: https://www.npr.org/transcripts/808404928
+Smithsonian：You Can Hear Hagia Sophia's Sublime Acoustics: https://www.smithsonianmag.com/smart-news/you-can-hear-hagia-sophias-sublime-acoustics-without-trip-istanbul-180961563/
+Sound On Sound：Sony DRE-S777（1999）: https://www.soundonsound.com/reviews/sony-dre-s777
+Cox & Kilpatrick：世界最久的殘響（Inchindown 油槽）: https://salford-repository.worktribe.com/output/1417370/a-record-longest-echo-within-the-inchindown-oil-despository
+Wikipedia：Convolution reverb: https://en.wikipedia.org/wiki/Convolution_reverb
+小皮第26集：殘響 Reverb: https://youtu.be/rLNU7ZFummg]]></itunes:summary>
+      <pubDate>Mon, 04 Jan 2027 12:00:00 +0800</pubDate>
+      <enclosure url="https://zoelin.me/podcast/audio/en/ep119.mp3" length="4005345" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://zoelin.me/podcast/audio/en/ep119.mp3</guid>
+      <link>https://zoelin.me/podcast.html</link>
+      <itunes:duration>00:04:10</itunes:duration>
+      <itunes:episode>119</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
