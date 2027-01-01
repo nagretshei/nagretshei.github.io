@@ -8,7 +8,7 @@ const clone=o=>JSON.parse(JSON.stringify(o)),clamp=(x,a,b)=>Math.max(a,Math.min(
 const KEY="blockscore-v1";let S={done:{},songs:{},custom:{},uid:1};
 try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&o.songs)S={...S,...o}}catch(e){}
 let warned=false;const persist=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){if(!warned){warned=true;toast("這個瀏覽器不能存檔，記得下載作品")}}};
-getLoop=id=>LOOP[id]||S.custom[id];
+getLoop=id=>dice&&dice.loop&&id===dice.loop.id?dice.loop:LOOP[id]||S.custom[id];
 const newMix=()=>Object.fromEntries(TRACKS.map(t=>[t.id,{v:.8,m:false,s:false}]));
 const mk=(L,c,n)=>({t:getLoop(L).t,loop:L,c,n});
 let L=null,D=null,sel=null,pick=null,tab="drum",undo=[],redo=[];
@@ -59,7 +59,7 @@ document.addEventListener("visibilitychange",()=>{if(document.hidden)halt()});
 function facts(){const end=songEnd(D),lay=Array(D.cells).fill(0),ok=D.clips.filter(k=>getLoop(k.loop)&&k.c<D.cells);ok.forEach(k=>{if(k.t!=="fx"&&!D.mix[k.t].m)for(let c=k.c;c<Math.min(D.cells,k.c+k.n);c++)lay[c]++});
  const ids=new Set(ok.map(k=>k.loop)),ev={...D.ev},tr=ev.tried||{};for(const t in tr)ev["tried_"+t]=tr[t].length;ev.progs=(ev.pset||[]).length;
  const x={s:D,ev,lay,end,cells:D.cells,ids,has:t=>ok.some(k=>k.t===t),at:(t,c)=>ok.find(k=>k.t===t&&k.c<=c&&c<k.c+k.n),n:st=>[...ids].filter(i=>COUNT[st](getLoop(i))).length,ins:a=>[...ids].some(i=>a.includes(getLoop(i).ins)),
-  own:t=>ok.filter(k=>k.t===t&&S.custom[k.loop]).map(k=>S.custom[k.loop]).sort((a,b)=>b.notes.length-a.notes.length)[0],anyOwn:[...ids].some(i=>S.custom[i]),
+  own:t=>ok.filter(k=>k.t===t&&S.custom[k.loop]&&!S.custom[k.loop].dice).map(k=>S.custom[k.loop]).sort((a,b)=>b.notes.length-a.notes.length)[0],anyOwn:[...ids].some(i=>S.custom[i]&&!S.custom[i].dice),
   drop:()=>{for(const k of ok)if(k.loop==="x1"&&ok.some(q=>q.loop==="x2"&&q.c===k.c+k.n))return k.c+k.n;return-1}};return x}
 let winT=0;
 function goals(){const x=facts(),u=$("#goals");let n=0;u.innerHTML="";for(const q of L.goals){const ok=!!q.f(x),c=q.c&&q.c(x),li=el("li",ok?"ok":"",q.t+(c?` ${Math.min(...c)}/${c[1]}`:""));if(ok)n++;u.append(li)}
@@ -91,7 +91,12 @@ function drawLib(){const T=$("#tabs"),B=$("#lib");T.innerHTML="";B.innerHTML="";
  for(const l of list){const b=el("button","blk"+(pick===l.id?" sel":"")+((L.star?COUNT[L.star](l):st.includes(l.st))?" rec":""));b.type="button";b.dataset.id=l.id;b.style.setProperty("--c",TR[tab].c);b.innerHTML=thumb(l,D.prog);b.append(el("b","",l.n),el("small","",l.fx?l.en:l.st?STYLES[l.st]:"我的"));b.setAttribute("aria-label",`${l.n}，點一下試聽，拖到軌道上使用`);
   b.onpointerdown=e=>grab(e,l.id,null);b.onclick=e=>{if(e.detail===0)tapBlock(l.id)};
   if(S.custom[l.id]){const w=el("div","cust");w.append(b,btn("x","✕",()=>dropCustom(l.id),"刪掉這塊自己的積木"));B.append(w)}else B.append(b)}
- if(tab!=="fx"){const b=btn("blk new","",()=>openRoll(null,tab));b.style.setProperty("--c",TR[tab].c);b.append(el("b","","＋ 自己寫"),el("small","",tab==="drum"?"鼓的格子":"鋼琴捲簾"));B.append(b)}paintPlay()}
+ if(tab!=="fx"){const b=btn("blk new","",()=>openRoll(null,tab));b.style.setProperty("--c",TR[tab].c);b.append(el("b","","＋ 自己寫"),el("small","",tab==="drum"?"鼓的格子":"鋼琴捲簾"));B.append(b)}
+ if(tab==="lead"){const b=btn("blk new","",()=>openDice(diceHost()));b.style.setProperty("--c",TR.lead.c);b.append(el("b","","🎲 擲骰子"),el("small","","幫你想一條旋律"));B.append(b)}paintPlay()}
+/* 骰子視窗：跟現在的伴奏一起播；放進去就變成自己的積木（要改過音才算「自己寫的」） */
+const diceHost=()=>({ins:VOICES.lead,prog:()=>D.prog,play:l=>{const back=[...new Map(D.clips.filter(k=>k.t!=="lead"&&k.t!=="fx").map(k=>[k.t,k])).values()].map(k=>({...k,c:0,n:2}));go({kind:"pv",id:l.id,song:()=>({bpm:D.bpm,prog:D.prog,mix:newMix(),clips:[...back,{t:"lead",loop:l.id,c:0,n:2}]}),end:()=>CELL*2,loop:false})},
+ use:(l,open)=>{const id="u"+S.uid++;S.custom[id]={id,t:"lead",n:"骰子 "+(S.uid-1),notes:l.notes,ins:l.ins,prog:l.prog,rev:1,custom:true,dice:true};snap();let a=0;while(a<D.cells&&D.clips.some(k=>k.t==="lead"&&k.c<=a&&a<k.c+k.n))a++;
+  if(a<D.cells){let n=1;while(a+n<D.cells&&!D.clips.some(k=>k.t==="lead"&&k.c===a+n))n++;put(id,a,n)}else{changed();drawTime();toast("軌道滿了，先存進積木庫，拖到軌道上用")}drawLib();const c=D.clips.find(k=>k.loop===id);if(open)openRoll(c||{t:"lead",loop:id,c:0,n:2});else if(a<D.cells)toast("放到軌道上了，按 ▶ 聽聽看")}});
 function dropCustom(id){dialog("刪掉「"+S.custom[id].n+"」？",["用到這塊積木的地方也會一起消失。"],[["不要刪",null,"big"],["刪掉",()=>{halt();delete S.custom[id];for(const k in S.songs)S.songs[k].clips=S.songs[k].clips.filter(c=>c.loop!==id);undo=[];redo=[];sel=pick=null;changed();drawLib();drawTime()}]])}
 function tapBlock(id){const l=getLoop(id);const same=pick===id;pick=same&&!live()?pick:id;tried(l.t,id);document.querySelectorAll("#lib .blk").forEach(b=>b.classList.toggle("sel",b.dataset.id===pick));$("#lane").dataset.want=l.t;document.querySelectorAll(".trk").forEach(r=>r.classList.toggle("want",r.dataset.t===l.t));if(live())toast("點軌道上的格子，就會放進去");else audition(id)}
 
@@ -239,7 +244,7 @@ function saveRoll(name){const R=roll;if(!R.ns.length)return toast("先放幾個�
 // ===== 全螢幕碎片、過關畫面 =====
 const fx=$("#boom"),fg=fx.getContext("2d");let bits=[];
 function boom(x,y,c,n,pw=1){if(calm)n=Math.ceil(n/5);for(let i=0;i<n&&bits.length<700;i++){const a=Math.random()*6.283,v=(80+Math.random()*320)*pw;bits.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-140*pw,s:3+Math.random()*8*pw,r:Math.random()*6,w:(Math.random()-.5)*14,c:Math.random()<.2?"#fff":c,t:1})}}
-function fanfare(){const c=audio();if(!ENG.ready)return;const r=makeRig(c,newMix()),t=c.currentTime+.05;fxHit(r,t,"impact",2);[[0,"tpt",69],[.16,"tpt",69],[.32,"tpt",69],[.48,"tpt",72]].forEach(([d,i,p],k)=>note(r,t+d,"lead",i,p,k===3?.4:.12,1));for(const[d,l,ch]of[[.48,.42,[53,57,60,65]],[.95,.42,[55,59,62,67]],[1.42,2.2,[48,55,60,64,67,72]]]){ch.forEach(p=>{note(r,t+d,"harm",p<60?"brsL":"tpt",p,l,.7);note(r,t+d,"harm","str",p,l,.7)});hit(r,t+d,"taiko",1);hit(r,t+d,"bd",1)}[76,79].forEach((p,i)=>note(r,t+1.42,"lead","tpt",p,2.1,i?.7:1));hit(r,t+1.42,"clash",1);for(let i=0;i<8;i++)hit(r,t+1.42+i*.09,"msn",.5+i*.06);for(let i=0;i<7;i++)note(r,t+1.5+i*.07,"pulse","glk",[72,76,79,84,88,91,96][i],.6,.8)}
+function fanfare(){const c=audio();if(!ENG.ready)return;const r=makeRig(c,newMix()),t=c.currentTime+.05;fxHit(r,t,"impact",2);[[0,"tpt",60],[.16,"tpt",64],[.32,"tpt",67],[.48,"tpt",72]].forEach(([d,i,p],k)=>note(r,t+d,"lead",i,p,k===3?.4:.12,1));for(const[d,l,ch]of[[.48,.42,[53,57,60,65]],[.95,.42,[55,59,62,67]],[1.42,2.2,[48,55,60,64,67,72]]]){ch.forEach(p=>{note(r,t+d,"harm",p<60?"brsL":"tpt",p,l,.7);note(r,t+d,"harm","str",p,l,.7)});hit(r,t+d,"taiko",1);hit(r,t+d,"bd",1)}[76,79].forEach((p,i)=>note(r,t+1.42,"lead","tpt",p,2.1,i?.7:1));hit(r,t+1.42,"clash",1);for(let i=0;i<8;i++)hit(r,t+1.42+i*.09,"msn",.5+i*.06);for(let i=0;i<7;i++)note(r,t+1.5+i*.07,"pulse","glk",[72,76,79,84,88,91,96][i],.6,.8)}
 const xp=()=>LEVELS.filter(l=>S.done[l.id]).length,rank=n=>RANKS[Math.min(RANKS.length-1,Math.floor(n*(RANKS.length-1)/LEVELS.length))];
 function win(){const lv=L,a=xp();S.done[lv.id]=true;persist();const b=xp();halt();ST.hp=0;ST.hpv=0;stageWin();fanfare();document.body.classList.add("quake");setTimeout(()=>document.body.classList.remove("quake"),900);
  const W=innerWidth,H=innerHeight,cs=TRACKS.map(t=>t.c);for(let k=0;k<(calm?2:9);k++)setTimeout(()=>boom(W*(.1+.8*Math.random()),H*(.15+.5*Math.random()),cs[k%6],60,1.5),k*190);
