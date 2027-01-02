@@ -20,7 +20,7 @@ async function syncSend(last){if(!LINK||LINK.bad||syBlank(S))return;const body=J
  try{const r=await syCall("work",{method:"POST",body,keepalive:!!last&&body.length<50000});if(r.status===401)return syBad();if(r.status===429)return syncDirty();if(!r.ok)throw r.status;syLast=body;syWait=8000;syShow(syName()+"已傳給老師 ✓")}
  catch(e){syWait=Math.min(120000,syWait*2);syShow(syName()+"還沒傳出去，會再試",true);syncDirty()}finally{syBusy=false}}
 async function syncStart(){if(!LINK)return;if(LINK.bad)return syBad();syShow(syName()+"老師看得到你的作品");
- try{const r=await syCall("me");if(r.status===401)return syBad();if(!r.ok)throw r.status;const m=await r.json();LINK.name=m.name;ls(LINKKEY,JSON.stringify(LINK));syShow(syName()+"老師看得到你的作品");
+ try{const r=await syCall("me");if(r.status===401)return syBad();if(!r.ok)throw r.status;const m=await r.json();LINK.name=m.name;ls(LINKKEY,JSON.stringify(LINK));syShow(syName()+(syLast?"已傳給老師 ✓":"老師看得到你的作品"));
   if(m.has&&syBlank(S)){const w=await syCall("work");if(w.ok){const x=await w.json();if(syBlank(S)){halt();S=x;start();toast("接上你上次的作品")}}}}catch(e){}
  syncSend()}
 addEventListener("online",()=>{syWait=8000;syncSend()});addEventListener("pagehide",()=>syncSend(true));document.addEventListener("visibilitychange",()=>{if(document.hidden)syncSend(true)});
