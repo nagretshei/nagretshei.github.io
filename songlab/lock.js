@@ -1,0 +1,2 @@
+/* 每堂密碼的比對值，由 tools/set_codes.py 產生 */
+window.LOCK=[{"s": "fe3011e4f766d680", "h": "ce0914f1423299122f8a4a5c4e4a8bcda202e8bc77ad4e58f04d11eb7f357fbf"}, {"s": "c3bac57c65ecc35d", "h": "c2adbdba3eb2e5ddf08c0ee047e80953a848b89c2ed408bef7f6312d90b01e4b"}, {"s": "4f7c35ab3e1beaac", "h": "cce040c7419fbebd31a586366a3d678d0ea650a1e0a989f5e24065cc1d5411e5"}, {"s": "0cc3d4b77f8e7496", "h": "4c6a2564219156940569c4b6e521338247a549c5166810cfa7f5dff32d9fb3cc"}];
