@@ -49,12 +49,14 @@ dialog.wide{max-width:min(1000px,96vw)}dialog.roll{max-width:min(1360px,98vw);pa
 #win{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#03040cb8;padding:14px;overflow:auto}.wbox{position:relative;text-align:center;display:grid;justify-items:center;gap:8px;max-width:640px}.rays{position:fixed;left:50%;top:50%;width:220vmax;height:220vmax;margin:-110vmax;background:repeating-conic-gradient(#ffe14d26 0 9deg,#0000 9deg 20deg);animation:spin 26s linear infinite;z-index:-1}@keyframes spin{to{transform:rotate(1turn)}}
 .stamp{font-size:clamp(52px,14vw,128px);font-weight:900;line-height:1;color:#fff;text-shadow:0 .04em 0 #ffe14d,0 .08em 0 #ff9a2e,0 .12em 0 #ff4d5e,0 .17em 0 #6d1028;animation:slam .5s cubic-bezier(.2,1.6,.4,1) both}@keyframes slam{0%{transform:scale(5) rotate(-12deg);opacity:0}60%{transform:scale(.92) rotate(-3deg);opacity:1}100%{transform:rotate(-3deg)}}.en{font:900 clamp(16px,4vw,28px)/1 ui-monospace,Menlo,monospace;margin-top:20px;color:#7dffb0}.sr{font-size:clamp(70px,16vw,130px);line-height:1;font-weight:900;color:#ffe14d;text-shadow:0 0 50px #ff9a2e,0 6px 0 #a35b00;animation:slam .5s .45s cubic-bezier(.2,1.6,.4,1) both}#win .xp{width:min(420px,80vw)}#win .rk{font-size:20px}.rk.up{color:#ffe14d;animation:pop .5s 1.2s 3 alternate both}@keyframes pop{from{transform:scale(1)}to{transform:scale(1.25)}}#win .daw{background:#0009;padding:8px 12px;text-align:left}
 .quake{animation:quake .9s}@keyframes quake{0%,100%{transform:none}10%,50%{transform:translate(-10px,6px)}20%,60%{transform:translate(9px,-7px)}30%,70%{transform:translate(-7px,-5px)}40%,80%{transform:translate(6px,5px)}}
+#syn{font-size:12px;text-align:center;padding:5px 10px 0;opacity:.75}#syn:empty{display:none}#syn.bad{color:#ffe14d;opacity:1}
 @media(max-width:1240px){.lcd #pos,#dl .t{display:none}#mixb .t{display:none}.tempo input{width:64px}}
 @media(max-width:900px){.tab small{display:none}}
 @media(max-width:619px){#game{padding-left:6px;padding-right:6px}#title{flex-basis:calc(100% - 200px);font-size:15px;overflow:hidden;text-overflow:ellipsis}.tempo input{width:76px}#stagew{height:150px;overflow:visible;margin-bottom:0}#hud{position:static;max-width:none;margin:0;border-right:0;border-left:4px solid var(--grid);background:var(--p)}#stagew{height:auto}#stage,#vid{position:relative;display:block;height:130px;inset:auto}#vid:not([hidden])+#stage{position:absolute;top:0}.hd{height:42px;border-left-width:3px}.trk{height:42px}.hd .nm b,.hd .ms{display:none}.hd .nm{justify-content:center;font-size:18px;padding:0}.tab{flex-direction:column;gap:0;font-size:12px;line-height:1.3;min-height:46px}#lib{grid-template-columns:repeat(3,1fr);gap:5px}.blk{height:50px;padding:2px 5px}.blk b{font-size:12px}.blk small{font-size:0}.blk.rec small:before{font-size:11px}.blk svg{height:20px}#clipbar button{padding:4px 9px}button.sm{padding:4px 8px}.lcd{font-size:14px;padding:12px 7px}.lcd small,.lcd #pos{display:none}#prog{flex:1 1 90px;min-width:0}#bar .t{display:none}}
 @media(max-height:480px) and (orientation:landscape){#stagew{height:130px}#bar{position:static}.trk,.hd{height:36px}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}}
 </style></head><body>
+<div id="syn" role="status"></div>
 <main id="mapv"></main>
 <main id="game" hidden>
  <div id="bar"><button class="sm" id="map" type="button" aria-label="回任務地圖">☰</button><span id="title"></span>
@@ -71,6 +73,6 @@ dialog.wide{max-width:min(1000px,96vw)}dialog.roll{max-width:min(1360px,98vw);pa
  <div id="clipbar"></div><div id="tabs"></div><div id="libw"><p id="tabd"></p><div id="lib"></div></div>
 </main>
 <input id="file" type="file" accept="video/*" hidden><div id="win" hidden></div><canvas id="boom"></canvas><div id="toast" role="status"></div><dialog id="dlg"></dialog>
-<script src="samples.js?v=aab6aa779c"></script><script src="music.js?v=026b1fbd0d"></script><script src="levels.js?v=9f95db56ff"></script><script src="engine.js?v=f41afc7c9f"></script><script src="stage.js?v=b573570607"></script><script src="dice.js?v=e47bfc7e7d"></script><script src="app.js?v=42f3e6b6ef"></script>
+<script src="samples.js?v=aab6aa779c"></script><script src="music.js?v=026b1fbd0d"></script><script src="levels.js?v=9f95db56ff"></script><script src="engine.js?v=f41afc7c9f"></script><script src="stage.js?v=b573570607"></script><script src="dice.js?v=e47bfc7e7d"></script><script src="sync_app.js?v=cf4c580357"></script><script src="sync.js?v=e2aaa9db47"></script><script src="app.js?v=cb09325e6a"></script>
 </body></html>
-<!-- 20270101171051 -->
+<!-- 20270102164658 -->

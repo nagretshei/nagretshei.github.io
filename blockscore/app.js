@@ -5,9 +5,9 @@ const btn=(c,h,f,lab)=>{const b=el("button",c,h);b.type="button";b.onclick=f;if(
 const clone=o=>JSON.parse(JSON.stringify(o)),clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 
 // ===== 存檔（只存在這台裝置） =====
-const KEY="blockscore-v1";let S={done:{},songs:{},custom:{},uid:1};
-try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&o.songs)S={...S,...o}}catch(e){}
-let warned=false;const persist=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){if(!warned){warned=true;toast("這個瀏覽器不能存檔，記得下載作品")}}};
+const KEY="blockscore-v1"+SID;let S={done:{},songs:{},custom:{},uid:1};
+if(!VW)try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&o.songs)S={...S,...o}}catch(e){}
+let warned=false;const persist=()=>{if(VW)return;syncDirty();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){if(!warned){warned=true;toast("這個瀏覽器不能存檔，記得下載作品")}}};
 getLoop=id=>dice&&dice.loop&&id===dice.loop.id?dice.loop:LOOP[id]||S.custom[id];
 const newMix=()=>Object.fromEntries(TRACKS.map(t=>[t.id,{v:.8,m:false,s:false}]));
 const mk=(L,c,n)=>({t:getLoop(L).t,loop:L,c,n});
@@ -65,7 +65,7 @@ let winT=0;
 function goals(){const x=facts(),u=$("#goals");let n=0;u.innerHTML="";for(const q of L.goals){const ok=!!q.f(x),c=q.c&&q.c(x),li=el("li",ok?"ok":"",q.t+(c?` ${Math.min(...c)}/${c[1]}`:""));if(ok)n++;u.append(li)}
  if(L.studio)ST.hp=1-Math.min(.8,Math.max(0,...x.lay)*.13);else ST.hp=1-n/L.goals.length;
  if(goals.last!==undefined&&goals.id===L.id&&n>goals.last&&n<L.goals.length){ping();if(n>0)$("#goals").classList.add("hit");setTimeout(()=>$("#goals").classList.remove("hit"),400)}goals.last=n;goals.id=L.id;
- clearTimeout(winT);if(!L.studio&&n===L.goals.length&&!S.done[L.id]){const lv=L;winT=setTimeout(()=>{if(L===lv&&!dlg.open&&!S.done[lv.id])win()},700)}
+ clearTimeout(winT);if(!VW&&!L.studio&&n===L.goals.length&&!S.done[L.id]){const lv=L;winT=setTimeout(()=>{if(L===lv&&!dlg.open&&!S.done[lv.id])win()},700)}
  $("#prog").classList.toggle("glow",L.id==="harm"&&x.has("harm")&&x.ev.progs<2);$("#next").hidden=!!L.studio;$("#next").textContent=S.done[L.id]?"下一關 ▶":"跳過 ▶";meter(x)}
 function ping(){const c=audio();const g=c.createGain();g.gain.value=.12;g.connect(c.destination);[84,91].forEach((p,i)=>{const t=c.currentTime+i*.07,e=env(c,g,t,.002,1,.04,.2);osc(c,e,t,t+.35,"square",hz(p))})}
 function ev(k,v=true){if(D.ev[k]!==v){D.ev[k]=v;persist()}goals()}
@@ -255,7 +255,7 @@ function endWin(){$("#win").hidden=true;$("#win").innerHTML=""}
 function showMap(){halt();endWin();closeVideo();L=D=null;clearTimeout(winT);$("#game").hidden=true;const m=$("#mapv");m.hidden=false;m.innerHTML="";const h=el("header"),n=xp();h.append(el("h1","","方塊戰歌"),el("p","sub","BLOCKSCORE　幫你的遊戲影片做配樂"));const x=el("div","xp"),i=el("i");i.style.width=n/LEVELS.length*100+"%";x.append(i);h.append(x,el("p","rk",`${rank(n)}　${n}/${LEVELS.length}`));m.append(h);
  const st=btn("studio","",()=>enter(STUDIO));st.append(el("b","","🎛️ 自由創作"),el("span","","不闖關，直接做自己的配樂"));m.append(st);
  WORLDS.forEach((w,wi)=>{const s=el("section","world");s.append(el("h2","",`${w.i} ${w.n}`),el("p","",w.d));const g=el("div","lv");LEVELS.forEach((l,k)=>{if(l.w!==wi)return;const b=btn("node"+(S.done[l.id]?" done":""),"",()=>enter(l));b.style.setProperty("--g",SCENES[l.sc].grid);b.style.setProperty("--a",SCENES[l.sc].sky[1]);b.append(el("i","",String(k+1)),el("b","",l.n),el("small","",S.done[l.id]?"★ 完成":SCENES[l.sc].i+" "+SCENES[l.sc].n));g.append(b)});s.append(g);m.append(s)});m.append(el("p","foot","每一關都可以直接玩，不用照順序。管弦樂取樣：VSCO 2 Community Edition（CC0 公有領域）。"));scrollTo(0,0)}
-function enter(lv){halt();endWin();if(dlg.open)dlg.close();closeVideo();clearTimeout(winT);L=lv;if(lv.studio){secs();D=S.songs[S.cur]}else D=songOf(lv);sel=pick=null;undo=[];redo=[];cur=0;tab=lv.tr.at(-1)==="fx"?"drum":lv.tr.find(t=>!D.clips.some(k=>k.t===t))||lv.tr[0];goals.last=undefined;Object.assign(ST,{dead:0,hpv:1,P:[],R:[],L:[],charge:0});
+function enter(lv){halt();endWin();if(dlg.open)dlg.close();closeVideo();clearTimeout(winT);L=lv;if(lv.studio){secs();D=S.songs[S.cur]}else D=songOf(lv);S.at=lv.id;persist();sel=pick=null;undo=[];redo=[];cur=0;tab=lv.tr.at(-1)==="fx"?"drum":lv.tr.find(t=>!D.clips.some(k=>k.t===t))||lv.tr[0];goals.last=undefined;Object.assign(ST,{dead:0,hpv:1,P:[],R:[],L:[],charge:0});
  $("#mapv").hidden=true;$("#game").hidden=false;$("#title").textContent=(lv.studio?"":`${LEVELS.indexOf(lv)+1} `)+lv.n;transport();stageSize();drawLib();drawTime();scrollTo(0,0);if(!D.ev.seen){D.ev.seen=true;persist();intro()}if(innerHeight<480&&innerWidth>innerHeight)toast("手機直著拿，比較好操作",3500)}
 function intro(){const u=el("ul","mis");L.goals.forEach(g=>u.append(el("li","",g.t)));const d=el("p","daw",L.daw);dialog((L.studio?"":`任務 ${LEVELS.indexOf(L)+1}　`)+L.n,[...L.say,...(L.goals.length?[u]:[]),...(L.daw?[d]:[])],[["開始！",null,"big"],...(L.studio?[["選場景",scenes]]:[])])}
 
@@ -273,4 +273,4 @@ function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;
 function follow(){const s=$("#scroll");if(s.scrollWidth<=s.clientWidth+4||cd)return;const x=cur/CELL*cw,v=s.clientWidth-parseInt(s.style.getPropertyValue("--hw"));if(x<s.scrollLeft||x>s.scrollLeft+v-cw*.5)s.scrollLeft=Math.max(0,x-cw*.5)}
 let ow=innerWidth;addEventListener("resize",()=>{if(!L)return;stageSize();if(roll){roll.bpv=innerWidth>=1000?4:innerWidth>=600?2:1;roll.page=0;rdraw()}if(innerWidth!==ow){ow=innerWidth;drawTime()}});
 addEventListener("keydown",e=>{if(!L||e.target.closest("input,select"))return;const m=e.metaKey||e.ctrlKey;if(e.code==="Space"){if(dlg.open||!$("#win").hidden)return;e.preventDefault();document.activeElement.blur();play()}else if(m&&e.key.toLowerCase()==="z"&&!dlg.open){e.preventDefault();e.shiftKey?back(redo,undo):back(undo,redo)}else if((e.key==="Backspace"||e.key==="Delete")&&sel&&!dlg.open){e.preventDefault();snap();D.clips=D.clips.filter(x=>x!==sel);sel=null;changed();drawTime()}});
-stageInit($("#stage"));showMap();requestAnimationFrame(frame);
+stageInit($("#stage"));showMap();requestAnimationFrame(frame);if(VW)viewStart();else syncStart();
